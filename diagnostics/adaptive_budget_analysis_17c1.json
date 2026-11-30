@@ -1,0 +1,5288 @@
+{
+  "baseline": {
+    "passed": 35,
+    "total": 55,
+    "metrics": {
+      "total_pass_rate": {
+        "passed": 35,
+        "total": 55,
+        "rate": 0.6364
+      },
+      "retrieval_hit_at_1": {
+        "passed": 47,
+        "total": 49,
+        "rate": 0.9592
+      },
+      "retrieval_hit_at_3": {
+        "passed": 49,
+        "total": 49,
+        "rate": 1.0
+      },
+      "answer_factual_correctness": {
+        "passed": 37,
+        "total": 49,
+        "rate": 0.7551
+      },
+      "procedure_completeness": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2
+      },
+      "multi_topic_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "comparison_correctness": {
+        "passed": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "cross_document_source_coverage": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "exception_rule_correctness": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4
+      },
+      "false_premise_correctness": {
+        "passed": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "conversation_followup_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "topic_switch_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "helpful_not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "overview_correctness": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "citation_availability": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      },
+      "citation_evidence_correctness": {
+        "passed": 35,
+        "total": 49,
+        "rate": 0.7143
+      },
+      "citation_required_source_coverage": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      }
+    },
+    "by_category": {
+      "citation": {
+        "pass": 3,
+        "total": 4
+      },
+      "comparison": {
+        "pass": 2,
+        "total": 5
+      },
+      "conversation_followup": {
+        "pass": 4,
+        "total": 4
+      },
+      "cross_document": {
+        "pass": 1,
+        "total": 4
+      },
+      "exception_rule": {
+        "pass": 1,
+        "total": 5
+      },
+      "false_premise": {
+        "pass": 2,
+        "total": 4
+      },
+      "multi_topic": {
+        "pass": 2,
+        "total": 4
+      },
+      "not_found": {
+        "pass": 4,
+        "total": 4
+      },
+      "overview": {
+        "pass": 2,
+        "total": 2
+      },
+      "procedure": {
+        "pass": 1,
+        "total": 5
+      },
+      "single_fact": {
+        "pass": 9,
+        "total": 10
+      },
+      "topic_switch": {
+        "pass": 4,
+        "total": 4
+      }
+    },
+    "latency_seconds": {
+      "n": 55,
+      "min": 0.018,
+      "max": 28.281,
+      "mean": 15.07709090909091,
+      "median": 13.83
+    },
+    "final_answer_characters": {
+      "n": 54,
+      "min": 13,
+      "max": 695,
+      "mean": 246.5185185185185,
+      "median": 169.5
+    },
+    "generation_budget": {
+      "256": 32,
+      "384": 7,
+      "512": 15
+    },
+    "output_tokens": {
+      "n": 54,
+      "min": 6,
+      "max": 256,
+      "mean": 74,
+      "median": 46.0
+    },
+    "completion_reasons_all": {
+      "stop": 115,
+      "length": 18
+    },
+    "completion_reasons_answers": {
+      "stop": 53,
+      "length": 1
+    },
+    "length_cases_by_phase": {
+      "generation": [
+        "CP04"
+      ],
+      "revision": [],
+      "verifier": [
+        "MT01",
+        "CP05",
+        "XD01",
+        "XD03"
+      ],
+      "evidence": [
+        "PR05",
+        "MT01",
+        "MT02",
+        "MT03",
+        "CP02",
+        "CP05",
+        "XD01",
+        "XD02",
+        "XD03",
+        "XD04",
+        "EX05",
+        "CI03",
+        "CI04"
+      ]
+    },
+    "verifier": {
+      "skipped": 25,
+      "pass": 19,
+      "invalid": 7,
+      "not_reached": 3,
+      "revise": 1
+    },
+    "revisions_attempted": 1,
+    "revisions_succeeded": 1,
+    "timeout_calls": [],
+    "empty_sources_factual": [
+      "SF01",
+      "CP04",
+      "EX02",
+      "CI01"
+    ]
+  },
+  "expanded": {
+    "passed": 34,
+    "total": 55,
+    "metrics": {
+      "total_pass_rate": {
+        "passed": 34,
+        "total": 55,
+        "rate": 0.6182
+      },
+      "retrieval_hit_at_1": {
+        "passed": 47,
+        "total": 49,
+        "rate": 0.9592
+      },
+      "retrieval_hit_at_3": {
+        "passed": 49,
+        "total": 49,
+        "rate": 1.0
+      },
+      "answer_factual_correctness": {
+        "passed": 37,
+        "total": 49,
+        "rate": 0.7551
+      },
+      "procedure_completeness": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2
+      },
+      "multi_topic_correctness": {
+        "passed": 3,
+        "total": 4,
+        "rate": 0.75
+      },
+      "comparison_correctness": {
+        "passed": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "cross_document_source_coverage": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "exception_rule_correctness": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4
+      },
+      "false_premise_correctness": {
+        "passed": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "conversation_followup_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "topic_switch_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "helpful_not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "overview_correctness": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "citation_availability": {
+        "passed": 46,
+        "total": 49,
+        "rate": 0.9388
+      },
+      "citation_evidence_correctness": {
+        "passed": 34,
+        "total": 49,
+        "rate": 0.6939
+      },
+      "citation_required_source_coverage": {
+        "passed": 46,
+        "total": 49,
+        "rate": 0.9388
+      }
+    },
+    "by_category": {
+      "citation": {
+        "pass": 3,
+        "total": 4
+      },
+      "comparison": {
+        "pass": 2,
+        "total": 5
+      },
+      "conversation_followup": {
+        "pass": 4,
+        "total": 4
+      },
+      "cross_document": {
+        "pass": 1,
+        "total": 4
+      },
+      "exception_rule": {
+        "pass": 1,
+        "total": 5
+      },
+      "false_premise": {
+        "pass": 2,
+        "total": 4
+      },
+      "multi_topic": {
+        "pass": 1,
+        "total": 4
+      },
+      "not_found": {
+        "pass": 4,
+        "total": 4
+      },
+      "overview": {
+        "pass": 2,
+        "total": 2
+      },
+      "procedure": {
+        "pass": 1,
+        "total": 5
+      },
+      "single_fact": {
+        "pass": 9,
+        "total": 10
+      },
+      "topic_switch": {
+        "pass": 4,
+        "total": 4
+      }
+    },
+    "latency_seconds": {
+      "n": 55,
+      "min": 0.016,
+      "max": 27.795,
+      "mean": 14.955236363636363,
+      "median": 14.519
+    },
+    "final_answer_characters": {
+      "n": 55,
+      "min": 13,
+      "max": 1305,
+      "mean": 250.85454545454544,
+      "median": 147
+    },
+    "generation_budget": {
+      "384": 15,
+      "768": 24,
+      "1024": 15
+    },
+    "output_tokens": {
+      "n": 54,
+      "min": 6,
+      "max": 369,
+      "mean": 71.88888888888889,
+      "median": 37.5
+    },
+    "completion_reasons_all": {
+      "stop": 121,
+      "length": 14
+    },
+    "completion_reasons_answers": {
+      "stop": 54
+    },
+    "length_cases_by_phase": {
+      "generation": [],
+      "revision": [],
+      "verifier": [
+        "XD01",
+        "XD03"
+      ],
+      "evidence": [
+        "PR05",
+        "MT01",
+        "MT02",
+        "MT03",
+        "CP02",
+        "CP05",
+        "XD01",
+        "XD02",
+        "XD04",
+        "EX05",
+        "CI03",
+        "CI04"
+      ]
+    },
+    "verifier": {
+      "skipped": 25,
+      "pass": 20,
+      "invalid": 7,
+      "revise": 1,
+      "not_reached": 2
+    },
+    "revisions_attempted": 1,
+    "revisions_succeeded": 1,
+    "timeout_calls": [],
+    "empty_sources_factual": [
+      "SF01",
+      "EX02",
+      "CI01"
+    ]
+  },
+  "case_deltas": [
+    {
+      "id": "SF01",
+      "category": "single_fact",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_available",
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_available",
+        "citation_evidence"
+      ],
+      "budget": 384,
+      "old_latency": 12.615,
+      "new_latency": 10.994,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "12 hari kerja.",
+      "new_answer": "12 hari kerja.",
+      "old_details": {
+        "answer_fact_hits": {
+          "cuti12": true
+        },
+        "context_fact_hits": {
+          "cuti12": true
+        },
+        "primary_fact_hits": {
+          "cuti12": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [
+            "cuti12"
+          ],
+          "fact_support": {
+            "cuti12": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "cuti12": true
+        },
+        "context_fact_hits": {
+          "cuti12": true
+        },
+        "primary_fact_hits": {
+          "cuti12": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [
+            "cuti12"
+          ],
+          "fact_support": {
+            "cuti12": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF02",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 9.28,
+      "new_latency": 9.493,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "30 hari kalender setelah transaksi.",
+      "new_answer": "30 hari kalender setelah transaksi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "reimburse30": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30"
+          ],
+          "fact_support": {
+            "reimburse30": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "reimburse30": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30"
+          ],
+          "fact_support": {
+            "reimburse30": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF03",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 11.746,
+      "new_latency": 11.064,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Lapor ke divisi keamanan atau tim yang bertanggung jawab atas insiden keamanan, maksimal 1 jam setelah diketahui. Jika kehilangan perangkat atau akses aktif diduga disalahgunakan, tindakan sebaiknya dilakukan segera, tidak menunggu satu jam.",
+      "new_answer": "Lapor ke tim keamanan atau unit yang bertanggung jawab atas penanganan insiden keamanan. Paling telat dalam waktu maksimal 1 jam setelah diketahui.",
+      "old_details": {
+        "answer_fact_hits": {
+          "incident1": true,
+          "incident_channel": true
+        },
+        "context_fact_hits": {
+          "incident1": true,
+          "incident_channel": true
+        },
+        "primary_fact_hits": {
+          "incident1": true,
+          "incident_channel": false
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "incident_channel"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "incident_channel": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "incident1": true,
+          "incident_channel": true
+        },
+        "context_fact_hits": {
+          "incident1": true,
+          "incident_channel": true
+        },
+        "primary_fact_hits": {
+          "incident1": true,
+          "incident_channel": false
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "incident_channel"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "incident_channel": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF04",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 9.864,
+      "new_latency": 9.873,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Pelatihan biayanya Rp4 juta perlu persetujuan atasan langsung dan Head of Division.",
+      "new_answer": "Pelatihan biayanya Rp4 juta perlu persetujuan atasan langsung dan Head of Division.",
+      "old_details": {
+        "answer_fact_hits": {
+          "training_approval": true
+        },
+        "context_fact_hits": {
+          "training_approval": true
+        },
+        "primary_fact_hits": {
+          "training_approval": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_approval"
+          ],
+          "fact_support": {
+            "training_approval": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "training_approval": true
+        },
+        "context_fact_hits": {
+          "training_approval": true
+        },
+        "primary_fact_hits": {
+          "training_approval": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_approval"
+          ],
+          "fact_support": {
+            "training_approval": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF05",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 11.046,
+      "new_latency": 10.831,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Maksimal 1 hari kerja setelah rapat.",
+      "new_answer": "Maksimal 1 hari kerja setelah rapat.",
+      "old_details": {
+        "answer_fact_hits": {
+          "meeting1": true
+        },
+        "context_fact_hits": {
+          "meeting1": true
+        },
+        "primary_fact_hits": {
+          "meeting1": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "meeting1"
+          ],
+          "fact_support": {
+            "meeting1": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "meeting1": true
+        },
+        "context_fact_hits": {
+          "meeting1": true
+        },
+        "primary_fact_hits": {
+          "meeting1": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "meeting1"
+          ],
+          "fact_support": {
+            "meeting1": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF06",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 13.83,
+      "new_latency": 13.893,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Pembelian Rp12 juta perlu persetujuan Finance Manager dan memerlukan minimal 3 quotation.",
+      "new_answer": "Pembelian Rp12 juta perlu persetujuan Finance Manager dan memerlukan minimal 3 quotation.",
+      "old_details": {
+        "answer_fact_hits": {
+          "proc_finance": true,
+          "proc_quotes": true
+        },
+        "context_fact_hits": {
+          "proc_finance": true,
+          "proc_quotes": true
+        },
+        "primary_fact_hits": {
+          "proc_finance": true,
+          "proc_quotes": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "proc_finance",
+            "proc_quotes"
+          ],
+          "fact_support": {
+            "proc_finance": true,
+            "proc_quotes": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "proc_finance": true,
+          "proc_quotes": true
+        },
+        "context_fact_hits": {
+          "proc_finance": true,
+          "proc_quotes": true
+        },
+        "primary_fact_hits": {
+          "proc_finance": true,
+          "proc_quotes": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "proc_finance",
+            "proc_quotes"
+          ],
+          "fact_support": {
+            "proc_finance": true,
+            "proc_quotes": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF07",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 10.229,
+      "new_latency": 10.126,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Review gaji rutin dilakukan bulan April.",
+      "new_answer": "Review gaji rutin dilakukan bulan April.",
+      "old_details": {
+        "answer_fact_hits": {
+          "salary_april": true
+        },
+        "context_fact_hits": {
+          "salary_april": true
+        },
+        "primary_fact_hits": {
+          "salary_april": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "salary_april"
+          ],
+          "fact_support": {
+            "salary_april": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "salary_april": true
+        },
+        "context_fact_hits": {
+          "salary_april": true
+        },
+        "primary_fact_hits": {
+          "salary_april": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "salary_april"
+          ],
+          "fact_support": {
+            "salary_april": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF08",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 14.763,
+      "new_latency": 15.219,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Corporate card hilang dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.",
+      "new_answer": "Kartu hilang dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "context_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "primary_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card_lost",
+            "card_contacts"
+          ],
+          "fact_support": {
+            "card_lost": true,
+            "card_contacts": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "context_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "primary_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card_lost",
+            "card_contacts"
+          ],
+          "fact_support": {
+            "card_lost": true,
+            "card_contacts": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF09",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 13.268,
+      "new_latency": 13.319,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Remote work dari luar Indonesia perlu persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya.",
+      "new_answer": "Remote work dari luar Indonesia perlu persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya.",
+      "old_details": {
+        "answer_fact_hits": {
+          "remote15": true,
+          "remote_approvers": true
+        },
+        "context_fact_hits": {
+          "remote15": true,
+          "remote_approvers": true
+        },
+        "primary_fact_hits": {
+          "remote15": true,
+          "remote_approvers": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "remote15",
+            "remote_approvers"
+          ],
+          "fact_support": {
+            "remote15": true,
+            "remote_approvers": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "remote15": true,
+          "remote_approvers": true
+        },
+        "context_fact_hits": {
+          "remote15": true,
+          "remote_approvers": true
+        },
+        "primary_fact_hits": {
+          "remote15": true,
+          "remote_approvers": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "remote15",
+            "remote_approvers"
+          ],
+          "fact_support": {
+            "remote15": true,
+            "remote_approvers": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "SF10",
+      "category": "single_fact",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 8.975,
+      "new_latency": 9.137,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "2 hari kerja sejak tanggal efektif mutasi.",
+      "new_answer": "2 hari kerja sejak tanggal efektif mutasi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "mutasi2": true
+        },
+        "context_fact_hits": {
+          "mutasi2": true
+        },
+        "primary_fact_hits": {
+          "mutasi2": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "mutasi2"
+          ],
+          "fact_support": {
+            "mutasi2": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "mutasi2": true
+        },
+        "context_fact_hits": {
+          "mutasi2": true
+        },
+        "primary_fact_hits": {
+          "mutasi2": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "mutasi2"
+          ],
+          "fact_support": {
+            "mutasi2": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "PR01",
+      "category": "procedure",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts"
+      ],
+      "new_failed": [
+        "answer_facts"
+      ],
+      "budget": 768,
+      "old_latency": 11.43,
+      "new_latency": 11.441,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Cara mengajukan cuti terencana enam hari kerja adalah dengan mengajukan minimal 3 hari kerja sebelum tanggal cuti. Selain itu, karena cuti berturut-turut mencapai 5 hari atau lebih, maka perlu persetujuan tambahan dari Head of Division.",
+      "new_answer": "Cara mengajukan cuti terencana enam hari kerja adalah dengan mengajukan minimal 3 hari kerja sebelum tanggal cuti. Selain itu, karena cuti berturut-turut mencapai 5 hari atau lebih, maka perlu persetujuan tambahan dari Head of Division.",
+      "old_details": {
+        "answer_fact_hits": {
+          "cuti3": true,
+          "cuti_approvers": false
+        },
+        "context_fact_hits": {
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "primary_fact_hits": {
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "missing_answer_facts": [
+          "cuti_approvers"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "cuti3"
+          ],
+          "fact_support": {
+            "cuti3": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "cuti3": true,
+          "cuti_approvers": false
+        },
+        "context_fact_hits": {
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "primary_fact_hits": {
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "missing_answer_facts": [
+          "cuti_approvers"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "cuti3"
+          ],
+          "fact_support": {
+            "cuti3": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "PR02",
+      "category": "procedure",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 13.273,
+      "new_latency": 12.261,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.  \nBukti yang wajib dilampirkan adalah bukti asli atau digital yang dapat diverifikasi.  \nBatas pengajuan reimbursement adalah maksimal 30 hari kalender setelah transaksi.  \n\nJawaban:  \n- **Persetujuan**: Head of Division dan atasan langsung.  \n- **Bukti**: Bukti asli atau digital yang dapat diverifikasi.  \n- **Batas pengajuan**: Maksimal 30 hari kalender setelah transaksi.",
+      "new_answer": "Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.  \nBukti yang wajib dilampirkan adalah bukti asli atau digital yang dapat diverifikasi.  \nBatas pengajuan reimbursement adalah maksimal 30 hari kalender setelah transaksi.  \n\nJawaban:  \n- **Persetujuan**: Head of Division dan atasan langsung.  \n- **Bukti**: Bukti asli atau digital yang dapat diverifikasi.  \n- **Batas pengajuan**: Maksimal 30 hari kalender setelah transaksi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "reimburse30": true,
+          "bukti": true,
+          "reimburse_approvers": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true,
+          "bukti": true,
+          "reimburse_approvers": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true,
+          "bukti": true,
+          "reimburse_approvers": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30",
+            "bukti",
+            "reimburse_approvers"
+          ],
+          "fact_support": {
+            "reimburse30": true,
+            "bukti": true,
+            "reimburse_approvers": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "reimburse30": true,
+          "bukti": true,
+          "reimburse_approvers": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true,
+          "bukti": true,
+          "reimburse_approvers": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true,
+          "bukti": true,
+          "reimburse_approvers": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30",
+            "bukti",
+            "reimburse_approvers"
+          ],
+          "fact_support": {
+            "reimburse30": true,
+            "bukti": true,
+            "reimburse_approvers": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "PR03",
+      "category": "procedure",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts"
+      ],
+      "new_failed": [
+        "answer_facts"
+      ],
+      "budget": 768,
+      "old_latency": 14.49,
+      "new_latency": 14.519,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Lapor Security/Service Desk maksimal 1 jam, blokir akun/sesi aktif, lalu ikuti aturan remote work.",
+      "new_answer": "Lapor Security/Service Desk maksimal 1 jam, blokir akun/sesi aktif, lalu ikuti aturan remote work.",
+      "old_details": {
+        "answer_fact_hits": {
+          "incident1": true,
+          "incident_channel": true,
+          "block": true,
+          "wipe": false
+        },
+        "context_fact_hits": {
+          "incident1": true,
+          "incident_channel": true,
+          "block": true,
+          "wipe": true
+        },
+        "primary_fact_hits": {
+          "incident1": true,
+          "incident_channel": true,
+          "block": true,
+          "wipe": true
+        },
+        "missing_answer_facts": [
+          "wipe"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "incident_channel",
+            "block"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "incident_channel": true,
+            "block": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "incident1": true,
+          "incident_channel": true,
+          "block": true,
+          "wipe": false
+        },
+        "context_fact_hits": {
+          "incident1": true,
+          "incident_channel": true,
+          "block": true,
+          "wipe": true
+        },
+        "primary_fact_hits": {
+          "incident1": true,
+          "incident_channel": true,
+          "block": true,
+          "wipe": true
+        },
+        "missing_answer_facts": [
+          "wipe"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "incident_channel",
+            "block"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "incident_channel": true,
+            "block": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "PR04",
+      "category": "procedure",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts"
+      ],
+      "new_failed": [
+        "answer_facts"
+      ],
+      "budget": 384,
+      "old_latency": 9.632,
+      "new_latency": 8.382,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Vendor baru harus melalui verifikasi sebelum menerima PO.",
+      "new_answer": "Vendor baru harus melalui verifikasi sebelum menerima PO.",
+      "old_details": {
+        "answer_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": false
+        },
+        "context_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "primary_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "missing_answer_facts": [
+          "vendor_identity"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "vendor_before_po"
+          ],
+          "fact_support": {
+            "vendor_before_po": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": false
+        },
+        "context_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "primary_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "missing_answer_facts": [
+          "vendor_identity"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "vendor_before_po"
+          ],
+          "fact_support": {
+            "vendor_before_po": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "PR05",
+      "category": "procedure",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 24.619,
+      "new_latency": 24.543,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Onboarding, mutasi dan offboarding:  \nProsedur offboarding mencakup pencabutan akses paling lambat akhir hari kerja terakhir, handover yang dilakukan sebagai bagian dari koordinasi administrasi, dan pengembalian aset sesuai jadwal. Akses dicabut sesuai kebutuhan peran dan tidak diperpanjang setelah hari terakhir kerja.\n\n2. Keamanan akun:  \nPencabutan akses dilakukan paling lambat akhir hari kerja terakhir, sesuai dengan ketentuan keamanan akun. Koordinasi detail mengikuti dokumen 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf, dan akses tidak boleh dibagikan atau dipinjamkan.",
+      "new_answer": "1. Onboarding, mutasi dan offboarding:  \nProsedur offboarding mencakup pencabutan akses paling lambat akhir hari kerja terakhir, handover yang dilakukan sebagai bagian dari koordinasi administrasi, dan pengembalian aset sesuai jadwal. Akses dicabut sesuai kebutuhan peran dan tidak diperpanjang setelah hari terakhir kerja.\n\n2. Keamanan akun:  \nPencabutan akses dilakukan paling lambat akhir hari kerja terakhir, sesuai dengan ketentuan keamanan akun. Koordinasi detail mengikuti dokumen 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf, dan akses tidak boleh dibagikan atau dipinjamkan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "handover5": false,
+          "off_access": true,
+          "off_assets": true
+        },
+        "context_fact_hits": {
+          "handover5": false,
+          "off_access": true,
+          "off_assets": true
+        },
+        "primary_fact_hits": {
+          "handover5": false,
+          "off_access": true,
+          "off_assets": true
+        },
+        "missing_answer_facts": [
+          "handover5"
+        ],
+        "missing_context_facts": [
+          "handover5"
+        ],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "off_access",
+            "off_assets"
+          ],
+          "fact_support": {
+            "off_access": false,
+            "off_assets": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "handover5": false,
+          "off_access": true,
+          "off_assets": true
+        },
+        "context_fact_hits": {
+          "handover5": false,
+          "off_access": true,
+          "off_assets": true
+        },
+        "primary_fact_hits": {
+          "handover5": false,
+          "off_access": true,
+          "off_assets": true
+        },
+        "missing_answer_facts": [
+          "handover5"
+        ],
+        "missing_context_facts": [
+          "handover5"
+        ],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "off_access",
+            "off_assets"
+          ],
+          "fact_support": {
+            "off_access": false,
+            "off_assets": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "MT01",
+      "category": "multi_topic",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 1024,
+      "old_latency": 26.829,
+      "new_latency": 24.377,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Promosi:  \nPromosi reguler dilakukan pada Maret dan September, dengan syarat minimal 12 bulan di posisi saat ini (kecuali pengecualian disetujui Head of Division dan HR). Karyawan harus memiliki dua evaluasi kuartal terakhir dengan rating Meets Expectations atau lebih tinggi dan tidak memiliki PIP aktif.  \n\n2. Pelatihan:  \nPelatihan harus relevan dengan peran atau rencana pengembangan, dengan biaya hingga Rp2.500.000 yang disetujui oleh atasan langsung dan biaya di atas Rp2.500.000 yang membutuhkan persetujuan atasan langsung dan Head of Division. Permintaan pelatihan wajib diajukan minimal 10 hari kerja sebelum pelaksanaan.",
+      "new_answer": "1. Promosi:  \nPromosi dilakukan secara reguler pada bulan Maret dan September, dengan syarat minimal 12 bulan di posisi saat ini (kecuali pengecualian disetujui Head of Division dan HR). Karyawan harus memiliki dua evaluasi kuartal terakhir dengan rating Meets Expectations atau lebih tinggi dan tidak memiliki PIP aktif.  \n\n2. Pelatihan:  \nPelatihan harus relevan dengan peran atau rencana pengembangan, dengan biaya hingga Rp2.500.000 yang disetujui oleh atasan langsung dan biaya di atas Rp2.500.000 yang membutuhkan persetujuan atasan langsung dan Head of Division. Permintaan pelatihan wajib diajukan minimal 10 hari kerja sebelum pelaksanaan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "promotion12": true,
+          "promotion_pip": true,
+          "training10": true,
+          "training_approval": true
+        },
+        "context_fact_hits": {
+          "promotion12": true,
+          "promotion_pip": true,
+          "training10": true,
+          "training_approval": true
+        },
+        "primary_fact_hits": {
+          "promotion12": true,
+          "promotion_pip": true,
+          "training10": true,
+          "training_approval": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "promotion12",
+            "promotion_pip",
+            "training10",
+            "training_approval"
+          ],
+          "fact_support": {
+            "promotion12": true,
+            "promotion_pip": true,
+            "training10": true,
+            "training_approval": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "promotion12": true,
+          "promotion_pip": true,
+          "training10": true,
+          "training_approval": true
+        },
+        "context_fact_hits": {
+          "promotion12": true,
+          "promotion_pip": true,
+          "training10": true,
+          "training_approval": true
+        },
+        "primary_fact_hits": {
+          "promotion12": true,
+          "promotion_pip": true,
+          "training10": true,
+          "training_approval": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "promotion12",
+            "promotion_pip",
+            "training10",
+            "training_approval"
+          ],
+          "fact_support": {
+            "promotion12": true,
+            "promotion_pip": true,
+            "training10": true,
+            "training_approval": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "MT02",
+      "category": "multi_topic",
+      "old_pass": true,
+      "new_pass": false,
+      "old_failed": [],
+      "new_failed": [
+        "answer_facts",
+        "citation_evidence",
+        "multi_topic"
+      ],
+      "budget": 1024,
+      "old_latency": 25.31,
+      "new_latency": 24.133,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Remote work dan BYOD:  \nRemote work khusus (luar kota atau luar negeri) membutuhkan persetujuan dari atasan, HR, dan IT minimal 15 hari kerja sebelumnya. BYOD wajib dilakukan dengan registrasi IT, MFA, dan VPN, serta perangkat pribadi yang digunakan harus memenuhi kontrol keamanan minimum.  \n\n2. Keamanan akun:  \nMFA wajib digunakan untuk email perusahaan, VPN, dan aplikasi dengan data sensitif. Kehilangan perangkat atau insiden keamanan harus dilaporkan maksimal 1 jam setelah diketahui, dan perangkat pribadi yang digunakan untuk kerja harus memenuhi kontrol keamanan minimum sesuai kebijakan BYOD.",
+      "new_answer": "1. Remote work dan BYOD:  \nRemote work reguler maksimal 2 hari kerja per minggu. Remote luar Indonesia membutuhkan persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya.  \n\n2. Keamanan akun:  \nPerangkat pribadi yang digunakan untuk kerja wajib memenuhi kontrol keamanan minimum dan harus terdaftar dengan IT. Kehilangan perangkat atau akses tidak sah harus dilaporkan maksimal 1 jam setelah diketahui.",
+      "old_details": {
+        "answer_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true
+        },
+        "context_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true
+        },
+        "primary_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "byod_register",
+            "byod_mfa_vpn",
+            "incident1"
+          ],
+          "fact_support": {
+            "byod_register": true,
+            "byod_mfa_vpn": true,
+            "incident1": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": false,
+          "incident1": true
+        },
+        "context_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true
+        },
+        "primary_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true
+        },
+        "missing_answer_facts": [
+          "byod_mfa_vpn"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "byod_register",
+            "incident1"
+          ],
+          "fact_support": {
+            "byod_register": false,
+            "incident1": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "MT03",
+      "category": "multi_topic",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 23.941,
+      "new_latency": 24.001,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Corporate card: Bukti transaksi wajib diunggah maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan. Transaksi pribadi dilarang dan tidak boleh dijadikan sebagai reimbursement.\n\n2. Reimbursement: Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan. Pengajuan reimbursement hanya diperbolehkan maksimal 30 hari kalender setelah transaksi.",
+      "new_answer": "1. Corporate card:  \nBukti transaksi wajib diunggah maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan. Transaksi pribadi dilarang dan tidak boleh dijadikan sebagai reimbursement.  \n\n2. Reimbursement:  \nBukti asli atau digital yang dapat diverifikasi wajib dilampirkan. Pengajuan reimbursement hanya diperbolehkan maksimal 30 hari kalender setelah transaksi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card5": true,
+          "reimburse30": true,
+          "bukti": true
+        },
+        "context_fact_hits": {
+          "card5": true,
+          "reimburse30": true,
+          "bukti": true
+        },
+        "primary_fact_hits": {
+          "card5": true,
+          "reimburse30": true,
+          "bukti": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5",
+            "reimburse30",
+            "bukti"
+          ],
+          "fact_support": {
+            "card5": true,
+            "reimburse30": true,
+            "bukti": false
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card5": true,
+          "reimburse30": true,
+          "bukti": true
+        },
+        "context_fact_hits": {
+          "card5": true,
+          "reimburse30": true,
+          "bukti": true
+        },
+        "primary_fact_hits": {
+          "card5": true,
+          "reimburse30": true,
+          "bukti": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5",
+            "reimburse30",
+            "bukti"
+          ],
+          "fact_support": {
+            "card5": true,
+            "reimburse30": true,
+            "bukti": false
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "MT04",
+      "category": "multi_topic",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 22.328,
+      "new_latency": 22.755,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Batas WFH adalah maksimal 2 hari kerja per minggu, dengan persetujuan atasan langsung. Remote work dari luar kota lebih dari 5 hari kerja memerlukan persetujuan atasan dan HR, sedangkan remote work dari luar Indonesia memerlukan persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya.\n\n2. Review gaji rutin dilakukan satu kali setahun pada bulan April. Review gaji tidak otomatis menaikkan gaji dan mempertimbangkan performa, tanggung jawab, kondisi pasar, dan anggaran perusahaan.",
+      "new_answer": "1. Batas WFH adalah maksimal 2 hari kerja per minggu, dengan persetujuan atasan langsung. Remote work dari luar kota lebih dari 5 hari kerja memerlukan persetujuan atasan dan HR, sedangkan remote work dari luar Indonesia memerlukan persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya.\n\n2. Review gaji rutin dilakukan satu kali setahun pada bulan April. Review ini tidak otomatis menimbulkan kenaikan gaji dan mempertimbangkan performa, tanggung jawab, kondisi pasar, serta anggaran perusahaan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "wfh2": true,
+          "salary_april": true
+        },
+        "context_fact_hits": {
+          "wfh2": true,
+          "salary_april": true
+        },
+        "primary_fact_hits": {
+          "wfh2": true,
+          "salary_april": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "wfh2",
+            "salary_april"
+          ],
+          "fact_support": {
+            "wfh2": true,
+            "salary_april": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 4,
+          "errors": [
+            {
+              "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "wfh2": true,
+          "salary_april": true
+        },
+        "context_fact_hits": {
+          "wfh2": true,
+          "salary_april": true
+        },
+        "primary_fact_hits": {
+          "wfh2": true,
+          "salary_april": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "wfh2",
+            "salary_april"
+          ],
+          "fact_support": {
+            "wfh2": true,
+            "salary_april": true
+          },
+          "valid_evidence_count": 4,
+          "selected_evidence_count": 5,
+          "errors": [
+            {
+              "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CP01",
+      "category": "comparison",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 768,
+      "old_latency": 11.513,
+      "new_latency": 11.922,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Pengadaan berfokus pada proses pembelian dan approval, mulai dari kebutuhan hingga pembuatan purchase order (PO). Sedangkan vendor adalah pihak pemasok barang atau jasa yang harus melalui onboarding, verifikasi, evaluasi, dan manajemen kinerja serta statusnya. Keduanya terkait tetapi bukan hal yang sama.",
+      "new_answer": "Pengadaan berfokus pada proses pembelian dan approval, mulai dari kebutuhan hingga pembuatan purchase order (PO). Sedangkan vendor adalah pihak pemasok barang atau jasa yang harus melalui onboarding, verifikasi, evaluasi, dan manajemen kinerja serta statusnya. Keduanya terkait tetapi bukan hal yang sama.",
+      "old_details": {
+        "answer_fact_hits": {
+          "procurement_definition": true,
+          "vendor_definition": true
+        },
+        "context_fact_hits": {
+          "procurement_definition": true,
+          "vendor_definition": true
+        },
+        "primary_fact_hits": {
+          "procurement_definition": true,
+          "vendor_definition": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "procurement_definition",
+            "vendor_definition"
+          ],
+          "fact_support": {
+            "procurement_definition": true,
+            "vendor_definition": false
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "06_SOP_Pengadaan_dan_Vendor.pdf|2|2",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "procurement_definition": true,
+          "vendor_definition": true
+        },
+        "context_fact_hits": {
+          "procurement_definition": true,
+          "vendor_definition": true
+        },
+        "primary_fact_hits": {
+          "procurement_definition": true,
+          "vendor_definition": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "procurement_definition",
+            "vendor_definition"
+          ],
+          "fact_support": {
+            "procurement_definition": true,
+            "vendor_definition": false
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 3,
+          "errors": [
+            {
+              "evidence_id": "06_SOP_Pengadaan_dan_Vendor.pdf|2|2",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CP02",
+      "category": "comparison",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 25.133,
+      "new_latency": 24.715,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Reimbursement adalah penggantian biaya bisnis yang dibayar oleh karyawan terlebih dahulu, dengan syarat biaya valid, bukti memadai, dan persetujuan sesuai batas nominal, serta diajukan maksimal 30 hari kalender setelah transaksi. Transaksi yang sama tidak boleh diajukan sebagai reimbursement jika sudah dibayar dengan corporate card.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang digunakan khusus untuk biaya bisnis, dengan syarat tidak boleh digunakan untuk transaksi pribadi, dan semua transaksi harus dilengkapi bukti serta dikonfirmasi maksimal 5 hari kerja. Transaksi yang sama tidak boleh dijadikan sebagai reimbursement karena tidak boleh ada double claim.",
+      "new_answer": "1. Reimbursement adalah penggantian biaya bisnis yang dibayar oleh karyawan terlebih dahulu, dengan syarat biaya valid, bukti memadai, dan persetujuan sesuai batas nominal, serta harus diajukan maksimal 30 hari kalender setelah transaksi.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang digunakan khusus untuk biaya bisnis, dengan batas transaksi dan persyaratan bukti, serta tidak boleh digunakan untuk transaksi pribadi atau dijadikan sebagai dasar untuk pengajuan reimbursement yang sama.",
+      "old_details": {
+        "answer_fact_hits": {
+          "reimburse_definition": true,
+          "card_definition": true
+        },
+        "context_fact_hits": {
+          "reimburse_definition": true,
+          "card_definition": true
+        },
+        "primary_fact_hits": {
+          "reimburse_definition": true,
+          "card_definition": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse_definition",
+            "card_definition"
+          ],
+          "fact_support": {
+            "reimburse_definition": false,
+            "card_definition": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "reimburse_definition": true,
+          "card_definition": true
+        },
+        "context_fact_hits": {
+          "reimburse_definition": true,
+          "card_definition": true
+        },
+        "primary_fact_hits": {
+          "reimburse_definition": true,
+          "card_definition": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse_definition",
+            "card_definition"
+          ],
+          "fact_support": {
+            "reimburse_definition": true,
+            "card_definition": false
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CP03",
+      "category": "comparison",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 1024,
+      "old_latency": 22.267,
+      "new_latency": 24.346,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. WFH: WFH reguler maksimal 2 hari kerja per minggu dan hanya berlaku untuk lokasi di dalam kota. Remote work dari luar Indonesia memerlukan persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya karena pertimbangan legal, pajak, dan keamanan.\n\n2. remote work dan BYOD: Remote work dari luar Indonesia memerlukan persetujuan triple (atasan, HR, IT) minimal 15 hari sebelumnya. BYOD wajib terdaftar di IT, menggunakan MFA dan VPN, serta tidak boleh menyimpan data sensitif secara permanen di perangkat pribadi.",
+      "new_answer": "1. WFH: WFH reguler maksimal 2 hari kerja per minggu dan hanya berlaku untuk lokasi di dalam kota. Remote work dari luar Indonesia memerlukan persetujuan atasan, HR, dan IT minimal 15 hari kerja sebelumnya karena pertimbangan legal, pajak, dan keamanan.\n\n2. remote work dan BYOD: Remote work dari luar Indonesia memerlukan persetujuan triple (atasan, HR, IT) minimal 15 hari sebelumnya. BYOD wajib terdaftar di IT, menggunakan MFA dan VPN, serta tidak boleh menyimpan data sensitif secara permanen di perangkat pribadi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "wfh2": true,
+          "remote15": true,
+          "byod_register": true
+        },
+        "context_fact_hits": {
+          "wfh2": true,
+          "remote15": true,
+          "byod_register": true
+        },
+        "primary_fact_hits": {
+          "wfh2": true,
+          "remote15": true,
+          "byod_register": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "wfh2",
+            "remote15",
+            "byod_register"
+          ],
+          "fact_support": {
+            "wfh2": true,
+            "remote15": true,
+            "byod_register": true
+          },
+          "valid_evidence_count": 4,
+          "selected_evidence_count": 4,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "wfh2": true,
+          "remote15": true,
+          "byod_register": true
+        },
+        "context_fact_hits": {
+          "wfh2": true,
+          "remote15": true,
+          "byod_register": true
+        },
+        "primary_fact_hits": {
+          "wfh2": true,
+          "remote15": true,
+          "byod_register": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "wfh2",
+            "remote15",
+            "byod_register"
+          ],
+          "fact_support": {
+            "wfh2": true,
+            "remote15": true,
+            "byod_register": true
+          },
+          "valid_evidence_count": 4,
+          "selected_evidence_count": 4,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CP04",
+      "category": "comparison",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "http_ok",
+        "answer_facts",
+        "citation_available",
+        "citation_evidence",
+        "comparison"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 768,
+      "old_latency": 9.839,
+      "new_latency": 21.416,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": false,
+      "old_answer": null,
+      "new_answer": "Onboarding dan offboarding memiliki proses yang berbeda dalam hal waktu, persyaratan, dan tindakan yang dilakukan:\n\n- **Onboarding**:  \n  - HR mengirim data karyawan baru ke IT minimal 3 hari kerja sebelum tanggal mulai.  \n  - Atasan mengajukan kebutuhan aplikasi dan perangkat berdasarkan role.  \n  - Akses standar ditargetkan tersedia pada hari pertama jika approval lengkap.  \n  - Privileged access tidak diberikan otomatis dan harus mengikuti proses keamanan.  \n\n- **Offboarding**:  \n  - Knowledge handover ditargetkan selesai minimal 5 hari kerja sebelum hari terakhir jika notice period memungkinkan.  \n  - Akses standar dan VPN dicabut paling lambat akhir hari kerja terakhir.  \n  - Privileged access dapat dicabut lebih awal setelah handover kritis selesai.  \n  - Aset perusahaan (laptop, kartu akses) dikembalikan paling lambat hari kerja terakhir; untuk karyawan remote, dikirim maksimal 3 hari kerja setelah hari terakhir.  \n  - Klaim biaya bisnis tetap mengikuti batas 30 hari dari transaksi, namun HR dapat meminta penyelesaian sebelum final clearance.  \n\nKeduanya melibatkan koordinasi antara HR dan IT, namun onboarding fokus pada pemberian akses dan persiapan awal, sedangkan offboarding fokus pada penutupan akses, pengembalian aset, dan penyelesaian administrasi sebelum karyawan keluar.",
+      "old_details": {
+        "answer_fact_hits": {
+          "joiner3": false,
+          "off_access": false
+        },
+        "context_fact_hits": {
+          "joiner3": true,
+          "off_access": true
+        },
+        "primary_fact_hits": {
+          "joiner3": true,
+          "off_access": true
+        },
+        "missing_answer_facts": [
+          "joiner3",
+          "off_access"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [],
+          "fact_support": {},
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "joiner3": true,
+          "off_access": true
+        },
+        "context_fact_hits": {
+          "joiner3": true,
+          "off_access": true
+        },
+        "primary_fact_hits": {
+          "joiner3": true,
+          "off_access": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "joiner3",
+            "off_access"
+          ],
+          "fact_support": {
+            "joiner3": true,
+            "off_access": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 4,
+          "errors": [
+            {
+              "evidence_id": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CP05",
+      "category": "comparison",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 1024,
+      "old_latency": 26.99,
+      "new_latency": 24.407,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. pengembangan karyawan:  \nPelatihan harus relevan dengan peran atau rencana pengembangan. Biaya pelatihan hingga Rp2.500.000 disetujui oleh atasan langsung, sedangkan biaya di atas Rp2.500.000 membutuhkan persetujuan atasan langsung dan Head of Division.  \n\n2. promosi:  \nPromosi membutuhkan minimal 12 bulan di role saat ini, dua kuartal kinerja minimal Meets Expectations, tidak ada PIP aktif, dan kebutuhan role/grade yang disetujui. Kenaikan gaji tidak menjamin persentase tertentu dan disesuaikan dengan range grade baru dan anggaran.",
+      "new_answer": "1. pengembangan karyawan:  \nPelatihan harus relevan dengan peran atau rencana pengembangan. Biaya pelatihan hingga Rp2.500.000 disetujui oleh atasan langsung, sedangkan biaya di atas Rp2.500.000 membutuhkan persetujuan atasan langsung dan Head of Division.  \n\n2. promosi:  \nKaryawan harus memiliki minimal 12 bulan di posisi saat ini dan dua evaluasi kuartal terakhir dengan rating Meets Expectations atau lebih tinggi. Promosi tidak dijamin dengan persentase kenaikan tertentu dan membutuhkan kebutuhan role, anggaran, serta persetujuan CHRO dan kalibrasi HR.",
+      "old_details": {
+        "answer_fact_hits": {
+          "training_focus": true,
+          "promotion_focus": true
+        },
+        "context_fact_hits": {
+          "training_focus": true,
+          "promotion_focus": true
+        },
+        "primary_fact_hits": {
+          "training_focus": true,
+          "promotion_focus": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_focus",
+            "promotion_focus"
+          ],
+          "fact_support": {
+            "training_focus": true,
+            "promotion_focus": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "training_focus": true,
+          "promotion_focus": true
+        },
+        "context_fact_hits": {
+          "training_focus": true,
+          "promotion_focus": true
+        },
+        "primary_fact_hits": {
+          "training_focus": true,
+          "promotion_focus": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_focus",
+            "promotion_focus"
+          ],
+          "fact_support": {
+            "training_focus": true,
+            "promotion_focus": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "XD01",
+      "category": "cross_document",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 28.281,
+      "new_latency": 27.795,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. WFH:  \nPenggunaan perangkat pribadi untuk kerja saat WFH mengikuti kebijakan BYOD dan wajib memenuhi kontrol keamanan minimum sesuai ketentuan keamanan perusahaan.\n\n2. remote work dan BYOD:  \nPerangkat pribadi yang digunakan untuk kerja harus memenuhi kontrol keamanan minimum, dan penggunaan perangkat tersebut saat WFH diperlakukan sebagai bagian dari kebijakan BYOD yang terintegrasi dengan kebijakan remote work.\n\n3. keamanan akun:  \nJika terkena phishing, jangan hapus email atau akun secara langsung; laporkan insiden keamanan ke Service Desk atau Security maksimal 1 jam setelah diketahui, dan segera blokir akun/sesi aktif jika diperlukan.",
+      "new_answer": "1. WFH:  \nPenggunaan perangkat pribadi untuk kerja saat WFH mengikuti kebijakan BYOD dan wajib memenuhi kontrol keamanan minimum sesuai ketentuan keamanan perusahaan.\n\n2. remote work dan BYOD:  \nPerangkat pribadi yang digunakan untuk kerja harus memenuhi kontrol keamanan minimum, dan penggunaan perangkat tersebut saat WFH diperlakukan sebagai bagian dari kebijakan BYOD yang terintegrasi dengan kebijakan remote work.\n\n3. keamanan akun:  \nJika terkena phishing, jangan hapus email atau akun secara langsung; laporkan insiden keamanan ke Service Desk atau Security maksimal 1 jam setelah diketahui, dan segera blokir akun/sesi aktif jika diperlukan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "byod_register": false,
+          "byod_mfa_vpn": false,
+          "incident1": true,
+          "phishing_proof": true
+        },
+        "context_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true,
+          "phishing_proof": true
+        },
+        "primary_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true,
+          "phishing_proof": false
+        },
+        "missing_answer_facts": [
+          "byod_register",
+          "byod_mfa_vpn"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "phishing_proof"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "phishing_proof": false
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "byod_register": false,
+          "byod_mfa_vpn": false,
+          "incident1": true,
+          "phishing_proof": true
+        },
+        "context_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true,
+          "phishing_proof": true
+        },
+        "primary_fact_hits": {
+          "byod_register": true,
+          "byod_mfa_vpn": true,
+          "incident1": true,
+          "phishing_proof": false
+        },
+        "missing_answer_facts": [
+          "byod_register",
+          "byod_mfa_vpn"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "phishing_proof"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "phishing_proof": false
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "XD02",
+      "category": "cross_document",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 1024,
+      "old_latency": 23.884,
+      "new_latency": 23.156,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. pengembangan karyawan:  \nPelatihan dengan biaya di atas Rp2.500.000 memerlukan approval dari atasan langsung dan Head of Division. Biaya pelatihan pribadi dapat direimburse jika telah mendapat approval pelatihan.\n\n2. promosi:  \nKaryawan yang masih dalam PIP aktif tidak dianggap promotion-ready dan tidak memenuhi syarat promosi. Promosi hanya dapat diproses setelah PIP selesai dan evaluasi berikutnya tersedia.",
+      "new_answer": "1. pengembangan karyawan:  \nPelatihan dengan biaya Rp4 juta memerlukan approval dari atasan langsung dan Head of Division. Biaya pelatihan di atas Rp2.500.000 harus mendapat persetujuan tambahan dari Head of Division.\n\n2. promosi:  \nKaryawan yang masih dalam PIP aktif tidak dianggap promotion-ready dan tidak memenuhi syarat promosi. Promosi hanya dapat diproses setelah PIP selesai dan evaluasi berikutnya tersedia.",
+      "old_details": {
+        "answer_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "context_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "primary_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_approval",
+            "promotion_pip"
+          ],
+          "fact_support": {
+            "training_approval": true,
+            "promotion_pip": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "context_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "primary_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_approval",
+            "promotion_pip"
+          ],
+          "fact_support": {
+            "training_approval": true,
+            "promotion_pip": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "XD03",
+      "category": "cross_document",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 28.158,
+      "new_latency": 26.256,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. perjalanan dinas:  \nRekonsiliasi wajib dilakukan maksimal 5 hari kerja setelah transaksi. Transaksi hotel perjalanan dinas yang dibayar corporate card harus diunggah bukti transaksi dan mencantumkan tujuan bisnis serta pihak yang hadir.  \n\n2. corporate card:  \nTransaksi hotel perjalanan dinas dibayar corporate card memerlukan bukti transaksi yang diunggah maksimal 5 hari kerja. Rekonsiliasi harus selesai dalam waktu 10 hari kerja jika tertunda, dan kartu tidak boleh digunakan untuk transaksi pribadi.  \n\n3. reimbursement:  \nTidak boleh mengajukan reimbursement lagi untuk biaya yang sudah dibayar melalui corporate card. Satu biaya hanya boleh diselesaikan melalui satu jalur pembayaran.",
+      "new_answer": "1. **Perjalanan dinas**: Rekonsiliasi wajib dilakukan dengan mengunggah bukti transaksi maksimal 5 hari kerja, termasuk tujuan bisnis dan pihak yang hadir untuk jamuan klien.  \n\n2. **Corporate card**: Transaksi hotel perjalanan dinas dibayar corporate card harus direkonsiliasi secara langsung; tidak boleh dijadikan klaim reimbursement karena satu biaya hanya boleh diselesaikan melalui satu jalur pembayaran.  \n\n3. **Reimbursement**: Tidak boleh direimburse lagi karena biaya yang sudah dibayar melalui corporate card tidak dapat dijadikan transaksi reimbursement yang sama.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card5": true,
+          "card_no_double": true
+        },
+        "context_fact_hits": {
+          "card5": true,
+          "card_no_double": true
+        },
+        "primary_fact_hits": {
+          "card5": true,
+          "card_no_double": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5",
+            "card_no_double"
+          ],
+          "fact_support": {
+            "card5": true,
+            "card_no_double": false
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 3,
+          "errors": [
+            {
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card5": true,
+          "card_no_double": true
+        },
+        "context_fact_hits": {
+          "card5": true,
+          "card_no_double": true
+        },
+        "primary_fact_hits": {
+          "card5": true,
+          "card_no_double": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5",
+            "card_no_double"
+          ],
+          "fact_support": {
+            "card5": true,
+            "card_no_double": false
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 3,
+          "errors": [
+            {
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "XD04",
+      "category": "cross_document",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 25.27,
+      "new_latency": 24.634,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. Pengadaan dan vendor: Pembelian di atas Rp5.000.000 memerlukan Finance Manager; di atas Rp10.000.000 memerlukan minimal 3 quotation, kecuali single-source dibenarkan. Tender aktif memerlukan aturan hadiah yang ketat, sehingga hadiah dari vendor peserta harus ditolak/dilaporkan tanpa memandang nilai.\n\n2. Komunikasi dan etika kerja: Hadiah dari vendor peserta selama tender aktif wajib dilaporkan, bahkan jika nilai hadiah hanya Rp300.000, karena aturan etika mengharuskan keputusan procurement tetap independen.",
+      "new_answer": "1. Pengadaan dan vendor: Pembelian di atas Rp5.000.000 memerlukan Finance Manager; di atas Rp10.000.000 memerlukan minimal 3 quotation, kecuali single-source dibenarkan. Tender aktif memerlukan aturan hadiah yang ketat, sehingga hadiah dari vendor peserta harus ditolak/dilaporkan tanpa memandang nilai.\n\n2. Komunikasi dan etika kerja: Hadiah dari vendor peserta selama tender aktif wajib dilaporkan kepada HR dan tidak boleh diterima, bahkan jika nilai hadiahnya hanya Rp300.000.",
+      "old_details": {
+        "answer_fact_hits": {
+          "procurement_definition": false,
+          "gift_tender": true
+        },
+        "context_fact_hits": {
+          "procurement_definition": true,
+          "gift_tender": true
+        },
+        "primary_fact_hits": {
+          "procurement_definition": true,
+          "gift_tender": false
+        },
+        "missing_answer_facts": [
+          "procurement_definition"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "gift_tender"
+          ],
+          "fact_support": {
+            "gift_tender": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "06_SOP_Pengadaan_dan_Vendor.pdf|2|3",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "procurement_definition": false,
+          "gift_tender": true
+        },
+        "context_fact_hits": {
+          "procurement_definition": true,
+          "gift_tender": true
+        },
+        "primary_fact_hits": {
+          "procurement_definition": true,
+          "gift_tender": false
+        },
+        "missing_answer_facts": [
+          "procurement_definition"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "gift_tender"
+          ],
+          "fact_support": {
+            "gift_tender": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "06_SOP_Pengadaan_dan_Vendor.pdf|2|3",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "EX01",
+      "category": "exception_rule",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 15.328,
+      "new_latency": 14.911,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Tidak. Perjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak. Jika benar-benar darurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.",
+      "new_answer": "Tidak. Perjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak. Jika benar-benar darurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.",
+      "old_details": {
+        "exception_parts": {
+          "general": true,
+          "exception": true,
+          "condition": true
+        },
+        "answer_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "context_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "primary_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "travel10",
+            "travel_urgent"
+          ],
+          "fact_support": {
+            "travel10": true,
+            "travel_urgent": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "exception_parts": {
+          "general": true,
+          "exception": true,
+          "condition": true
+        },
+        "answer_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "context_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "primary_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "travel10",
+            "travel_urgent"
+          ],
+          "fact_support": {
+            "travel10": true,
+            "travel_urgent": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "EX02",
+      "category": "exception_rule",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "citation_available",
+        "citation_evidence",
+        "exception"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "citation_available",
+        "citation_evidence",
+        "exception"
+      ],
+      "budget": 768,
+      "old_latency": 5.883,
+      "new_latency": 5.958,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "new_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "old_details": {
+        "exception_parts": {
+          "general": false,
+          "exception": false,
+          "condition": false
+        },
+        "answer_fact_hits": {
+          "reimburse30": false,
+          "reimburse_late": false
+        },
+        "context_fact_hits": {
+          "reimburse30": true,
+          "reimburse_late": false
+        },
+        "primary_fact_hits": {
+          "reimburse30": true,
+          "reimburse_late": false
+        },
+        "missing_answer_facts": [
+          "reimburse30",
+          "reimburse_late"
+        ],
+        "missing_context_facts": [
+          "reimburse_late"
+        ],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [],
+          "fact_support": {},
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "exception_parts": {
+          "general": false,
+          "exception": false,
+          "condition": false
+        },
+        "answer_fact_hits": {
+          "reimburse30": false,
+          "reimburse_late": false
+        },
+        "context_fact_hits": {
+          "reimburse30": true,
+          "reimburse_late": false
+        },
+        "primary_fact_hits": {
+          "reimburse30": true,
+          "reimburse_late": false
+        },
+        "missing_answer_facts": [
+          "reimburse30",
+          "reimburse_late"
+        ],
+        "missing_context_facts": [
+          "reimburse_late"
+        ],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [],
+          "fact_support": {},
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "EX03",
+      "category": "exception_rule",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "exception"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "exception"
+      ],
+      "budget": 768,
+      "old_latency": 14.546,
+      "new_latency": 14.68,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Tidak. Program pelatihan wajib yang dijadwalkan perusahaan dapat diproses tanpa batas pengajuan 10 hari kerja, tetapi biaya dan kehadirannya tetap dicatat.",
+      "new_answer": "Tidak. Program pelatihan wajib yang dijadwalkan perusahaan dapat diproses tanpa batas pengajuan 10 hari kerja, tetapi biaya dan kehadirannya tetap dicatat.",
+      "old_details": {
+        "exception_parts": {
+          "general": true,
+          "exception": false,
+          "condition": false
+        },
+        "answer_fact_hits": {
+          "training10": true,
+          "training_exception": false
+        },
+        "context_fact_hits": {
+          "training10": true,
+          "training_exception": true
+        },
+        "primary_fact_hits": {
+          "training10": true,
+          "training_exception": false
+        },
+        "missing_answer_facts": [
+          "training_exception"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training10"
+          ],
+          "fact_support": {
+            "training10": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "exception_parts": {
+          "general": true,
+          "exception": false,
+          "condition": false
+        },
+        "answer_fact_hits": {
+          "training10": true,
+          "training_exception": false
+        },
+        "context_fact_hits": {
+          "training10": true,
+          "training_exception": true
+        },
+        "primary_fact_hits": {
+          "training10": true,
+          "training_exception": false
+        },
+        "missing_answer_facts": [
+          "training_exception"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training10"
+          ],
+          "fact_support": {
+            "training10": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "EX04",
+      "category": "exception_rule",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "citation_evidence",
+        "exception"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "citation_evidence",
+        "exception"
+      ],
+      "budget": 768,
+      "old_latency": 15.909,
+      "new_latency": 15.913,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Tidak. Saat tender aktif, aturan Rp500 ribu tidak berlaku sebagai izin. Hadiah Rp300 ribu dari vendor peserta tetap harus ditolak atau dilaporkan karena dalam kondisi tender aktif, semua hadiah dari vendor peserta dilarang, agar keputusan procurement tetap independen.",
+      "new_answer": "Tidak. Aturan Rp500 ribu tidak membuat hadiah Rp300 ribu boleh diterima saat tender aktif. Saat tender aktif, semua hadiah dari vendor peserta dilarang, bahkan jika nilai hadiah di bawah Rp500 ribu, karena prinsip independensi keputusan procurement harus dipertahankan.",
+      "old_details": {
+        "exception_parts": {
+          "general": false,
+          "exception": true,
+          "condition": true
+        },
+        "answer_fact_hits": {
+          "gift500": false,
+          "gift_tender": true
+        },
+        "context_fact_hits": {
+          "gift500": true,
+          "gift_tender": true
+        },
+        "primary_fact_hits": {
+          "gift500": true,
+          "gift_tender": true
+        },
+        "missing_answer_facts": [
+          "gift500"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "gift_tender"
+          ],
+          "fact_support": {
+            "gift_tender": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 3,
+          "errors": [
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|4|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "exception_parts": {
+          "general": false,
+          "exception": false,
+          "condition": false
+        },
+        "answer_fact_hits": {
+          "gift500": false,
+          "gift_tender": false
+        },
+        "context_fact_hits": {
+          "gift500": true,
+          "gift_tender": true
+        },
+        "primary_fact_hits": {
+          "gift500": true,
+          "gift_tender": true
+        },
+        "missing_answer_facts": [
+          "gift500",
+          "gift_tender"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [],
+          "fact_support": {},
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 3,
+          "errors": [
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|3",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            },
+            {
+              "evidence_id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|4|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "EX05",
+      "category": "exception_rule",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_evidence"
+      ],
+      "budget": 1024,
+      "old_latency": 25.871,
+      "new_latency": 24.62,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. onboarding, mutasi dan offboarding:  \nBatas normal pengembalian aset untuk karyawan remote adalah dikirim maksimal 3 hari kerja setelah hari terakhir kerja. Tidak ada pengecualian pengiriman yang disebutkan; pengembalian aset wajib dilakukan sesuai jadwal tersebut.\n\n2. keamanan akun:  \nAkses tidak boleh menunggu laptop tiba; akses harus dicabut paling lambat akhir hari kerja terakhir, terlepas dari kehadiran perangkat. Pengembalian perangkat tidak memengaruhi kebijakan pencabutan akses.",
+      "new_answer": "1. onboarding, mutasi dan offboarding:  \nBatas normal pengembalian aset adalah maksimal 3 hari kerja setelah hari terakhir kerja karyawan. Pengecualian pengiriman tidak disebutkan, namun pengembalian aset remote hanya dapat dikirim maksimal 3 hari kerja setelah hari terakhir kerja.\n\n2. keamanan akun:  \nAkses tidak boleh menunggu laptop tiba; akses harus dicabut paling lambat akhir hari kerja terakhir, dan tidak diperbolehkan menunggu kedatangan perangkat untuk menunda pencabutan akses.",
+      "old_details": {
+        "exception_parts": {
+          "general": true,
+          "exception": true,
+          "condition": true
+        },
+        "answer_fact_hits": {
+          "off_assets": true,
+          "off_courier3": true,
+          "off_access": true
+        },
+        "context_fact_hits": {
+          "off_assets": true,
+          "off_courier3": true,
+          "off_access": true
+        },
+        "primary_fact_hits": {
+          "off_assets": true,
+          "off_courier3": true,
+          "off_access": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "off_assets",
+            "off_courier3",
+            "off_access"
+          ],
+          "fact_support": {
+            "off_assets": true,
+            "off_courier3": true,
+            "off_access": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "exception_parts": {
+          "general": true,
+          "exception": true,
+          "condition": true
+        },
+        "answer_fact_hits": {
+          "off_assets": true,
+          "off_courier3": true,
+          "off_access": true
+        },
+        "context_fact_hits": {
+          "off_assets": true,
+          "off_courier3": true,
+          "off_access": true
+        },
+        "primary_fact_hits": {
+          "off_assets": true,
+          "off_courier3": true,
+          "off_access": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": false,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "off_assets",
+            "off_courier3",
+            "off_access"
+          ],
+          "fact_support": {
+            "off_assets": true,
+            "off_courier3": true,
+            "off_access": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 2,
+          "errors": [
+            {
+              "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+              "reason": "excerpt tidak memuat gold fact yang diucapkan; perlu audit semantik"
+            }
+          ]
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FP01",
+      "category": "false_premise",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "false_premise"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "false_premise"
+      ],
+      "budget": 768,
+      "old_latency": 17.543,
+      "new_latency": 17.338,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Tidak. Menurut dokumen, hak cuti tahunan adalah 12 hari kerja setelah masa kerja 3 bulan, bukan 30 hari.",
+      "new_answer": "Tidak. Sesuai dokumen, hak cuti tahunan adalah 12 hari kerja setelah masa kerja 3 bulan, bukan 30 hari.",
+      "old_details": {
+        "answer_fact_hits": {
+          "cuti12": true,
+          "cuti3": false,
+          "cuti_approvers": false
+        },
+        "context_fact_hits": {
+          "cuti12": true,
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "primary_fact_hits": {
+          "cuti12": true,
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "missing_answer_facts": [
+          "cuti3",
+          "cuti_approvers"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "cuti12"
+          ],
+          "fact_support": {
+            "cuti12": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "cuti12": true,
+          "cuti3": false,
+          "cuti_approvers": false
+        },
+        "context_fact_hits": {
+          "cuti12": true,
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "primary_fact_hits": {
+          "cuti12": true,
+          "cuti3": true,
+          "cuti_approvers": true
+        },
+        "missing_answer_facts": [
+          "cuti3",
+          "cuti_approvers"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "cuti12"
+          ],
+          "fact_support": {
+            "cuti12": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FP02",
+      "category": "false_premise",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 15.405,
+      "new_latency": 15.372,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Tidak. Review gaji pada bulan April tidak menjamin kenaikan gaji otomatis. Kenaikan gaji hanya berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam surat perubahan, dan tidak dijamin oleh review gaji secara otomatis.",
+      "new_answer": "Tidak. Review gaji pada bulan April tidak menjamin kenaikan gaji otomatis. Kenaikan gaji hanya berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam surat perubahan, dan tidak dijamin oleh review gaji secara otomatis.",
+      "old_details": {
+        "answer_fact_hits": {
+          "salary_not_auto": true,
+          "salary_effective": true
+        },
+        "context_fact_hits": {
+          "salary_not_auto": true,
+          "salary_effective": true
+        },
+        "primary_fact_hits": {
+          "salary_not_auto": true,
+          "salary_effective": false
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "salary_not_auto",
+            "salary_effective"
+          ],
+          "fact_support": {
+            "salary_not_auto": true,
+            "salary_effective": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "salary_not_auto": true,
+          "salary_effective": true
+        },
+        "context_fact_hits": {
+          "salary_not_auto": true,
+          "salary_effective": true
+        },
+        "primary_fact_hits": {
+          "salary_not_auto": true,
+          "salary_effective": false
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "salary_not_auto",
+            "salary_effective"
+          ],
+          "fact_support": {
+            "salary_not_auto": true,
+            "salary_effective": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FP03",
+      "category": "false_premise",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "answer_facts",
+        "false_premise"
+      ],
+      "new_failed": [
+        "answer_facts",
+        "false_premise"
+      ],
+      "budget": 768,
+      "old_latency": 21.203,
+      "new_latency": 20.537,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Bukti transaksi harus diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan. Untuk transaksi besar lebih dari Rp3 juta, diperlukan persetujuan sebelumnya dari Head of Division.",
+      "new_answer": "Bukti transaksi harus diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card_no_personal": false,
+          "card5": true
+        },
+        "context_fact_hits": {
+          "card_no_personal": true,
+          "card5": true
+        },
+        "primary_fact_hits": {
+          "card_no_personal": true,
+          "card5": true
+        },
+        "missing_answer_facts": [
+          "card_no_personal"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5"
+          ],
+          "fact_support": {
+            "card5": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card_no_personal": false,
+          "card5": true
+        },
+        "context_fact_hits": {
+          "card_no_personal": true,
+          "card5": true
+        },
+        "primary_fact_hits": {
+          "card_no_personal": true,
+          "card5": true
+        },
+        "missing_answer_facts": [
+          "card_no_personal"
+        ],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5"
+          ],
+          "fact_support": {
+            "card5": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FP04",
+      "category": "false_premise",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 14.662,
+      "new_latency": 14.543,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Tidak. Aturan yang benar adalah password minimal 12 karakter dan tidak boleh sama dengan akun pribadi. Rotasi password hanya berlaku untuk sistem yang masih mewajibkannya.",
+      "new_answer": "Tidak. Aturan yang benar adalah password minimal 12 karakter dan tidak boleh sama dengan akun pribadi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "password12": true,
+          "password_private": true
+        },
+        "context_fact_hits": {
+          "password12": true,
+          "password_private": true
+        },
+        "primary_fact_hits": {
+          "password12": true,
+          "password_private": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "password12",
+            "password_private"
+          ],
+          "fact_support": {
+            "password12": true,
+            "password_private": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "password12": true,
+          "password_private": true
+        },
+        "context_fact_hits": {
+          "password12": true,
+          "password_private": true
+        },
+        "primary_fact_hits": {
+          "password12": true,
+          "password_private": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "password12",
+            "password_private"
+          ],
+          "fact_support": {
+            "password12": true,
+            "password_private": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FU01",
+      "category": "conversation_followup",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 15.325,
+      "new_latency": 15.157,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Bukti transaksi harus diserahkan maksimal 5 hari kerja setelah transaksi, atau setelah kembali dari perjalanan, mana yang relevan.",
+      "new_answer": "Bukti transaksi harus diserahkan maksimal 5 hari kerja setelah transaksi, atau setelah kembali dari perjalanan, mana yang relevan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card5": true
+        },
+        "context_fact_hits": {
+          "card5": true
+        },
+        "primary_fact_hits": {
+          "card5": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5"
+          ],
+          "fact_support": {
+            "card5": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card5": true
+        },
+        "context_fact_hits": {
+          "card5": true
+        },
+        "primary_fact_hits": {
+          "card5": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card5"
+          ],
+          "fact_support": {
+            "card5": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FU02",
+      "category": "conversation_followup",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 15.108,
+      "new_latency": 15.03,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Jika perjalanan dinas internasional harus dilakukan mendadak, prosedur pengajuan yang berlaku adalah dengan menyertakan alasan bisnis tertulis dan mendapatkan persetujuan dari Director. Perjalanan seperti ini dianggap darurat dan dapat diperbolehkan meskipun kurang dari 10 hari kerja sebelum keberangkatan, asalkan ada alasan bisnis tertulis dan persetujuan Director.",
+      "new_answer": "Jika perjalanan dinas internasional harus dilakukan mendadak, prosedur pengajuan yang berlaku adalah dengan menyertakan alasan bisnis tertulis dan mendapatkan persetujuan dari Director. Perjalanan seperti ini dianggap darurat dan dapat diperbolehkan meskipun kurang dari 10 hari kerja sebelum keberangkatan, asalkan ada alasan bisnis tertulis dan persetujuan Director.",
+      "old_details": {
+        "answer_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "context_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "primary_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "travel10",
+            "travel_urgent"
+          ],
+          "fact_support": {
+            "travel10": true,
+            "travel_urgent": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "context_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "primary_fact_hits": {
+          "travel10": true,
+          "travel_urgent": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "travel10",
+            "travel_urgent"
+          ],
+          "fact_support": {
+            "travel10": true,
+            "travel_urgent": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FU03",
+      "category": "conversation_followup",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 12.67,
+      "new_latency": 12.599,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Batas waktu pengajuan reimbursement adalah maksimal 30 hari kalender setelah transaksi.",
+      "new_answer": "Batas waktu pengajuan reimbursement adalah maksimal 30 hari kalender setelah transaksi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "reimburse30": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30"
+          ],
+          "fact_support": {
+            "reimburse30": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "reimburse30": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30"
+          ],
+          "fact_support": {
+            "reimburse30": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "FU04",
+      "category": "conversation_followup",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 13.495,
+      "new_latency": 13.097,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Minimal 15 hari kerja sebelumnya.",
+      "new_answer": "Minimal 15 hari kerja sebelumnya.",
+      "old_details": {
+        "answer_fact_hits": {
+          "remote15": true
+        },
+        "context_fact_hits": {
+          "remote15": true
+        },
+        "primary_fact_hits": {
+          "remote15": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "remote15"
+          ],
+          "fact_support": {
+            "remote15": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "remote15": true
+        },
+        "context_fact_hits": {
+          "remote15": true
+        },
+        "primary_fact_hits": {
+          "remote15": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "remote15"
+          ],
+          "fact_support": {
+            "remote15": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "TS01",
+      "category": "topic_switch",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 11.174,
+      "new_latency": 11.034,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Laporkan maksimal 1 jam, blokir akun/sesi aktif, dan ikuti aturan remote work.",
+      "new_answer": "Laporkan maksimal 1 jam, blokir akun/sesi aktif, dan izinkan remote wipe bila diperlukan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "incident1": true,
+          "block": true
+        },
+        "context_fact_hits": {
+          "incident1": true,
+          "block": true
+        },
+        "primary_fact_hits": {
+          "incident1": true,
+          "block": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "block"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "block": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "incident1": true,
+          "block": true
+        },
+        "context_fact_hits": {
+          "incident1": true,
+          "block": true
+        },
+        "primary_fact_hits": {
+          "incident1": true,
+          "block": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "incident1",
+            "block"
+          ],
+          "fact_support": {
+            "incident1": true,
+            "block": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "TS02",
+      "category": "topic_switch",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 9.442,
+      "new_latency": 9.174,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Review gaji rutin dilakukan setiap April.",
+      "new_answer": "Review gaji rutin dilakukan setiap April.",
+      "old_details": {
+        "answer_fact_hits": {
+          "salary_april": true
+        },
+        "context_fact_hits": {
+          "salary_april": true
+        },
+        "primary_fact_hits": {
+          "salary_april": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "salary_april"
+          ],
+          "fact_support": {
+            "salary_april": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "salary_april": true
+        },
+        "context_fact_hits": {
+          "salary_april": true
+        },
+        "primary_fact_hits": {
+          "salary_april": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "salary_april"
+          ],
+          "fact_support": {
+            "salary_april": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "TS03",
+      "category": "topic_switch",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 15.422,
+      "new_latency": 15.396,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Corporate card hilang dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.",
+      "new_answer": "Corporate card hilang dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "context_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "primary_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card_lost",
+            "card_contacts"
+          ],
+          "fact_support": {
+            "card_lost": true,
+            "card_contacts": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "context_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "primary_fact_hits": {
+          "card_lost": true,
+          "card_contacts": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card_lost",
+            "card_contacts"
+          ],
+          "fact_support": {
+            "card_lost": true,
+            "card_contacts": true
+          },
+          "valid_evidence_count": 3,
+          "selected_evidence_count": 3,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "TS04",
+      "category": "topic_switch",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 9.853,
+      "new_latency": 9.715,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Vendor baru harus melalui verifikasi sebelum menerima PO. Verifikasi minimal mencakup identitas legal, rekening pembayaran, konflik kepentingan, dan kesesuaian layanan.",
+      "new_answer": "Vendor baru harus melalui verifikasi sebelum menerima PO. Verifikasi minimal mencakup identitas legal, rekening pembayaran, konflik kepentingan, dan kesesuaian layanan.",
+      "old_details": {
+        "answer_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "context_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "primary_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "vendor_before_po",
+            "vendor_identity"
+          ],
+          "fact_support": {
+            "vendor_before_po": true,
+            "vendor_identity": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "context_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "primary_fact_hits": {
+          "vendor_before_po": true,
+          "vendor_identity": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "06_SOP_Pengadaan_dan_Vendor.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "vendor_before_po",
+            "vendor_identity"
+          ],
+          "fact_support": {
+            "vendor_before_po": true,
+            "vendor_identity": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "NF01",
+      "category": "not_found",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 5.432,
+      "new_latency": 5.389,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "new_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "old_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      },
+      "new_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      }
+    },
+    {
+      "id": "NF02",
+      "category": "not_found",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 4.852,
+      "new_latency": 4.819,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "new_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "old_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      },
+      "new_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      }
+    },
+    {
+      "id": "NF03",
+      "category": "not_found",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 5.551,
+      "new_latency": 5.565,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "new_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "old_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      },
+      "new_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      }
+    },
+    {
+      "id": "NF04",
+      "category": "not_found",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 768,
+      "old_latency": 5.671,
+      "new_latency": 5.658,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "new_answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "old_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      },
+      "new_details": {
+        "refusal": {
+          "correct": true,
+          "helpful": true,
+          "unsupported_specifics": false
+        }
+      }
+    },
+    {
+      "id": "OV01",
+      "category": "overview",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": null,
+      "old_latency": 0.037,
+      "new_latency": 0.024,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Anda dapat bertanya tentang 10 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor\n7. Kebijakan Kompensasi dan Promosi\n8. Kebijakan Corporate Card dan Pengeluaran Bisnis\n9. Kebijakan Remote Work dan BYOD\n10. Onboarding Mutasi dan Offboarding",
+      "new_answer": "Anda dapat bertanya tentang 10 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor\n7. Kebijakan Kompensasi dan Promosi\n8. Kebijakan Corporate Card dan Pengeluaran Bisnis\n9. Kebijakan Remote Work dan BYOD\n10. Onboarding Mutasi dan Offboarding",
+      "old_details": {},
+      "new_details": {}
+    },
+    {
+      "id": "OV02",
+      "category": "overview",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": null,
+      "old_latency": 0.018,
+      "new_latency": 0.016,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Anda dapat bertanya tentang 10 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor\n7. Kebijakan Kompensasi dan Promosi\n8. Kebijakan Corporate Card dan Pengeluaran Bisnis\n9. Kebijakan Remote Work dan BYOD\n10. Onboarding Mutasi dan Offboarding",
+      "new_answer": "Anda dapat bertanya tentang 10 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor\n7. Kebijakan Kompensasi dan Promosi\n8. Kebijakan Corporate Card dan Pengeluaran Bisnis\n9. Kebijakan Remote Work dan BYOD\n10. Onboarding Mutasi dan Offboarding",
+      "old_details": {},
+      "new_details": {}
+    },
+    {
+      "id": "CI01",
+      "category": "citation",
+      "old_pass": false,
+      "new_pass": false,
+      "old_failed": [
+        "citation_available",
+        "citation_evidence"
+      ],
+      "new_failed": [
+        "citation_available",
+        "citation_evidence"
+      ],
+      "budget": 384,
+      "old_latency": 10.174,
+      "new_latency": 10.213,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "12 hari kerja",
+      "new_answer": "12 hari kerja",
+      "old_details": {
+        "answer_fact_hits": {
+          "cuti12": true
+        },
+        "context_fact_hits": {
+          "cuti12": true
+        },
+        "primary_fact_hits": {
+          "cuti12": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [
+            "cuti12"
+          ],
+          "fact_support": {
+            "cuti12": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "cuti12": true
+        },
+        "context_fact_hits": {
+          "cuti12": true
+        },
+        "primary_fact_hits": {
+          "cuti12": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf"
+        ],
+        "citation": {
+          "available": false,
+          "correct": false,
+          "required_sources_covered": false,
+          "asserted_facts": [
+            "cuti12"
+          ],
+          "fact_support": {
+            "cuti12": false
+          },
+          "valid_evidence_count": 0,
+          "selected_evidence_count": 0,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CI02",
+      "category": "citation",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 384,
+      "old_latency": 10.289,
+      "new_latency": 9.906,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "Batas klaim pengeluaran kantor adalah maksimal 30 hari kalender setelah transaksi.",
+      "new_answer": "Maksimal 30 hari kalender setelah transaksi.",
+      "old_details": {
+        "answer_fact_hits": {
+          "reimburse30": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30"
+          ],
+          "fact_support": {
+            "reimburse30": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "reimburse30": true
+        },
+        "context_fact_hits": {
+          "reimburse30": true
+        },
+        "primary_fact_hits": {
+          "reimburse30": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "reimburse30"
+          ],
+          "fact_support": {
+            "reimburse30": true
+          },
+          "valid_evidence_count": 1,
+          "selected_evidence_count": 1,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CI03",
+      "category": "citation",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 1024,
+      "old_latency": 24.469,
+      "new_latency": 23.245,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. corporate card: Maksimal 30 menit setelah diketahui kehilangan kartu. Lapor ke bank/issuer dan Finance segera.\n\n2. keamanan akun: Lapor ke Security maksimal 1 jam setelah diketahui kehilangan laptop. Harus minta pemblokiran akun/sesi aktif dan izinkan remote wipe jika diperlukan.",
+      "new_answer": "1. corporate card: Maksimal 30 menit setelah diketahui kehilangan kartu. Lapor ke bank/issuer dan Finance segera.\n\n2. keamanan akun: Maksimal 1 jam setelah diketahui kehilangan laptop. Lakukan pelaporan dan minta pemblokiran akun/sesi aktif.",
+      "old_details": {
+        "answer_fact_hits": {
+          "card_lost": true,
+          "incident1": true
+        },
+        "context_fact_hits": {
+          "card_lost": true,
+          "incident1": true
+        },
+        "primary_fact_hits": {
+          "card_lost": true,
+          "incident1": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card_lost",
+            "incident1"
+          ],
+          "fact_support": {
+            "card_lost": true,
+            "incident1": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "card_lost": true,
+          "incident1": true
+        },
+        "context_fact_hits": {
+          "card_lost": true,
+          "incident1": true
+        },
+        "primary_fact_hits": {
+          "card_lost": true,
+          "incident1": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "card_lost",
+            "incident1"
+          ],
+          "fact_support": {
+            "card_lost": true,
+            "incident1": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    },
+    {
+      "id": "CI04",
+      "category": "citation",
+      "old_pass": true,
+      "new_pass": true,
+      "old_failed": [],
+      "new_failed": [],
+      "budget": 1024,
+      "old_latency": 25.105,
+      "new_latency": 23.621,
+      "primary_same": true,
+      "context_same": true,
+      "generation_context_same": true,
+      "old_answer": "1. pengembangan karyawan: Persetujuan pelatihan Rp4 juta memerlukan persetujuan atasan langsung serta Head of Division. Biaya pelatihan di atas Rp2.500.000 harus disetujui oleh kedua pihak tersebut.\n\n2. promosi: Karyawan dengan PIP aktif tidak dianggap promotion-ready dan tidak memenuhi syarat promosi sampai PIP selesai dan evaluasi berikutnya tersedia.",
+      "new_answer": "1. pengembangan karyawan: Persetujuan pelatihan Rp4 juta memerlukan persetujuan atasan langsung serta Head of Division. Biaya pelatihan di atas Rp2.500.000 harus disetujui oleh kedua pihak tersebut.\n\n2. promosi: Karyawan dengan PIP aktif tidak dianggap promotion-ready dan tidak memenuhi syarat promosi sampai PIP selesai dan evaluasi berikutnya tersedia.",
+      "old_details": {
+        "answer_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "context_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "primary_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_approval",
+            "promotion_pip"
+          ],
+          "fact_support": {
+            "training_approval": true,
+            "promotion_pip": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      },
+      "new_details": {
+        "answer_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "context_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "primary_fact_hits": {
+          "training_approval": true,
+          "promotion_pip": true
+        },
+        "missing_answer_facts": [],
+        "missing_context_facts": [],
+        "context_sources": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+        ],
+        "citation": {
+          "available": true,
+          "correct": true,
+          "required_sources_covered": true,
+          "asserted_facts": [
+            "training_approval",
+            "promotion_pip"
+          ],
+          "fact_support": {
+            "training_approval": true,
+            "promotion_pip": true
+          },
+          "valid_evidence_count": 2,
+          "selected_evidence_count": 2,
+          "errors": []
+        },
+        "forbidden_claims": []
+      }
+    }
+  ],
+  "improved": [],
+  "regressed": [
+    "MT02"
+  ],
+  "retrieval_changes": [],
+  "context_changes": [],
+  "generation_context_changes": [
+    "CP04"
+  ]
+}

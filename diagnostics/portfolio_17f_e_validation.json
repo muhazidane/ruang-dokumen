@@ -1,0 +1,148 @@
+{
+  "stage": "17F-E",
+  "changed_preexisting": [
+    ".gitignore"
+  ],
+  "preexisting_files": 374,
+  "checks": {
+    "frozen_code_tests_frontend_and_env_identical": true,
+    "active_pdf_chroma_bytes_identical": true,
+    "copied_database_logical_state_identical": true,
+    "historical_artifacts_unchanged": true,
+    "documentation_local_links_valid": true,
+    "safe_environment_example_exists": true
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true,
+    "pdf_count": 10,
+    "page_count": 40
+  },
+  "historical_scores": [
+    {
+      "file": "evaluation_v2_result_16b.json",
+      "passed": 29,
+      "total": 55,
+      "percent": 52.73
+    },
+    {
+      "file": "evaluation_v2_result_16c.json",
+      "passed": 33,
+      "total": 55,
+      "percent": 60.0
+    },
+    {
+      "file": "evaluation_v2_result_16d_luna.json",
+      "passed": 39,
+      "total": 55,
+      "percent": 70.91
+    },
+    {
+      "file": "evaluation_v2_result_16e_full_luna.json",
+      "passed": 38,
+      "total": 55,
+      "percent": 69.09
+    },
+    {
+      "file": "evaluation_v2_result_16f_b_twohop.json",
+      "passed": 35,
+      "total": 55,
+      "percent": 63.64
+    },
+    {
+      "file": "evaluation_v2_result_17c1_adaptive_budget.json",
+      "passed": 34,
+      "total": 55,
+      "percent": 61.82
+    }
+  ],
+  "screenshots": {
+    "17f_c_empty_desktop.png": {
+      "width": 1280,
+      "height": 960,
+      "sha256": "81a4f195ee1a798c57ec372375457f14be1765f16990a94d15b287878901303f",
+      "fixture": true
+    },
+    "17f_b_answer_citation_desktop.png": {
+      "width": 1280,
+      "height": 960,
+      "sha256": "bcccb37c043555de1996d1f16d0ed00c95dce78a668b272e19079a7bd6fb3a7a",
+      "fixture": true
+    },
+    "17f_c_restored_citations_desktop.png": {
+      "width": 1280,
+      "height": 960,
+      "sha256": "531815d15f7399b820887f20ecd864a9961b7233733d8e6b05cfe14679c076a5",
+      "fixture": true
+    },
+    "17f_b_document_management_desktop.png": {
+      "width": 1280,
+      "height": 960,
+      "sha256": "a18222f8427490c685f702e74047c6edf2df0e90fd68cbbf620ae38e820cabed",
+      "fixture": true
+    },
+    "17f_d_process_desktop.png": {
+      "width": 1440,
+      "height": 900,
+      "sha256": "7d0b9918d2cde26dfe37f4fde704e64b89974899d6f13865bcfbcbb84f9f571c",
+      "fixture": true
+    },
+    "17f_d_generation_desktop.png": {
+      "width": 1440,
+      "height": 900,
+      "sha256": "0d575398b04ea4e02e0714287758218095ea7e47424acf41f9b9278cb0707246",
+      "fixture": true
+    },
+    "17f_d_process_mobile.png": {
+      "width": 375,
+      "height": 812,
+      "sha256": "2cc90d2ca03631f52da48f79dc65e5c4647b5f1bbf612ac31acc129ba6d03437",
+      "fixture": true
+    }
+  },
+  "secret_audit": {
+    "configured_values_present": true,
+    "files_scanned": 400,
+    "configured_secret_matches": 0,
+    "env_unchanged": true,
+    "ignore_rules_prepared": true,
+    "git_repository_present": false,
+    "limitation": "Configured-value byte scan plus visual review of selected screenshots; not an exhaustive OCR/history/credential audit."
+  },
+  "regression_baseline": {
+    "stage": "17F-D",
+    "python": 424,
+    "frontend": 125,
+    "transport": 5,
+    "total": 554,
+    "failed": 0,
+    "rerun_full_suite": false
+  },
+  "smoke": {
+    "python": 8,
+    "frontend_existing": 125,
+    "javascript_syntax": 4,
+    "failed": 0
+  },
+  "logical_read": "temporary copy only; active SDK never opened",
+  "live_ai_calls": 0,
+  "benchmarks": 0,
+  "reindex": false,
+  "deployment": false
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "at": "2026-10-21T03:29:33.091600+00:00",
+    "http_status": 400,
+    "model": "gpt-6-luna",
+    "text_format": {
+      "format": {
+        "type": "json_object"
+      }
+    },
+    "max_output_tokens": 256,
+    "code": null,
+    "param": "input",
+    "type": "invalid_request_error",
+    "message": "Response input messages must contain the word 'json' in some form to use 'text.format' of type 'json_object'."
+  }
+]

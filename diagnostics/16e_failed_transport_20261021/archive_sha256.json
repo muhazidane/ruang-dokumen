@@ -1,0 +1,12 @@
+{
+  "evaluation_v2_result_16e_full_luna.json": "eca32434a254cb764159b287a68f16bfeb6087d31fc44f40ea2b65481636b2ba",
+  "corpus_full_luna_evaluation_manifest_16e.json": "047ffe805cc09c3eab666c33edac8af88feca216c1eb16e68f7afd78a1ae0155",
+  "corpus_full_luna_preflight_16e.json": "b91503b9cb9a7006cf80f9e39837c794179334cd62203833517c6a817b4ad046",
+  "evaluation_v2_review_16e_full_luna.json": "cd8df6a6033cd5720f6eeca10a84456b14890879a647f4b38a289cf4b8ce7873",
+  "MODEL_CEILING_16E.md": "398f2972250ebab74f6f0a78b14d0afd609ff8f31be1360caf022846f29376b4",
+  "corpus_full_luna_test_integrity_16e.json": "8c70292ce4803dcc63d1d6264e16ed04e703d46b08c95da5f0fd79df1bc29f76",
+  "llm_provider.py": "a1f47a53a5105fe2605d788e99c2c32a38e4c931ac9a256020b127116f916bfb",
+  "test_full_luna.py": "92db55c1df481a595391909b4a1ac0dbd09b9cce42ef0e24035e8c7cd846a6e0",
+  ".qa_16e_tests.log": "8c1ac89cce548c5850b04fe208230e096edd0a1d04c2c9bb73bb75ed4c362eac",
+  ".qa_16e_evaluation.log": "840054c718aac9ce3ff26de8cb29bcf0511324eebc266eb6e1173ae18b8bd6ad"
+}

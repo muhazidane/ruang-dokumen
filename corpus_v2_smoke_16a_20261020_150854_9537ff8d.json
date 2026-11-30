@@ -1,0 +1,1662 @@
+{
+  "stage": "16A",
+  "purpose": "smoke only; not Corpus V2 quality baseline",
+  "generation_model": "qwen3:4b-instruct",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "top_k": 3,
+  "catalog": [
+    {
+      "topic": "Cuti dan Kehadiran",
+      "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Reimbursement dan Perjalanan Dinas",
+      "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Keamanan Akses dan Perangkat",
+      "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Kinerja dan Pengembangan",
+      "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Komunikasi dan Etika Kerja",
+      "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Pengadaan dan Vendor",
+      "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Kebijakan Kompensasi dan Promosi",
+      "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Kebijakan Corporate Card dan Pengeluaran Bisnis",
+      "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Kebijakan Remote Work dan BYOD",
+      "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+      "page_number": 1
+    },
+    {
+      "topic": "Onboarding Mutasi dan Offboarding",
+      "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+      "page_number": 1
+    }
+  ],
+  "results": [
+    {
+      "question": "Berapa hari hak cuti tahunan?",
+      "expected_route": "single_topic",
+      "expected_document_prefixes": [
+        "01"
+      ],
+      "route_before_generation": {
+        "query_type": "single_topic",
+        "topics": [
+          "cuti"
+        ],
+        "subqueries": [
+          "Berapa hari hak cuti tahunan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "result": {
+        "answer": "12 hari kerja",
+        "sources": [],
+        "routing": {
+          "query_type": "single_topic",
+          "topics": [
+            "cuti"
+          ],
+          "subqueries": [
+            "Berapa hari hak cuti tahunan?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "chunk_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+        ],
+        "primary_chunk_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+        ],
+        "context_chunk_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|4|3"
+        ],
+        "query_context": {
+          "original_question": "Berapa hari hak cuti tahunan?",
+          "rewriting_used": false,
+          "standalone_query": "Berapa hari hak cuti tahunan?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 256,
+        "context_groups": [],
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "12 hari kerja",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "12 hari kerja",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 256,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 6,
+              "prompt_eval_count": 1753
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|3"
+          ],
+          "selected_ids": [],
+          "fallback_used": true,
+          "fallback_ids": [],
+          "error": "Selector gagal: Evidence terpilih tidak memiliki kecocokan fakta jawaban."
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "context_files": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 14.544,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                "page_number": 1,
+                "chunk_number": 3
+              },
+              {
+                "chunk_number": 1,
+                "page_number": 2,
+                "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+              },
+              {
+                "chunk_number": 2,
+                "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                "page_number": 4
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.7926299571990967,
+              0.8548812866210938,
+              0.9099239110946655
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Bagaimana aturan perjalanan dinas internasional?",
+      "expected_route": "single_topic",
+      "expected_document_prefixes": [
+        "02"
+      ],
+      "route_before_generation": {
+        "query_type": "single_topic",
+        "topics": [
+          "perjalanan dinas"
+        ],
+        "subqueries": [
+          "Bagaimana aturan perjalanan dinas internasional?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "result": {
+        "answer": "Aturan perjalanan dinas internasional adalah:\n\n- Minimal 10 hari kerja sebelum keberangkatan.\n- Semua perjalanan disetujui oleh atasan langsung dan Head of Division.\n- Perjalanan internasional darurat yang kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan persetujuan dari Director.\n- Perjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak; jika benar-benar darurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.",
+        "sources": [
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 2,
+            "chunk_number": 2,
+            "excerpt": "dengan persetujuan atasan.\n• Pengajuan setelah 30 hari kalender dapat ditolak Finance kecuali ada persetujuan tertulis Head of Division.\n \n2.2 Perjalanan Dinas\n• Domestik: minimal 5 hari kerja sebelum keberangkatan.\n \n• Internasional: minimal 10 hari kerja sebelum keberangkatan.\n \n• Semua perjalanan disetujui atasan langsung dan Head of Division.",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2"
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 2,
+            "chunk_number": 3,
+            "excerpt": "rja sebelum keberangkatan.\n \n• Semua perjalanan disetujui atasan langsung dan Head of Division.\n \n• Perjalanan internasional darurat kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan\n persetujuan Director.\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n \n2.3 Batas Biaya dan Pembayaran\n• Makan",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3"
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 3,
+            "chunk_number": 4,
+            "excerpt": "_Pengembangan.pdf.\n \nCatatan Pengecualian\nPerjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak. Jika benar-benar\ndarurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4"
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 4,
+            "chunk_number": 2,
+            "excerpt": "corporate card.\nFIN-SOP-002-V2 + 08\nTransaksi pribadi tercampur dengan\nbiaya bisnis.\nBagian pribadi tidak boleh direimburse dan harus\ndipisahkan.\nFIN-SOP-002-V2\n5. Ringkasan Praktis\n• Reimbursement: maksimal 30 hari kalender setelah transaksi.\n \n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n \n• Darurat inte",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+          }
+        ],
+        "routing": {
+          "query_type": "single_topic",
+          "topics": [
+            "perjalanan dinas"
+          ],
+          "subqueries": [
+            "Bagaimana aturan perjalanan dinas internasional?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "chunk_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|3"
+        ],
+        "primary_chunk_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|3"
+        ],
+        "context_chunk_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|3"
+        ],
+        "query_context": {
+          "original_question": "Bagaimana aturan perjalanan dinas internasional?",
+          "rewriting_used": false,
+          "standalone_query": "Bagaimana aturan perjalanan dinas internasional?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 256,
+        "context_groups": [],
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "Aturan perjalanan dinas internasional adalah:\n\n- Minimal 10 hari kerja sebelum keberangkatan.\n- Semua perjalanan disetujui oleh atasan langsung dan Head of Division.\n- Perjalanan internasional darurat yang kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan persetujuan dari Director.\n- Perjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak; jika benar-benar darurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "Aturan perjalanan dinas internasional adalah:\n\n- Minimal 10 hari kerja sebelum keberangkatan.\n- Semua perjalanan disetujui oleh atasan langsung dan Head of Division.\n- Perjalanan internasional darurat yang kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan persetujuan dari Director.\n- Perjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak; jika benar-benar darurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 256,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 147,
+              "prompt_eval_count": 1661
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|3"
+          ],
+          "selected_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+          ],
+          "fallback_used": false,
+          "fallback_ids": [],
+          "error": null
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "context_files": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 14.274,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|3"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "chunk_number": 4,
+                "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                "page_number": 3
+              },
+              {
+                "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                "page_number": 2,
+                "chunk_number": 3
+              },
+              {
+                "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                "chunk_number": 3,
+                "page_number": 4
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.9185541868209839,
+              0.9401301741600037,
+              0.9961229562759399
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Apa informasi tentang gaji atau kompensasi?",
+      "expected_route": "single_topic",
+      "expected_document_prefixes": [
+        "07"
+      ],
+      "route_before_generation": {
+        "query_type": "single_topic",
+        "topics": [
+          "kompensasi"
+        ],
+        "subqueries": [
+          "Apa informasi tentang gaji atau kompensasi?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "result": {
+        "answer": "- Review gaji dilakukan secara reguler satu kali setahun pada bulan April, berdasarkan grade, performa, kondisi pasar, dan anggaran.  \n- Promosi dapat mengakibatkan penyesuaian gaji untuk menempatkan karyawan dalam range grade baru.  \n- Promosi tidak menjamin kenaikan gaji tertentu karena keputusan mempertimbangkan posisi gaji saat ini dan range jabatan baru.  \n- Perubahan kompensasi berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam surat perubahan.  \n- HR menerbitkan surat perubahan sebelum perubahan gaji diberlakukan.  \n- Kinerja adalah salah satu input untuk promosi, bukan satu-satunya syarat.",
+        "sources": [
+          {
+            "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+            "page_number": 1,
+            "chunk_number": 3,
+            "excerpt": "tingkat jabatan yang menjadi salah satu referensi rentang kompensasi.\n \nPrinsip Utama\nReview gaji reguler dilakukan satu kali setahun pada bulan April. Promosi diproses pada siklus Maret dan\nSeptember, tetapi dapat dilakukan di luar siklus untuk kebutuhan bisnis kritis dengan persetujuan CHRO.",
+            "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|3"
+          },
+          {
+            "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "us review gaji, perubahan kompensasi karena promosi, eligibility promosi,\nkeputusan grade, dan komunikasi perubahan kompensasi. Dokumen ini tidak menjamin kenaikan gaji\notomatis.\nDefinisi Kunci\n• Review gaji: evaluasi kompensasi berkala berdasarkan grade, performa, kondisi pasar, dan anggaran.\n \n• Promosi: perpindahan ke level jabatan yang lebih",
+            "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2"
+          },
+          {
+            "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+            "page_number": 2,
+            "chunk_number": 3,
+            "excerpt": "otomatis menjadi promosi; HR melakukan kalibrasi lintas tim.\n \n2.3 Dampak Promosi terhadap Kompensasi\n• Promosi yang disetujui dapat diikuti penyesuaian gaji untuk menempatkan karyawan dalam range grade\n baru.\n• Promosi tidak menjamin persentase kenaikan tertentu karena keputusan mempertimbangkan posisi gaji\n saat ini dan range jabatan baru.\n• Per",
+            "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3"
+          },
+          {
+            "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+            "page_number": 2,
+            "chunk_number": 4,
+            "excerpt": "aikan tertentu karena keputusan mempertimbangkan posisi gaji\n saat ini dan range jabatan baru.\n• Perubahan kompensasi berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam\n surat perubahan.\n• HR menerbitkan surat perubahan sebelum perubahan gaji diberlakukan.\n \nKinerja vs Promosi\nRating kinerja adalah salah satu input",
+            "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4"
+          }
+        ],
+        "routing": {
+          "query_type": "single_topic",
+          "topics": [
+            "kompensasi"
+          ],
+          "subqueries": [
+            "Apa informasi tentang gaji atau kompensasi?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "chunk_ids": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1"
+        ],
+        "primary_chunk_ids": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1"
+        ],
+        "context_chunk_ids": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|3",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4"
+        ],
+        "query_context": {
+          "original_question": "Apa informasi tentang gaji atau kompensasi?",
+          "rewriting_used": false,
+          "standalone_query": "Apa informasi tentang gaji atau kompensasi?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 256,
+        "context_groups": [],
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "- Review gaji dilakukan secara reguler satu kali setahun pada bulan April, berdasarkan grade, performa, kondisi pasar, dan anggaran.  \n- Promosi dapat mengakibatkan penyesuaian gaji untuk menempatkan karyawan dalam range grade baru.  \n- Promosi tidak menjamin kenaikan gaji tertentu karena keputusan mempertimbangkan posisi gaji saat ini dan range jabatan baru.  \n- Perubahan kompensasi berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam surat perubahan.  \n- HR menerbitkan surat perubahan sebelum perubahan gaji diberlakukan.  \n- Kinerja adalah salah satu input untuk promosi, bukan satu-satunya syarat.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "- Review gaji dilakukan secara reguler satu kali setahun pada bulan April, berdasarkan grade, performa, kondisi pasar, dan anggaran.  \n- Promosi dapat mengakibatkan penyesuaian gaji untuk menempatkan karyawan dalam range grade baru.  \n- Promosi tidak menjamin kenaikan gaji tertentu karena keputusan mempertimbangkan posisi gaji saat ini dan range jabatan baru.  \n- Perubahan kompensasi berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam surat perubahan.  \n- HR menerbitkan surat perubahan sebelum perubahan gaji diberlakukan.  \n- Kinerja adalah salah satu input untuk promosi, bukan satu-satunya syarat.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 256,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 179,
+              "prompt_eval_count": 1268
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4"
+          ],
+          "selected_ids": [
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4"
+          ],
+          "fallback_used": false,
+          "fallback_ids": [],
+          "error": null
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      ],
+      "context_files": [
+        "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 12.613,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+                "page_number": 1,
+                "chunk_number": 2
+              },
+              {
+                "chunk_number": 4,
+                "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+                "page_number": 2
+              },
+              {
+                "page_number": 1,
+                "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+                "chunk_number": 1
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.8472906351089478,
+              0.9915379881858826,
+              1.0035114288330078
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Apa aturan penggunaan corporate card?",
+      "expected_route": "single_topic",
+      "expected_document_prefixes": [
+        "08"
+      ],
+      "route_before_generation": {
+        "query_type": "single_topic",
+        "topics": [
+          "corporate card"
+        ],
+        "subqueries": [
+          "Apa aturan penggunaan corporate card?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "result": {
+        "answer": "Aturan penggunaan corporate card adalah:\n\n- Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang.  \n- Bukti dan keterangan bisnis harus diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan.  \n- Transaksi harus dicocokkan dengan bukti dan tujuan bisnis (rekonsiliasi).  \n- Transaksi pribadi tidak boleh diajukan sebagai reimbursement jika telah dibayar dengan corporate card.  \n- Transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu (disputed transaction) harus ditangani sesuai prosedur.",
+        "sources": [
+          {
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "dengan reimbursement pribadi dan procurement.\nDefinisi Kunci\n• Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya\n bisnis.\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n \n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.",
+            "evidence_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|2"
+          },
+          {
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "page_number": 1,
+            "chunk_number": 3,
+            "excerpt": "tidak dikenali atau diperselisihkan oleh pemegang kartu.\n \nPrinsip Utama\nCorporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis\ndiserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang\nrelevan.",
+            "evidence_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3"
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 2,
+            "chunk_number": 4,
+            "excerpt": "asing menggunakan nilai transaksi pada bukti kartu atau kurs Finance pada tanggal\n transaksi.\n• Finance memverifikasi kelengkapan maksimal 3 hari kerja; pengajuan valid dibayar paling lambat 7 hari\n kerja setelah dinyatakan valid.\nCorporate Card\nJika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi\ny",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4"
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 2,
+            "chunk_number": 5,
+            "excerpt": "Jika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi\nyang sama. Ikuti 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf.",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5"
+          }
+        ],
+        "routing": {
+          "query_type": "single_topic",
+          "topics": [
+            "corporate card"
+          ],
+          "subqueries": [
+            "Apa aturan penggunaan corporate card?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "chunk_ids": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5"
+        ],
+        "primary_chunk_ids": [
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5"
+        ],
+        "context_chunk_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|2",
+          "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3"
+        ],
+        "query_context": {
+          "original_question": "Apa aturan penggunaan corporate card?",
+          "rewriting_used": false,
+          "standalone_query": "Apa aturan penggunaan corporate card?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 256,
+        "context_groups": [],
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "Aturan penggunaan corporate card adalah:\n\n- Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang.  \n- Bukti dan keterangan bisnis harus diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan.  \n- Transaksi harus dicocokkan dengan bukti dan tujuan bisnis (rekonsiliasi).  \n- Transaksi pribadi tidak boleh diajukan sebagai reimbursement jika telah dibayar dengan corporate card.  \n- Transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu (disputed transaction) harus ditangani sesuai prosedur.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "Aturan penggunaan corporate card adalah:\n\n- Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang.  \n- Bukti dan keterangan bisnis harus diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan.  \n- Transaksi harus dicocokkan dengan bukti dan tujuan bisnis (rekonsiliasi).  \n- Transaksi pribadi tidak boleh diajukan sebagai reimbursement jika telah dibayar dengan corporate card.  \n- Transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu (disputed transaction) harus ditangani sesuai prosedur.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 256,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 152,
+              "prompt_eval_count": 1174
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|2",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3"
+          ],
+          "selected_ids": [
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|2",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5"
+          ],
+          "fallback_used": false,
+          "fallback_ids": [],
+          "error": null
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      ],
+      "context_files": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 12.107,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "page_number": 1,
+                "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+                "chunk_number": 1
+              },
+              {
+                "page_number": 1,
+                "chunk_number": 3,
+                "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+              },
+              {
+                "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                "page_number": 2,
+                "chunk_number": 5
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.6841838359832764,
+              0.7036857604980469,
+              0.7774419188499451
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Apa aturan penggunaan perangkat pribadi saat remote work?",
+      "expected_route": "single_topic",
+      "expected_document_prefixes": [
+        "09"
+      ],
+      "route_before_generation": {
+        "query_type": "single_topic",
+        "topics": [
+          "remote work dan BYOD"
+        ],
+        "subqueries": [
+          "Apa aturan penggunaan perangkat pribadi saat remote work?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "result": {
+        "answer": "Aturan penggunaan perangkat pribadi saat remote work adalah: BYOD hanya boleh digunakan jika perangkat terdaftar, memakai kontrol keamanan minimum, dan mengakses sistem melalui kanal yang disetujui. Selain itu, harus menggunakan managed profile untuk memisahkan data perusahaan dan data pribadi pada perangkat pribadi.",
+        "sources": [
+          {
+            "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "yang berisi data kerja hilang atau\ndicurigai terkompromi.\nDefinisi Kunci\n• Remote work khusus: kerja dari lokasi di luar pola WFH reguler, termasuk luar kota atau luar negeri.\n \n• BYOD: penggunaan perangkat milik pribadi untuk mengakses sistem atau data perusahaan.\n \n• Managed profile: area kerja terkelola pada perangkat pribadi untuk memisahkan da",
+            "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2"
+          },
+          {
+            "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+            "page_number": 1,
+            "chunk_number": 3,
+            "excerpt": "Managed profile: area kerja terkelola pada perangkat pribadi untuk memisahkan data perusahaan dan data\n pribadi.\nPrinsip Utama\nWFH reguler tetap mengikuti batas maksimal 2 hari kerja per minggu pada dokumen 01. BYOD hanya\nboleh digunakan jika perangkat terdaftar, memakai kontrol keamanan minimum, dan mengakses sistem\nmelalui kanal yang disetujui.",
+            "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+          }
+        ],
+        "routing": {
+          "query_type": "single_topic",
+          "topics": [
+            "remote work dan BYOD"
+          ],
+          "subqueries": [
+            "Apa aturan penggunaan perangkat pribadi saat remote work?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "chunk_ids": [
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|3"
+        ],
+        "primary_chunk_ids": [
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|3"
+        ],
+        "context_chunk_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|4",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+        ],
+        "query_context": {
+          "original_question": "Apa aturan penggunaan perangkat pribadi saat remote work?",
+          "rewriting_used": false,
+          "standalone_query": "Apa aturan penggunaan perangkat pribadi saat remote work?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 256,
+        "context_groups": [],
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "Aturan penggunaan perangkat pribadi saat remote work adalah: BYOD hanya boleh digunakan jika perangkat terdaftar, memakai kontrol keamanan minimum, dan mengakses sistem melalui kanal yang disetujui. Selain itu, harus menggunakan managed profile untuk memisahkan data perusahaan dan data pribadi pada perangkat pribadi.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "Aturan penggunaan perangkat pribadi saat remote work adalah: BYOD hanya boleh digunakan jika perangkat terdaftar, memakai kontrol keamanan minimum, dan mengakses sistem melalui kanal yang disetujui. Selain itu, harus menggunakan managed profile untuk memisahkan data perusahaan dan data pribadi pada perangkat pribadi.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 256,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 85,
+              "prompt_eval_count": 1464
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|3|4",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+          ],
+          "selected_ids": [
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+          ],
+          "fallback_used": false,
+          "fallback_ids": [],
+          "error": null
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      ],
+      "context_files": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 10.525,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|3|3"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "page_number": 1,
+                "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+                "chunk_number": 2
+              },
+              {
+                "chunk_number": 1,
+                "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+                "page_number": 1
+              },
+              {
+                "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                "page_number": 3,
+                "chunk_number": 3
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.7197966575622559,
+              0.757717490196228,
+              0.7816088795661926
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Apa yang dilakukan ketika karyawan keluar dari perusahaan?",
+      "expected_route": "single_topic",
+      "expected_document_prefixes": [
+        "10"
+      ],
+      "route_before_generation": {
+        "query_type": "single_topic",
+        "topics": [
+          "onboarding, mutasi dan offboarding"
+        ],
+        "subqueries": [
+          "Apa yang dilakukan ketika karyawan keluar dari perusahaan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "result": {
+        "answer": "Ketika karyawan keluar dari perusahaan, proses offboarding dilakukan, yang mencakup penutupan akses, pengembalian aset, handover, dan administrasi ketika hubungan kerja berakhir. Akses dicabut paling lambat akhir hari kerja terakhir dan aset perusahaan dikembalikan sesuai jadwal.",
+        "sources": [
+          {
+            "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "ketika karyawan keluar.\nDefinisi Kunci\n• Onboarding: proses persiapan akses, perangkat, dan administrasi karyawan baru.\n \n• Mutasi: perpindahan peran atau unit yang dapat mengubah kebutuhan akses dan tanggung jawab.\n \n• Offboarding: proses penutupan akses, pengembalian aset, handover, dan administrasi ketika hubungan\n kerja berakhir.\nPrinsip Utama",
+            "evidence_id": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2"
+          },
+          {
+            "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+            "page_number": 1,
+            "chunk_number": 3,
+            "excerpt": "gembalian aset, handover, dan administrasi ketika hubungan\n kerja berakhir.\nPrinsip Utama\nAkses diberikan berdasarkan kebutuhan peran dan harus ditinjau ketika peran berubah. Pada\noffboarding, akses dicabut paling lambat akhir hari kerja terakhir dan aset perusahaan dikembalikan\nsesuai jadwal.",
+            "evidence_id": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3"
+          }
+        ],
+        "routing": {
+          "query_type": "single_topic",
+          "topics": [
+            "onboarding, mutasi dan offboarding"
+          ],
+          "subqueries": [
+            "Apa yang dilakukan ketika karyawan keluar dari perusahaan?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "chunk_ids": [
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|5"
+        ],
+        "primary_chunk_ids": [
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|5"
+        ],
+        "context_chunk_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|4",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|2|5",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|1",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+          "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3"
+        ],
+        "query_context": {
+          "original_question": "Apa yang dilakukan ketika karyawan keluar dari perusahaan?",
+          "rewriting_used": false,
+          "standalone_query": "Apa yang dilakukan ketika karyawan keluar dari perusahaan?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 256,
+        "context_groups": [],
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "Ketika karyawan keluar dari perusahaan, proses offboarding dilakukan, yang mencakup penutupan akses, pengembalian aset, handover, dan administrasi ketika hubungan kerja berakhir. Akses dicabut paling lambat akhir hari kerja terakhir dan aset perusahaan dikembalikan sesuai jadwal.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "Ketika karyawan keluar dari perusahaan, proses offboarding dilakukan, yang mencakup penutupan akses, pengembalian aset, handover, dan administrasi ketika hubungan kerja berakhir. Akses dicabut paling lambat akhir hari kerja terakhir dan aset perusahaan dikembalikan sesuai jadwal.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 256,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 82,
+              "prompt_eval_count": 1176
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|4",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|5",
+            "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|1",
+            "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+            "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3"
+          ],
+          "selected_ids": [
+            "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+            "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3"
+          ],
+          "fallback_used": false,
+          "fallback_ids": [],
+          "error": null
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      ],
+      "context_files": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 10.077,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3",
+              "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|5"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "chunk_number": 3,
+                "page_number": 1,
+                "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+              },
+              {
+                "chunk_number": 2,
+                "page_number": 1,
+                "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+              },
+              {
+                "chunk_number": 5,
+                "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                "page_number": 2
+              }
+            ]
+          ],
+          "distances": [
+            [
+              1.0299535989761353,
+              1.0754601955413818,
+              1.1318930387496948
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Jelaskan promosi dan pelatihan.",
+      "expected_route": "multi_topic",
+      "expected_document_prefixes": [
+        "07",
+        "04"
+      ],
+      "route_before_generation": {
+        "query_type": "multi_topic",
+        "topics": [
+          "promosi",
+          "pengembangan karyawan"
+        ],
+        "subqueries": [
+          "Apa kebijakan dan persyaratan promosi atau kenaikan jabatan karyawan?",
+          "Bagaimana ketentuan pengembangan dan pelatihan karyawan?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "result": {
+        "answer": "1. Promosi:  \nKaryawan harus memiliki minimal 12 bulan pada role saat ini, dua evaluasi kuartal terakhir dengan rating Meets Expectations atau lebih tinggi, tidak memiliki PIP aktif, dan ada kebutuhan role/grade serta anggaran yang disetujui. Promosi diproses secara reguler pada Maret dan September, dan tidak menjamin persentase kenaikan tertentu karena keputusan mempertimbangkan posisi gaji saat ini dan range jabatan baru.\n\n2. Pengembangan karyawan:  \nPelatihan minimal harus diajukan 10 hari kerja sebelum pelaksanaan dan harus relevan dengan rencana pengembangan. Biaya pelatihan pribadi dapat direimburse jika telah mendapat approval, dengan pelatihan lebih dari Rp2,5 juta membutuhkan approval dari atasan langsung dan Head of Division.",
+        "sources": [
+          {
+            "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+            "page_number": 2,
+            "chunk_number": 3,
+            "excerpt": "otomatis menjadi promosi; HR melakukan kalibrasi lintas tim.\n \n2.3 Dampak Promosi terhadap Kompensasi\n• Promosi yang disetujui dapat diikuti penyesuaian gaji untuk menempatkan karyawan dalam range grade\n baru.\n• Promosi tidak menjamin persentase kenaikan tertentu karena keputusan mempertimbangkan posisi gaji\n saat ini dan range jabatan baru.\n• Per",
+            "evidence_id": "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3"
+          },
+          {
+            "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+            "page_number": 3,
+            "chunk_number": 2,
+            "excerpt": "relevan dengan rencana\npengembangan.\nPelatihan > Rp2,5 juta\nAtasan langsung + Head of Division.\nBiaya pribadi dapat direimburse jika\napproval ada.\nPengajuan pelatihan\nMinimal 10 hari kerja sebelumnya.\nProgram wajib perusahaan dapat\ndikecualikan oleh HR.\nPIP\n60 hari kalender.\nCheckpoint minimal setiap dua\nminggu; promosi ditunda selama PIP\naktif.",
+            "evidence_id": "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2"
+          }
+        ],
+        "routing": {
+          "query_type": "multi_topic",
+          "topics": [
+            "promosi",
+            "pengembangan karyawan"
+          ],
+          "subqueries": [
+            "Apa kebijakan dan persyaratan promosi atau kenaikan jabatan karyawan?",
+            "Bagaimana ketentuan pengembangan dan pelatihan karyawan?"
+          ],
+          "retrieval_used": "top_3_per_topic"
+        },
+        "chunk_ids": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2"
+        ],
+        "primary_chunk_ids": [
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2"
+        ],
+        "context_chunk_ids": [
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|2|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|3|1",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|3|3",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|2",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|2",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+          "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|4"
+        ],
+        "query_context": {
+          "original_question": "Jelaskan promosi dan pelatihan.",
+          "rewriting_used": false,
+          "standalone_query": "Jelaskan promosi dan pelatihan.",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 512,
+        "context_groups": [
+          {
+            "topic": "promosi",
+            "focus": "Jelaskan promosi",
+            "subquery": "Apa kebijakan dan persyaratan promosi atau kenaikan jabatan karyawan?",
+            "chunk_ids": [
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|2|3",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|2",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|2",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|4"
+            ]
+          },
+          {
+            "topic": "pengembangan karyawan",
+            "focus": "pelatihan",
+            "subquery": "Bagaimana ketentuan pengembangan dan pelatihan karyawan?",
+            "chunk_ids": [
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|3|1",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|3|3"
+            ]
+          }
+        ],
+        "verification": {
+          "verification_required": true,
+          "draft_answer": "1. Promosi:  \nKaryawan harus memiliki minimal 12 bulan pada role saat ini, dua evaluasi kuartal terakhir dengan rating Meets Expectations atau lebih tinggi, tidak memiliki PIP aktif, dan ada kebutuhan role/grade serta anggaran yang disetujui. Promosi diproses secara reguler pada Maret dan September, dan tidak menjamin persentase kenaikan tertentu karena keputusan mempertimbangkan posisi gaji saat ini dan range jabatan baru.\n\n2. Pengembangan karyawan:  \nPelatihan minimal harus diajukan 10 hari kerja sebelum pelaksanaan dan harus relevan dengan rencana pengembangan. Biaya pelatihan pribadi dapat direimburse jika telah mendapat approval, dengan pelatihan lebih dari Rp2,5 juta membutuhkan approval dari atasan langsung dan Head of Division.",
+          "verifier_verdict": "pass",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "1. Promosi:  \nKaryawan harus memiliki minimal 12 bulan pada role saat ini, dua evaluasi kuartal terakhir dengan rating Meets Expectations atau lebih tinggi, tidak memiliki PIP aktif, dan ada kebutuhan role/grade serta anggaran yang disetujui. Promosi diproses secara reguler pada Maret dan September, dan tidak menjamin persentase kenaikan tertentu karena keputusan mempertimbangkan posisi gaji saat ini dan range jabatan baru.\n\n2. Pengembangan karyawan:  \nPelatihan minimal harus diajukan 10 hari kerja sebelum pelaksanaan dan harus relevan dengan rencana pengembangan. Biaya pelatihan pribadi dapat direimburse jika telah mendapat approval, dengan pelatihan lebih dari Rp2,5 juta membutuhkan approval dari atasan langsung dan Head of Division.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 512,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 199,
+              "prompt_eval_count": 3323
+            },
+            {
+              "phase": "verifier",
+              "num_predict": 192,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 7,
+              "prompt_eval_count": 3601
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|2|3",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|3|1",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|3|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|2",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|2",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|4"
+          ],
+          "selected_ids": [
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2"
+          ],
+          "fallback_used": true,
+          "fallback_ids": [
+            "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+            "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2"
+          ],
+          "error": "Selector gagal: Evidence ID tidak valid atau berada di luar final context."
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      ],
+      "context_files": [
+        "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 23.877,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+              "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "chunk_number": 3,
+                "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+                "page_number": 2
+              },
+              {
+                "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+                "chunk_number": 3,
+                "page_number": 4
+              },
+              {
+                "page_number": 2,
+                "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+                "chunk_number": 4
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.9396675825119019,
+              0.9770551919937134,
+              0.9774717092514038
+            ]
+          ]
+        },
+        {
+          "ids": [
+            [
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+              "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "chunk_number": 1,
+                "page_number": 1,
+                "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+              },
+              {
+                "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+                "page_number": 1,
+                "chunk_number": 2
+              },
+              {
+                "chunk_number": 2,
+                "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+                "page_number": 3
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.9865483045578003,
+              1.0246086120605469,
+              1.0911376476287842
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Jelaskan remote work dan keamanan perangkat.",
+      "expected_route": "multi_topic",
+      "expected_document_prefixes": [
+        "09",
+        "03"
+      ],
+      "route_before_generation": {
+        "query_type": "multi_topic",
+        "topics": [
+          "remote work dan BYOD",
+          "keamanan akun"
+        ],
+        "subqueries": [
+          "Apa kebijakan remote work dan BYOD atau penggunaan perangkat pribadi?",
+          "Apa ketentuan keamanan akun, akses, kata sandi, dan perangkat kantor?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "result": {
+        "answer": "1. Remote work dan BYOD: Remote work khusus merujuk pada kerja dari lokasi di luar pola WFH reguler, seperti luar kota atau luar negeri. Penggunaan perangkat pribadi (BYOD) hanya diperbolehkan jika perangkat terdaftar, memenuhi kontrol keamanan minimum, dan mengakses sistem melalui kanal yang disetujui.\n\n2. Keamanan perangkat: Akun kerja bersifat pribadi dan tidak boleh dipinjamkan, dengan kata sandi minimal 12 karakter yang tidak sama dengan akun pribadi. Kehilangan perangkat atau akses tidak sah harus dilaporkan maksimal 1 jam setelah diketahui.",
+        "sources": [
+          {
+            "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "pekerjaan, VPN,\npenyimpanan data, lokasi kerja, serta respons ketika perangkat pribadi yang berisi data kerja hilang atau\ndicurigai terkompromi.\nDefinisi Kunci\n• Remote work khusus: kerja dari lokasi di luar pola WFH reguler, termasuk luar kota atau luar negeri.\n \n• BYOD: penggunaan perangkat milik pribadi untuk mengakses sistem atau data",
+            "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2"
+          },
+          {
+            "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+            "page_number": 2,
+            "chunk_number": 1,
+            "excerpt": "2\n2. Ketentuan Operasional\n2.1 Akun dan Autentikasi\n• Akun kerja bersifat pribadi dan tidak boleh dipinjamkan.\n \n• Password minimal 12 karakter dan tidak boleh sama dengan akun pribadi.\n \n• Rotasi 90 hari hanya berlaku pada sistem yang masih mewajibkannya.\n \n• OTP, recovery code, token akses, dan password tidak boleh dibagikan melalui kanal",
+            "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1"
+          },
+          {
+            "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+            "page_number": 1,
+            "chunk_number": 3,
+            "excerpt": "Managed profile: area kerja terkelola pada perangkat pribadi untuk memisahkan data perusahaan dan data\n pribadi.\nPrinsip Utama\nWFH reguler tetap mengikuti batas maksimal 2 hari kerja per minggu pada dokumen 01. BYOD hanya\nboleh digunakan jika perangkat terdaftar, memakai kontrol keamanan minimum, dan mengakses sistem\nmelalui kanal yang disetujui.",
+            "evidence_id": "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+          },
+          {
+            "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+            "page_number": 3,
+            "chunk_number": 2,
+            "excerpt": "bisnis + masa berlaku; review\nmaksimal 90 hari.\nDapat dicabut lebih cepat bila peran\nberubah.\nAkses vendor\nSponsor internal; default maksimal 30 hari.\nPerpanjangan harus tertulis.\nInsiden keamanan\nLapor maksimal 1 jam setelah diketahui.\nKehilangan perangkat juga meminta\nblokir akun/sesi aktif.\nReferensi Silang\n• 09_Kebijakan_Remote_Work_dan_BYOD",
+            "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2"
+          },
+          {
+            "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+            "page_number": 3,
+            "chunk_number": 3,
+            "excerpt": "untuk perangkat pribadi, VPN, dan remote work.\n \n• 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf untuk pemberian dan pencabutan akses sepanjang siklus\n karyawan.\n• 05_SOP_Komunikasi_dan_Etika_Kerja.pdf untuk penanganan informasi rahasia dan komunikasi insiden.\n \nCatatan Pengecualian\nBatas pelaporan 1 jam adalah",
+            "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3"
+          },
+          {
+            "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+            "page_number": 3,
+            "chunk_number": 4,
+            "excerpt": "ran 1 jam adalah batas maksimum. Untuk kehilangan perangkat atau akses aktif yang\ndiduga disalahgunakan, tindakan sebaiknya dilakukan segera dan tidak menunggu satu jam.",
+            "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|4"
+          }
+        ],
+        "routing": {
+          "query_type": "multi_topic",
+          "topics": [
+            "remote work dan BYOD",
+            "keamanan akun"
+          ],
+          "subqueries": [
+            "Apa kebijakan remote work dan BYOD atau penggunaan perangkat pribadi?",
+            "Apa ketentuan keamanan akun, akses, kata sandi, dan perangkat kantor?"
+          ],
+          "retrieval_used": "top_3_per_topic"
+        },
+        "chunk_ids": [
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1"
+        ],
+        "primary_chunk_ids": [
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1"
+        ],
+        "context_chunk_ids": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|3",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|4",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+          "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+        ],
+        "query_context": {
+          "original_question": "Jelaskan remote work dan keamanan perangkat.",
+          "rewriting_used": false,
+          "standalone_query": "Jelaskan remote work dan keamanan perangkat.",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "generation_budget": 512,
+        "context_groups": [
+          {
+            "topic": "remote work dan BYOD",
+            "focus": "Jelaskan remote work",
+            "subquery": "Apa kebijakan remote work dan BYOD atau penggunaan perangkat pribadi?",
+            "chunk_ids": [
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|4",
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+            ]
+          },
+          {
+            "topic": "keamanan akun",
+            "focus": "keamanan perangkat",
+            "subquery": "Apa ketentuan keamanan akun, akses, kata sandi, dan perangkat kantor?",
+            "chunk_ids": [
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|3",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2"
+            ]
+          }
+        ],
+        "verification": {
+          "verification_required": true,
+          "draft_answer": "1. Remote work dan BYOD: Remote work khusus merujuk pada kerja dari lokasi di luar pola WFH reguler, seperti luar kota atau luar negeri. Penggunaan perangkat pribadi (BYOD) hanya diperbolehkan jika perangkat terdaftar, memenuhi kontrol keamanan minimum, dan mengakses sistem melalui kanal yang disetujui.\n\n2. Keamanan perangkat: Akun kerja bersifat pribadi dan tidak boleh dipinjamkan, dengan kata sandi minimal 12 karakter yang tidak sama dengan akun pribadi. Kehilangan perangkat atau akses tidak sah harus dilaporkan maksimal 1 jam setelah diketahui.",
+          "verifier_verdict": "pass",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "1. Remote work dan BYOD: Remote work khusus merujuk pada kerja dari lokasi di luar pola WFH reguler, seperti luar kota atau luar negeri. Penggunaan perangkat pribadi (BYOD) hanya diperbolehkan jika perangkat terdaftar, memenuhi kontrol keamanan minimum, dan mengakses sistem melalui kanal yang disetujui.\n\n2. Keamanan perangkat: Akun kerja bersifat pribadi dan tidak boleh dipinjamkan, dengan kata sandi minimal 12 karakter yang tidak sama dengan akun pribadi. Kehilangan perangkat atau akses tidak sah harus dilaporkan maksimal 1 jam setelah diketahui.",
+          "token_usage": [
+            {
+              "phase": "generation",
+              "num_predict": 512,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 173,
+              "prompt_eval_count": 2799
+            },
+            {
+              "phase": "verifier",
+              "num_predict": 192,
+              "model": "qwen3:4b-instruct",
+              "done_reason": "stop",
+              "eval_count": 7,
+              "prompt_eval_count": 3010
+            }
+          ]
+        },
+        "citation": {
+          "candidate_ids": [
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|3",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|4",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3"
+          ],
+          "selected_ids": [
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+            "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+            "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|4"
+          ],
+          "fallback_used": false,
+          "fallback_ids": [],
+          "error": null
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      ],
+      "context_files": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      ],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 21.987,
+      "semantic_queries": [
+        {
+          "ids": [
+            [
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+              "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+                "chunk_number": 2,
+                "page_number": 1
+              },
+              {
+                "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+                "page_number": 1,
+                "chunk_number": 1
+              },
+              {
+                "chunk_number": 3,
+                "page_number": 3,
+                "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.6478173732757568,
+              0.6554275751113892,
+              0.9464268088340759
+            ]
+          ]
+        },
+        {
+          "ids": [
+            [
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+              "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1"
+            ]
+          ],
+          "metadatas": [
+            [
+              {
+                "page_number": 1,
+                "chunk_number": 1,
+                "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+              },
+              {
+                "page_number": 1,
+                "chunk_number": 2,
+                "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+              },
+              {
+                "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+                "chunk_number": 1,
+                "page_number": 2
+              }
+            ]
+          ],
+          "distances": [
+            [
+              0.8511582612991333,
+              0.9172657132148743,
+              0.9289798736572266
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "question": "Topik apa saja yang bisa saya tanyakan?",
+      "expected_route": "overview",
+      "expected_document_prefixes": [],
+      "route_before_generation": {
+        "query_type": "overview",
+        "topics": [],
+        "subqueries": [],
+        "retrieval_used": "knowledge_catalog"
+      },
+      "result": {
+        "answer": "Anda dapat bertanya tentang 10 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor\n7. Kebijakan Kompensasi dan Promosi\n8. Kebijakan Corporate Card dan Pengeluaran Bisnis\n9. Kebijakan Remote Work dan BYOD\n10. Onboarding Mutasi dan Offboarding",
+        "sources": [
+          {
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+            "page_number": 1
+          },
+          {
+            "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+            "page_number": 1
+          }
+        ],
+        "routing": {
+          "query_type": "overview",
+          "topics": [],
+          "subqueries": [],
+          "retrieval_used": "knowledge_catalog"
+        },
+        "chunk_ids": [],
+        "primary_chunk_ids": [],
+        "context_chunk_ids": [],
+        "query_context": {
+          "original_question": "Topik apa saja yang bisa saya tanyakan?",
+          "rewriting_used": false,
+          "standalone_query": "Topik apa saja yang bisa saya tanyakan?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        }
+      },
+      "routing_as_requested": true,
+      "primary_files": [],
+      "context_files": [],
+      "expected_documents_in_primary": true,
+      "elapsed_seconds": 0.006,
+      "semantic_queries": []
+    }
+  ],
+  "database_unchanged": true,
+  "pipeline_unchanged": true,
+  "historical_files_unchanged": true,
+  "finished_at": "2026-10-20T08:10:55.014416+00:00"
+}

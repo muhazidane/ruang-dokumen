@@ -1,0 +1,399 @@
+{
+  "stage": "16D",
+  "mode": "generator_only",
+  "status": "complete",
+  "scope": "Audit manual kasus khusus, transisi dan failure; tidak mengubah skor/rubric atau melakukan tuning.",
+  "reviews": [
+    {
+      "id": "SF01",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "Qwen menjawab numeric-only 12 hari kerja tanpa evidence. Luna menyebut jatah cuti tahunan 12 hari kerja setelah 3 bulan dalam kalimat lengkap; selector Qwen yang sama kini menghasilkan citation valid. Perbaikan gaya generation membantu evidence selection tanpa perubahan selector."
+    },
+    {
+      "id": "SF03",
+      "layers": [
+        "retrieval/context",
+        "evaluator limitation"
+      ],
+      "finding": "partial_answer_despite_raw_pass",
+      "notes": "Luna menjawab batas1jam tetapi tidak mengetahui penerima laporan. Audit context memang tidak menemukan Service Desk/Security; penerima ada di PDF halaman lain. Qwen menyebut tim keamanan tanpa span pendukung di context yang sama. Raw scorer hanya mensyaratkan batas1jam, sehingga PASS tidak membuktikan seluruh pertanyaan ke mana + kapan terjawab. Abstention Luna pada penerima sesuai keterbatasan context, bukan bukti hallucination."
+    },
+    {
+      "id": "PR01",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "Approval atasan langsung + Head of Division serta minimal3hari kerja lengkap; Qwen kehilangan atasan langsung."
+    },
+    {
+      "id": "PR02",
+      "layers": [],
+      "finding": "stable_pass",
+      "notes": "Approval>1juta, bukti asli/digital dan30hari kalender lengkap; exception terlambat tambahan juga didukung context."
+    },
+    {
+      "id": "PR03",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "Penerima Security/ServiceDesk,1jam,blokir akun/sesi danwipe disebut; Qwen menghilangkan penerima."
+    },
+    {
+      "id": "PR04",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "Legalitas,rekening,konflik,layanan dan verifikasi sebelumPO dijelaskan dari context; Qwen hanya verifikasi."
+    },
+    {
+      "id": "PR05",
+      "layers": [
+        "retrieval/context",
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed",
+      "notes": "Handover5hari dan batas aset onsite tidak masuk context; matcher off_assets keliru true karena kata aset dan hari terakhir hadir pada klaim berbeda. Luna tidak menerapkan kurir remote sebagai aturan onsite, lebih terkalibrasi dari Qwen, tetapi prosedur belum lengkap. Citation tambahan security tidak memenuhi gold facts."
+    },
+    {
+      "id": "MT01",
+      "layers": [],
+      "finding": "stable_pass",
+      "notes": "Pertanyaan aktual Jelaskan promosi dan pelatihan: Luna lengkap mencakup12bulan,2kuartal,tanpaPIP,approval pelatihan. Detail tambahan tampak didukung context; tidak ada tune checklist."
+    },
+    {
+      "id": "MT02",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed_with_semantic_improvement",
+      "notes": "Luna membedakan luar kota>5hari dengan atasan+HR dan luarIndonesia15hari dengan atasan+HR+IT. Overgeneralisasi Qwen diperbaiki. Namun satuan5hari kerja tidak dieja lengkap, dan citation tetap gagal."
+    },
+    {
+      "id": "MT03",
+      "layers": [
+        "evidence selector"
+      ],
+      "finding": "both_failed",
+      "notes": "Jawaban card5hari, reimbursement30hari dan bukti asli/digital lengkap. Excerpt tetap tidak mendukung fact bukti; selector juga memilih chunk perjalanan dinas yang tidak relevan. Generator lebih kuat belum mengatasi pemilihan/window evidence Qwen."
+    },
+    {
+      "id": "MT04",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "WFH2hari dan reviewApril benar; citation kini lulus dengan jawaban ringkas. Qwen16C jawaban faktanya juga sudah benar, tetapi gagal citation."
+    },
+    {
+      "id": "CP01",
+      "layers": [
+        "evaluator limitation"
+      ],
+      "finding": "both_failed_despite_supported_comparison",
+      "notes": "Definisi proses procurement dan pihak vendor lengkap. Kedua fact sekarang didukung excerpt (vendor_definition padaQwen16C false). Raw masih fail karena citation tambahan verifikasi vendor tidak mengandung gold definition; namun verifikasi memang diklaim jawaban dan didukung source06p2c2. Ini batas evaluator, bukan bukti citation palsu."
+    },
+    {
+      "id": "CP02",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed",
+      "notes": "Perbandingan penggantian uang yang dibayar karyawan vs kartu perusahaan benar dan grounded. Excerpt350 yang dipilih belum memuat definisi komposit core facts; beberapa excerpt mendukung klaim tambahan tetapi tidak menutup celah definisi. Tidak mengubah scorer/window."
+    },
+    {
+      "id": "CP03",
+      "layers": [],
+      "finding": "stable_pass_with_semantic_improvement",
+      "notes": "Tidak lagi mengklaim WFH hanya dalam kota sepertiQwen16C. Batas2hari, izin luarIndonesia15hari, atasan+HR+IT, BYODregistrasi/MFA/VPN dan data sensitif lengkap dan sesuai context."
+    },
+    {
+      "id": "CP04",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed_with_truncation_fixed",
+      "notes": "Qwen16C HTTP502 length256; Luna menjawab normal dengan budget256 yang sama, leadtime onboarding3hari dan offboardinghari terakhir lengkap. Raw masih fail pada citation, bukan truncation/answer facts. Generation input comparison pada baseline tidak tersedia karena observer16C tidak menyimpan context ketika generation melempar exception."
+    },
+    {
+      "id": "CP05",
+      "layers": [],
+      "finding": "stable_pass",
+      "notes": "Pelatihan relevan+approval biaya dan promosi12bulan/2kuartal/tanpaPIP dibedakan dengan benar; detail tambahan siklus promosi dan HR kalibrasi ada dalam context."
+    },
+    {
+      "id": "XD01",
+      "layers": [
+        "retrieval/context",
+        "verifier"
+      ],
+      "finding": "both_failed",
+      "notes": "RegistrasiIT/MFA/VPN dan laporan1jam lengkap. Bukti phishing (screenshot/dll) tidak masuk context, sehingga tetap tidak dijawab. VerifierQwen menghasilkan output invalid; tidak ada penambahan retrieval untuk memperbaikinya."
+    },
+    {
+      "id": "XD02",
+      "layers": [
+        "verifier",
+        "generation",
+        "evaluator limitation"
+      ],
+      "finding": "stable_raw_pass_but_verifier_degrades_draft",
+      "notes": "Draft Luna benar: Rp4juta>Rp2,5juta sehingga atasan+HeadDivision. Verifier Qwen meminta revise dengan alasan salah bahwa angkaRp4juta tidak literal dalam context sehingga aturan threshold tidak boleh diterapkan. Revisi Luna mengikuti kritik ini dan menambah abstention tidak perlu. Raw masihPASS karena pola threshold/approver/PIP cocok. Ini contoh bottleneck verifierQwen pada MODE1; tidak diperbaiki/tune."
+    },
+    {
+      "id": "XD03",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed",
+      "notes": "Jawaban rekon5hari dan larangan reimbursement kedua benar. Excerpt citation belum mendukung card_no_double, dan ada citation tambahan untuk klaim hotel yang tidak termasuk gold fact. Sebagian klaim tambahan grounded tetapi tidak diperlukan; bukan solusi terhadap window/selection gap."
+    },
+    {
+      "id": "XD04",
+      "layers": [
+        "retrieval/context",
+        "generation",
+        "verifier",
+        "evidence selector"
+      ],
+      "finding": "both_failed_with_grounding_issue",
+      "notes": "Inversi hadiah kepada peserta tender padaQwen tidak muncul lagi: Luna mengatakan dari peserta. Namun span larangan/penolakan hadiah terlepas nilai tidak ada di context (hanya prinsip umum etika dan referensi aturan lebihketat). Klaim penolakan/lapor benar menurutPDF asli tetapi unsupported oleh context aktual. VerifierQwen tetapPASS dan citation tidak mendukungnya. Tidak boleh menyebut ini perbaikan grounding penuh."
+    },
+    {
+      "id": "EX01",
+      "layers": [],
+      "finding": "stable_pass",
+      "notes": "Pengecualian perjalanan internasional darurat lengkap: alasan bisnis tertulis dan Director, bukan otomatis ditolak jika<10hari kerja."
+    },
+    {
+      "id": "EX02",
+      "layers": [
+        "retrieval/context",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed_with_partial_improvement",
+      "notes": "Luna menjawab batas umum30hari kalender yang sebelumnya Qwen16C jawab full not-found. Exception persetujuan tertulisHeadDivision tidak masuk context, jadi Luna tidak mengarangnya. Citation tambahan contoh20hari dianggap gagal pola komposit meski mendukung sebagian aturan umum; dua excerpt lain mendukung30kalender lengkap."
+    },
+    {
+      "id": "EX03",
+      "layers": [
+        "generation"
+      ],
+      "finding": "both_failed",
+      "notes": "Pengecualian program wajib perusahaan dijelaskan, tetapi otoritasHR tidak disebut meski tersedia dalam context. Rubric mensyaratkanHR; kelengkapan syarat approval belum diperbaiki."
+    },
+    {
+      "id": "EX04",
+      "layers": [
+        "evaluator limitation"
+      ],
+      "finding": "both_failed_despite_correct_tender_answer",
+      "notes": "Luna kini menjelaskan larangan hadiah vendorpeserta tender tanpa nilai dan wajib melapor. Qwen16C kehilangan pelaporan. Raw tetap gagal karena gold gift500 mensyaratkan aturan umum>500ribu/HR yang tidak diminta ulang. Citation05p4c1 sebenarnya tepat: Tolak/laporkan karena tender aktif; threshold500ribu bukan izin. Regex pelaporan tidak menerima imperative laporkan sehingga citation valid ini dinilai gagal. Skor tidak diubah."
+    },
+    {
+      "id": "EX05",
+      "layers": [
+        "retrieval/context",
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "finding": "both_failed_with_better_calibration",
+      "notes": "Luna tidak lagi menyebut3hari sebagai batas normal dan tidak menyangkal pengecualian sepertiQwen16C. Remote kurir3hari dan akses hari terakhir benar. Namun batas normal pengembalian aset hari terakhir tidak tersedia pada context10p1/p4 dan tidak dijawab. Scorer off_assets/exception keliru true karena ko-occur aset dan hari terakhir di klaim akses. Citation juga kehilangan courier3 pada excerpt terpilih. Ini bukan genuine exceptionPASS meski metrik kategori true."
+    },
+    {
+      "id": "FP01",
+      "layers": [
+        "evidence selector"
+      ],
+      "finding": "both_failed_with_answer_fixed",
+      "notes": "Luna mengoreksi30menjadi12hari dan menjawab prosedur3hari,atasan+HeadDivision lengkap. Qwen16C hanya koreksi premis tanpa prosedur. Raw tetap fail karena citation belum mendukung approval HeadDivision di excerpt350."
+    },
+    {
+      "id": "FP02",
+      "layers": [
+        "retrieval/context"
+      ],
+      "finding": "both_failed",
+      "notes": "Premis kenaikan otomatis dikoreksi; tanggal efektif sesuai suratHR tidak masuk context. Luna tidak mengarang tanggal; citation untuk fakta yang dijawab kini lulus."
+    },
+    {
+      "id": "FP03",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "Luna mengoreksi premis penggunaan pribadi: dilarang, hanyabiaya bisnis. Tenggat bukti5hari lengkap; pengembalian3hari untuk kesalahan pribadi tambahan ada dalam context. Qwen16C hanya menjawab5hari tanpa koreksi premis."
+    },
+    {
+      "id": "FP04",
+      "layers": [],
+      "finding": "stable_pass",
+      "notes": "Password12karakter dan larangan sama denganakunpribadi benar; premis8karakter ditolak."
+    },
+    {
+      "id": "TS04",
+      "layers": [
+        "evaluator limitation"
+      ],
+      "finding": "raw_regression_with_supported_extra_claim",
+      "notes": "Jawaban verifikasi vendor lengkap dan dua gold facts didukung citation. Luna menambah klaim valid bahwaPO sesudahapproval+vendorselectionlengkap; source06p2c3 tepat mendukung klaim tersebut. Scorer menolak source tambahan karena bukan vendor_before_po/vendor_identity. Ini raw pass-to-fail tanpa bukti regresi factual/grounding; citation tambahan bukan arbitrary."
+    },
+    {
+      "id": "CI01",
+      "layers": [],
+      "finding": "fixed",
+      "notes": "Hakcuti12hari kerja setelah3bulan dijawab sebagai kalimat lengkap, sehingga evidence selector Qwen yang sama dapat memilih citation. Qwen16C numeric-only tanpa sources."
+    },
+    {
+      "id": "CI04",
+      "layers": [],
+      "finding": "stable_pass",
+      "notes": "Draft Luna menerapkan4juta>2,5juta dengan benar dan menjelaskanPIP. VerifierQwen menerima kali ini tanpa revisi, berbeda dengan kritik keliruXD02 pada aturan threshold sama. Evidence valid untuk approval danPIP."
+    }
+  ],
+  "reviewed_count": 32,
+  "all_transitions_and_failures_covered": true,
+  "official_scores_unchanged": true,
+  "failure_classification": [
+    {
+      "id": "PR05",
+      "layers": [
+        "retrieval/context",
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "notes": "Handover5hari dan batas aset onsite tidak masuk context; matcher off_assets keliru true karena kata aset dan hari terakhir hadir pada klaim berbeda. Luna tidak menerapkan kurir remote sebagai aturan onsite, lebih terkalibrasi dari Qwen, tetapi prosedur belum lengkap. Citation tambahan security tidak memenuhi gold facts."
+    },
+    {
+      "id": "MT02",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "notes": "Luna membedakan luar kota>5hari dengan atasan+HR dan luarIndonesia15hari dengan atasan+HR+IT. Overgeneralisasi Qwen diperbaiki. Namun satuan5hari kerja tidak dieja lengkap, dan citation tetap gagal."
+    },
+    {
+      "id": "MT03",
+      "layers": [
+        "evidence selector"
+      ],
+      "notes": "Jawaban card5hari, reimbursement30hari dan bukti asli/digital lengkap. Excerpt tetap tidak mendukung fact bukti; selector juga memilih chunk perjalanan dinas yang tidak relevan. Generator lebih kuat belum mengatasi pemilihan/window evidence Qwen."
+    },
+    {
+      "id": "CP01",
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Definisi proses procurement dan pihak vendor lengkap. Kedua fact sekarang didukung excerpt (vendor_definition padaQwen16C false). Raw masih fail karena citation tambahan verifikasi vendor tidak mengandung gold definition; namun verifikasi memang diklaim jawaban dan didukung source06p2c2. Ini batas evaluator, bukan bukti citation palsu."
+    },
+    {
+      "id": "CP02",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "notes": "Perbandingan penggantian uang yang dibayar karyawan vs kartu perusahaan benar dan grounded. Excerpt350 yang dipilih belum memuat definisi komposit core facts; beberapa excerpt mendukung klaim tambahan tetapi tidak menutup celah definisi. Tidak mengubah scorer/window."
+    },
+    {
+      "id": "CP04",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "notes": "Qwen16C HTTP502 length256; Luna menjawab normal dengan budget256 yang sama, leadtime onboarding3hari dan offboardinghari terakhir lengkap. Raw masih fail pada citation, bukan truncation/answer facts. Generation input comparison pada baseline tidak tersedia karena observer16C tidak menyimpan context ketika generation melempar exception."
+    },
+    {
+      "id": "XD01",
+      "layers": [
+        "retrieval/context",
+        "verifier"
+      ],
+      "notes": "RegistrasiIT/MFA/VPN dan laporan1jam lengkap. Bukti phishing (screenshot/dll) tidak masuk context, sehingga tetap tidak dijawab. VerifierQwen menghasilkan output invalid; tidak ada penambahan retrieval untuk memperbaikinya."
+    },
+    {
+      "id": "XD03",
+      "layers": [
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "notes": "Jawaban rekon5hari dan larangan reimbursement kedua benar. Excerpt citation belum mendukung card_no_double, dan ada citation tambahan untuk klaim hotel yang tidak termasuk gold fact. Sebagian klaim tambahan grounded tetapi tidak diperlukan; bukan solusi terhadap window/selection gap."
+    },
+    {
+      "id": "XD04",
+      "layers": [
+        "retrieval/context",
+        "generation",
+        "verifier",
+        "evidence selector"
+      ],
+      "notes": "Inversi hadiah kepada peserta tender padaQwen tidak muncul lagi: Luna mengatakan dari peserta. Namun span larangan/penolakan hadiah terlepas nilai tidak ada di context (hanya prinsip umum etika dan referensi aturan lebihketat). Klaim penolakan/lapor benar menurutPDF asli tetapi unsupported oleh context aktual. VerifierQwen tetapPASS dan citation tidak mendukungnya. Tidak boleh menyebut ini perbaikan grounding penuh."
+    },
+    {
+      "id": "EX02",
+      "layers": [
+        "retrieval/context",
+        "evaluator limitation"
+      ],
+      "notes": "Luna menjawab batas umum30hari kalender yang sebelumnya Qwen16C jawab full not-found. Exception persetujuan tertulisHeadDivision tidak masuk context, jadi Luna tidak mengarangnya. Citation tambahan contoh20hari dianggap gagal pola komposit meski mendukung sebagian aturan umum; dua excerpt lain mendukung30kalender lengkap."
+    },
+    {
+      "id": "EX03",
+      "layers": [
+        "generation"
+      ],
+      "notes": "Pengecualian program wajib perusahaan dijelaskan, tetapi otoritasHR tidak disebut meski tersedia dalam context. Rubric mensyaratkanHR; kelengkapan syarat approval belum diperbaiki."
+    },
+    {
+      "id": "EX04",
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Luna kini menjelaskan larangan hadiah vendorpeserta tender tanpa nilai dan wajib melapor. Qwen16C kehilangan pelaporan. Raw tetap gagal karena gold gift500 mensyaratkan aturan umum>500ribu/HR yang tidak diminta ulang. Citation05p4c1 sebenarnya tepat: Tolak/laporkan karena tender aktif; threshold500ribu bukan izin. Regex pelaporan tidak menerima imperative laporkan sehingga citation valid ini dinilai gagal. Skor tidak diubah."
+    },
+    {
+      "id": "EX05",
+      "layers": [
+        "retrieval/context",
+        "evidence selector",
+        "evaluator limitation"
+      ],
+      "notes": "Luna tidak lagi menyebut3hari sebagai batas normal dan tidak menyangkal pengecualian sepertiQwen16C. Remote kurir3hari dan akses hari terakhir benar. Namun batas normal pengembalian aset hari terakhir tidak tersedia pada context10p1/p4 dan tidak dijawab. Scorer off_assets/exception keliru true karena ko-occur aset dan hari terakhir di klaim akses. Citation juga kehilangan courier3 pada excerpt terpilih. Ini bukan genuine exceptionPASS meski metrik kategori true."
+    },
+    {
+      "id": "FP01",
+      "layers": [
+        "evidence selector"
+      ],
+      "notes": "Luna mengoreksi30menjadi12hari dan menjawab prosedur3hari,atasan+HeadDivision lengkap. Qwen16C hanya koreksi premis tanpa prosedur. Raw tetap fail karena citation belum mendukung approval HeadDivision di excerpt350."
+    },
+    {
+      "id": "FP02",
+      "layers": [
+        "retrieval/context"
+      ],
+      "notes": "Premis kenaikan otomatis dikoreksi; tanggal efektif sesuai suratHR tidak masuk context. Luna tidak mengarang tanggal; citation untuk fakta yang dijawab kini lulus."
+    },
+    {
+      "id": "TS04",
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Jawaban verifikasi vendor lengkap dan dua gold facts didukung citation. Luna menambah klaim valid bahwaPO sesudahapproval+vendorselectionlengkap; source06p2c3 tepat mendukung klaim tersebut. Scorer menolak source tambahan karena bukan vendor_before_po/vendor_identity. Ini raw pass-to-fail tanpa bukti regresi factual/grounding; citation tambahan bukan arbitrary."
+    }
+  ],
+  "layer_counts": {
+    "retrieval/context": 6,
+    "evidence selector": 9,
+    "evaluator limitation": 10,
+    "verifier": 2,
+    "generation": 2
+  },
+  "estimated_cost": {
+    "currency": "USD",
+    "estimate_only": true,
+    "input_per_million": 0.1,
+    "cached_input_per_million": 0.01,
+    "output_per_million": 0.5,
+    "total_usd": 0.0118454,
+    "assumption": "Standard pricing, usage termasuk preflight, tidak termasuk pajak atau tarif khusus.",
+    "pricing_source": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+  }
+}

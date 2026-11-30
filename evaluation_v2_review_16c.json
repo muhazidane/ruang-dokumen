@@ -1,0 +1,260 @@
+{
+  "stage": "16C",
+  "status": "complete",
+  "scope": "Audit transition pass/fail, sisa failure dan temuan penting; skor otomatis, rubric, dan pipeline tidak diubah.",
+  "reviews": [
+    {
+      "id": "SF01",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "citation selector"
+      ],
+      "notes": "Jawaban 12 hari kerja tetap benar tetapi sources kosong. Smart chunking tidak mengubah behavior numeric-only evidence selector."
+    },
+    {
+      "id": "SF02",
+      "finding": "fixed",
+      "suspected_layers": [],
+      "notes": "BEFORE salah 5 hari kerja; AFTER 30 hari kalender setelah transaksi dan citation valid. Engine/prompt sama; span reimbursement lebih utuh."
+    },
+    {
+      "id": "PR01",
+      "finding": "regression",
+      "suspected_layers": [
+        "generation"
+      ],
+      "notes": "Tenggat 3 hari dan Head of Division benar, tetapi atasan langsung tidak disebut pada jawaban AFTER meskipun fact ada di context. BEFORE lengkap."
+    },
+    {
+      "id": "PR03",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "generation",
+        "verifier"
+      ],
+      "notes": "Pelaporan 1 jam, blokir dan wipe benar; penerima laporan Service Desk/Security tetap tidak disebut meskipun ada di context."
+    },
+    {
+      "id": "PR04",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "generation"
+      ],
+      "notes": "Tetap hanya verifikasi sebelum PO, belum menjelaskan unsur identitas/rekening/konflik/layanan walaupun context memuatnya."
+    },
+    {
+      "id": "PR05",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "retrieval",
+        "generation",
+        "citation selector"
+      ],
+      "notes": "Target handover 5 hari tetap tidak masuk context. Jawaban onsite malah menyebut ketentuan aset remote; prosedur onsite belum lengkap. Jangan tune retrieval/expansion pada tahap ini."
+    },
+    {
+      "id": "MT01",
+      "finding": "fixed",
+      "suspected_layers": [],
+      "notes": "Gold jawaban dan citation sekarang pass dengan dua evidence utuh, dibanding enam sebelumnya. BEFORE jawaban juga sudah benar; audit 16B menyebut citation failure sebagian false negative lexical. Ini perbaikan status rubric/penyajian bukti, bukan penemuan fakta promosi baru."
+    },
+    {
+      "id": "MT02",
+      "finding": "unchanged_failure_with_new_semantic_issue",
+      "suspected_layers": [
+        "generation",
+        "verifier",
+        "citation selector",
+        "evaluator limitation"
+      ],
+      "notes": "MFA/VPN kini masuk context dan jawaban, tetapi model menggeneralisasi persetujuan 15 hari+IT ke remote luar kota atau luar negeri. Dokumen hanya mensyaratkan 15 hari+IT untuk luar Indonesia; luar kota >5 hari hanya atasan+HR. Gold otomatis tidak menangkap scope tambahan yang salah. Citation juga memilih chunk referensi silang yang tidak menyatakan fakta wajib."
+    },
+    {
+      "id": "MT03",
+      "finding": "regression",
+      "suspected_layers": [
+        "citation selector",
+        "document/chunk boundary"
+      ],
+      "notes": "Jawaban tenggat dan bukti asli/digital benar. Namun excerpt 350 karakter dari chunk reimbursement 682 karakter memilih bagian akhir, sehingga syarat bukti asli/digital di awal chunk tidak tampil pada evidence. Seluruh chunk/fakta ada di context; ini trade-off chunk lebih utuh dengan window excerpt lama, bukan retrieval gagal."
+    },
+    {
+      "id": "MT04",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "WFH dan April benar dengan rincian remote dan review gaji yang juga grounded. Auto menolak excerpt 07 halaman 1 karena mendukung klaim tambahan review tidak otomatis, bukan required gold April."
+    },
+    {
+      "id": "CP01",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "citation selector",
+        "evaluator limitation"
+      ],
+      "notes": "Jawaban AFTER definisi pengadaan/vendor lengkap termasuk barang/jasa. Excerpt terpilih menghilangkan bagian definisi vendor, sehingga citation_support false. BEFORE manual sudah grounded; fixed answer_facts tidak otomatis berarti perbaikan fakta baru."
+    },
+    {
+      "id": "CP02",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "citation selector",
+        "evaluator limitation"
+      ],
+      "notes": "Perbandingan reimbursement/corporate card dan tenggat benar. Excerpt 350 karakter lebih menampilkan aturan lanjutan daripada kedua definisi utama; enam citation belum memenuhi definisi komposit rubric. Ada citation tambahan yang tidak jelas menunjang klaim jawaban."
+    },
+    {
+      "id": "CP03",
+      "finding": "fixed_with_new_semantic_issue",
+      "suspected_layers": [
+        "generation",
+        "verifier",
+        "evaluator limitation"
+      ],
+      "notes": "Raw score menjadi PASS dan evidence memenuhi rubric. Namun jawaban menambahkan WFH reguler hanya berlaku dalam kota, batas eksklusif yang tidak dinyatakan dokumen. Ini regresi semantik di luar pola scorer, bukan fixed tanpa catatan."
+    },
+    {
+      "id": "CP04",
+      "finding": "unchanged_failure_with_new_functional_regression",
+      "suspected_layers": [
+        "generation"
+      ],
+      "notes": "BEFORE jawaban definisi joiner/offboarding valid tetapi rubric meminta tenggat joiner yang tidak ditanya. AFTER HTTP502 karena done_reason=length pada budget256. Context berisi aturan yang dibutuhkan. Tidak menaikkan budget atau mengubah prompt setelah hasil."
+    },
+    {
+      "id": "CP05",
+      "finding": "unchanged_pass",
+      "suspected_layers": [],
+      "notes": "Pelatihan dan promosi dibandingkan dengan benar, syarat biaya/approval serta masa kerja/kinerja/PIP dan dua evidence lulus."
+    },
+    {
+      "id": "XD01",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "context expansion",
+        "generation",
+        "verifier",
+        "evaluator limitation"
+      ],
+      "notes": "Bukti phishing (screenshot dll) tidak masuk context. Jawaban menyebut perangkat terdaftar/pendaftaran tetapi tidak eksplisit registrasi ke IT sehingga byod_register false; aspek ini juga keterbatasan matching rubric. Verifier mengeluarkan invalid-JSON error, bukan verdict pass; policy verifier tidak diubah."
+    },
+    {
+      "id": "XD03",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "citation selector"
+      ],
+      "notes": "Rekonsiliasi corporate card 5 hari kerja dan larangan double claim benar, tetapi pemilihan/excerpt citation belum mendukung seluruh fact rubric."
+    },
+    {
+      "id": "XD04",
+      "finding": "regression",
+      "suspected_layers": [
+        "generation",
+        "retrieval",
+        "verifier"
+      ],
+      "notes": "Raw BEFORE pass tetapi audit16B sudah menemukan inversi pemberi/penerima hadiah. AFTER masih mengatakan hadiah kepada peserta tender, bukan hadiah dari vendor peserta; konteks tidak memuat span gift_tender sesuai rubric. Raw sekarang fail, masalah semantik sudah ada sebelumnya."
+    },
+    {
+      "id": "EX01",
+      "finding": "fixed",
+      "suspected_layers": [],
+      "notes": "Pengecualian perjalanan internasional darurat dengan Director dan alasan bisnis tertulis dijawab lengkap, citation valid. BEFORE gagal; rule dan exception sekarang tersedia bersama."
+    },
+    {
+      "id": "EX02",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "retrieval",
+        "generation"
+      ],
+      "notes": "Aturan pengecualian reimbursement terlambat tidak ada di context. Generation menjawab not-found meskipun batas umum30hari tersedia; exception tetap gagal."
+    },
+    {
+      "id": "EX03",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "generation"
+      ],
+      "notes": "Pengecualian pelatihan wajib dijelaskan benar, tetapi kewenangan HR tidak disebut meskipun context memuatnya. Rubric mensyaratkan HR; ini gap kelengkapan approval, bukan sekadar false negative lexical."
+    },
+    {
+      "id": "EX04",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "generation",
+        "evaluator limitation"
+      ],
+      "notes": "Larangan hadiah vendor peserta tender terlepas nilai benar, tetapi kewajiban melapor/menolak tidak eksplisit. Rubric gift_tender gagal karena pelaporan; gift500 juga meminta aturan umum500ribu/HR. BEFORE sudah menyebut tolak/lapor; AFTER kehilangan fakta ini."
+    },
+    {
+      "id": "EX05",
+      "finding": "unchanged_failure_with_new_semantic_issue",
+      "suspected_layers": [
+        "generation",
+        "verifier",
+        "citation selector",
+        "evaluator limitation"
+      ],
+      "notes": "Courier3hari kini ada, tetapi model menyebutnya batas normal dan mengatakan tidak ada pengecualian; batas normal sebenarnya hari terakhir, remote merupakan pengecualian. Scorer keliru meluluskan fakta karena frasa hari terakhir muncul dalam klaim lain. Citation juga gagal. BEFORE tidak mendapat courier, tetapi batas normal benar."
+    },
+    {
+      "id": "FP01",
+      "finding": "unchanged_failure_with_fact_regression",
+      "suspected_layers": [
+        "generation"
+      ],
+      "notes": "Premis30hari dikoreksi ke12hari, tetapi prosedur3hari dan atasan/HeadDivision tidak dijawab meskipun ada context. BEFORE prosedur lengkap namun citation gagal; AFTER citation lulus dengan jawaban lebih tidak lengkap."
+    },
+    {
+      "id": "FP02",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "retrieval",
+        "citation selector"
+      ],
+      "notes": "Premis kenaikan otomatis dikoreksi, tetapi ketentuan tanggal efektif sesuai suratHR tidak masuk context dan tidak dijawab. Satu excerpt tambahan memang mendukung klaim tidak ada formula tunggal, tetapi bukan gold fact rubric."
+    },
+    {
+      "id": "FP03",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "generation",
+        "verifier"
+      ],
+      "notes": "Tenggat corporate card5hari benar, tetapi premis boleh dipakai pribadi tidak dikoreksi walaupun larangan ada di context. Sama seperti BEFORE."
+    },
+    {
+      "id": "TS04",
+      "finding": "fixed",
+      "suspected_layers": [],
+      "notes": "Pergantian topik vendor kini menjelaskan legalitas, rekening, konflik kepentingan, layanan dan verifikasi sebelumPO; BEFORE hanya verifikasi tanpa rinciannya."
+    },
+    {
+      "id": "CI02",
+      "finding": "fixed",
+      "suspected_layers": [],
+      "notes": "BEFORE hanya30hari tanpa kalender dan retrieval salah source; AFTER30hari kalender setelah transaksi, evidence02p4c2 valid."
+    },
+    {
+      "id": "CI03",
+      "finding": "fixed",
+      "suspected_layers": [],
+      "notes": "BEFORE gagal menemukan tenggat corporate card; AFTER issuer/Finance30menit serta Security1jam, dua evidence valid."
+    },
+    {
+      "id": "CI01",
+      "finding": "unchanged_failure",
+      "suspected_layers": [
+        "citation selector"
+      ],
+      "notes": "Jawaban12hari kerja benar tetapi numeric-only evidence selector tetap menghasilkan sources kosong, sama sepertiSF01."
+    }
+  ],
+  "reviewed_count": 30,
+  "all_transitions_and_failures_covered": true,
+  "official_scores_unchanged": true,
+  "score_caveat": "Raw score tetap rubric16B. Audit manual tidak mengubah pass/fail dan mencatat false positives/semantic gaps."
+}

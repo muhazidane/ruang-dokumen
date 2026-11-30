@@ -1,0 +1,18 @@
+{
+  "frozen_foundation_unchanged": true,
+  "integrity": {
+    "knowledge_base": true,
+    "pdfs": true,
+    "historical_artifacts": true,
+    "engine_frozen": true,
+    "backups": true,
+    "historical_reports": true,
+    "env_file_unchanged": true
+  },
+  "candidate_tests": "5/5 mock-only",
+  "credential_scan_files": 17,
+  "credential_leaks": [],
+  "official_cases_scored": 0,
+  "pending_cases": 55,
+  "transport_patch_applied": false
+}

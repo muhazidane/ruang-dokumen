@@ -1,0 +1,171 @@
+{
+  "stage": "16E",
+  "mode": "full_luna",
+  "status": "incomplete_api_error",
+  "official_score": null,
+  "official_cases_scored": 0,
+  "pending_cases": 55,
+  "comparisons_available": false,
+  "score_caveat": "Tidak ada skor 16E atau per-case delta yang valid. Kegagalan infrastruktur tidak dihitung sebagai failure model dan bukan skor 0/55.",
+  "incomplete_case_audit": {
+    "id": "SF01",
+    "draft_answer": "Jatah cuti tahunan adalah 12 hari kerja setelah melewati masa kerja 3 bulan.",
+    "draft_grounded": true,
+    "generator_model": "gpt-6-luna",
+    "generator_status": "completed",
+    "generator_done_reason": "stop",
+    "evidence_selector_http_status": 400,
+    "evidence_selector_output": null,
+    "existing_evidence_fallback_used": true,
+    "notes": "Draft benar menurut context. Selector ditolak API; fallback deterministik lama menghasilkan source cuti. HTTP chat sempat200 karena fallback lama, tetapi benchmark secara eksplisit menghentikan run dan tidak menyimpan SF01 sebagai hasil resmi Full-Luna. Tidak ada fallback ke model lain."
+  },
+  "failure_diagnosis": {
+    "confirmed": {
+      "at": "2026-10-21T03:29:33.091600+00:00",
+      "http_status": 400,
+      "model": "gpt-6-luna",
+      "text_format": {
+        "format": {
+          "type": "json_object"
+        }
+      },
+      "max_output_tokens": 256,
+      "code": null,
+      "param": "input",
+      "type": "invalid_request_error",
+      "message": "Response input messages must contain the word 'json' in some form to use 'text.format' of type 'json_object'."
+    },
+    "root_cause": "JSON mode requires the word json in input messages; the existing selector JSON instruction is only in instructions. JSON mode itself is supported, confirmed by a separate minimal probe.",
+    "proposed_fix": "For verifier/evidence only, send the exact existing system and user texts as input messages, without adding, removing, or duplicating instructions. All other component payloads remain unchanged.",
+    "state": "Patch prepared and mock-tested only. Frozen source and manifest have not been modified. Awaiting explicit authorization to amend the frozen transport.",
+    "local_outage": "Five attempts stopped before retrieval/OpenAI because Ollama was unavailable. Full attempts archived separately in diagnostics/local_outage_16e_20261021.json; excluded from model scores.",
+    "tests": {
+      "candidate_mock_tests": 5,
+      "passed": 5,
+      "live_calls_in_tests": 0
+    },
+    "resume_attempts": 1
+  },
+  "required_audits": {
+    "XD02_verifier": "not_run",
+    "citation_cuti_full_selector": "not_completed_api_rejected",
+    "procedures": "not_run",
+    "exceptions": "not_run",
+    "false_premises": "not_run",
+    "comparisons": "not_run",
+    "XD04_tender": "not_run",
+    "evidence_selection_quality": "not_evaluable_without_selector_response",
+    "unsupported_claims_across_55_cases": "not_evaluable"
+  },
+  "official_scores_unchanged": true,
+  "estimated_cost": {
+    "currency": "USD",
+    "known_usage_only": true,
+    "input_per_million": 0.1,
+    "cached_input_per_million": 0.01,
+    "output_per_million": 0.5,
+    "preflight": 3.8e-06,
+    "rewriter": 0,
+    "generator": 0.0003256,
+    "verifier": 0,
+    "evidence_selector": null,
+    "known_subtotal": 0.0003294,
+    "total": null,
+    "note": "Usage tidak tersedia untuk request selectorHTTP400; subtotal bukan total tagihan aktual.",
+    "source": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+    "diagnostic_probe_known": 8.3e-06,
+    "known_subtotal_including_probe": 0.0003377
+  },
+  "usage": {
+    "total_requests": 5,
+    "responses_with_usage": 3,
+    "usage_missing_requests": 2,
+    "input_tokens": 3029,
+    "cached_input_tokens": 0,
+    "output_tokens": 53,
+    "reasoning_tokens": 0
+  },
+  "usage_by_component": {
+    "preflight": {
+      "total_requests": 1,
+      "responses_with_usage": 1,
+      "usage_missing_requests": 0,
+      "input_tokens": 13,
+      "cached_input_tokens": 0,
+      "output_tokens": 5,
+      "reasoning_tokens": 0
+    },
+    "rewriter": {
+      "total_requests": 0,
+      "responses_with_usage": 0,
+      "usage_missing_requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "rewriter_retry": {
+      "total_requests": 0,
+      "responses_with_usage": 0,
+      "usage_missing_requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "generator_draft": {
+      "total_requests": 2,
+      "responses_with_usage": 2,
+      "usage_missing_requests": 0,
+      "input_tokens": 3016,
+      "cached_input_tokens": 0,
+      "output_tokens": 48,
+      "reasoning_tokens": 0
+    },
+    "generator_revision": {
+      "total_requests": 0,
+      "responses_with_usage": 0,
+      "usage_missing_requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "verifier": {
+      "total_requests": 0,
+      "responses_with_usage": 0,
+      "usage_missing_requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "evidence_selector": {
+      "total_requests": 2,
+      "responses_with_usage": 0,
+      "usage_missing_requests": 2,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0
+    }
+  },
+  "diagnostic_probe_usage_separate": {
+    "total_requests": 1,
+    "responses_with_usage": 1,
+    "usage_missing_requests": 0,
+    "input_tokens": 23,
+    "cached_input_tokens": 0,
+    "output_tokens": 12,
+    "reasoning_tokens": 0
+  },
+  "all_known_requests_including_probe": {
+    "total_requests": 6,
+    "responses_with_usage": 4,
+    "usage_missing_requests": 2,
+    "input_tokens": 3052,
+    "cached_input_tokens": 0,
+    "output_tokens": 65,
+    "reasoning_tokens": 0
+  }
+}

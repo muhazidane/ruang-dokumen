@@ -1,0 +1,1931 @@
+{
+  "stage": "16E",
+  "mode": "full_luna",
+  "status": "complete",
+  "scope": "Manual audit only; frozen scorer/score unchanged. No tuning or further live runs.",
+  "official_score": {
+    "passed": 38,
+    "total": 55,
+    "percentage": 69.09
+  },
+  "transport_only_authorized": {
+    "authorized_at": "2026-10-21",
+    "authorization": "User authorized transport-only repair and a fresh 55-case benchmark after tests, a new manifest and new preflight.",
+    "old_manifest_archive": "diagnostics\\16e_failed_transport_20261021\\corpus_full_luna_evaluation_manifest_16e.json",
+    "new_manifest": "corpus_full_luna_evaluation_manifest_16e.json",
+    "old_adapter_sha256": "a1f47a53a5105fe2605d788e99c2c32a38e4c931ac9a256020b127116f916bfb",
+    "new_adapter_sha256": "1b3620a782076905ede80ed7f857dc7908bca52ccb6b83c1fb2edb00b57f990e",
+    "new_manifest_sha256": "fe1f920dd03e1ec4c01cd720d20d245c5567e14498fbeb2e56937cbe959a14f6",
+    "changed_runtime_files": [
+      "llm_provider.py"
+    ],
+    "transport": {
+      "verifier": "input=[system message, user message]",
+      "evidence": "input=[system message, user message]"
+    },
+    "all_other_manifest_fields_identical": true,
+    "new_run_reuses_no_prior_cases_requests_or_preflight": true,
+    "integrity_before_run": {
+      "knowledge_base": true,
+      "pdfs": true,
+      "historical_artifacts": true,
+      "engine_frozen": true,
+      "backups": true,
+      "historical_reports": true,
+      "env_file_unchanged": true
+    }
+  },
+  "preflight": {
+    "passed": true,
+    "requested_model": "gpt-6-luna",
+    "output": "OK",
+    "request": {
+      "phase": "preflight",
+      "provider": "openai",
+      "requested_model": "gpt-6-luna",
+      "attempt": 1,
+      "max_output_tokens": 32,
+      "system_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "prompt_sha256": "85d21e9e50ee0c6ee52b0288329ec923ab69ae810dea7e9a140d5b4980d175c4",
+      "status": "completed",
+      "input_tokens": 13,
+      "cached_input_tokens": 0,
+      "output_tokens": 5,
+      "reasoning_tokens": 0,
+      "response_model": "gpt-6-luna",
+      "done_reason": "stop",
+      "output": "OK"
+    },
+    "finished_at": "2026-10-21T03:42:14.691906+00:00"
+  },
+  "comparisons": {
+    "full_qwen_16c": {
+      "fixed_cases": [
+        "SF01",
+        "PR03",
+        "MT04",
+        "CP01",
+        "CP04",
+        "FP03",
+        "CI01"
+      ],
+      "regressions": [
+        "MT01",
+        "TS04"
+      ],
+      "still_failed": [
+        "PR01",
+        "PR04",
+        "PR05",
+        "MT02",
+        "MT03",
+        "CP02",
+        "XD01",
+        "XD03",
+        "XD04",
+        "EX02",
+        "EX03",
+        "EX04",
+        "EX05",
+        "FP01",
+        "FP02"
+      ],
+      "metrics": {
+        "total_pass_rate": {
+          "before": {
+            "passed": 33,
+            "total": 55,
+            "rate": 0.6
+          },
+          "after": {
+            "passed": 38,
+            "total": 55,
+            "rate": 0.6909
+          }
+        },
+        "retrieval_hit_at_1": {
+          "before": {
+            "passed": 47,
+            "total": 49,
+            "rate": 0.9592
+          },
+          "after": {
+            "passed": 47,
+            "total": 49,
+            "rate": 0.9592
+          }
+        },
+        "retrieval_hit_at_3": {
+          "before": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          }
+        },
+        "answer_factual_correctness": {
+          "before": {
+            "passed": 36,
+            "total": 49,
+            "rate": 0.7347
+          },
+          "after": {
+            "passed": 41,
+            "total": 49,
+            "rate": 0.8367
+          }
+        },
+        "procedure_completeness": {
+          "before": {
+            "passed": 1,
+            "total": 5,
+            "rate": 0.2
+          },
+          "after": {
+            "passed": 4,
+            "total": 5,
+            "rate": 0.8
+          }
+        },
+        "multi_topic_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "comparison_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 5,
+            "rate": 0.8
+          },
+          "after": {
+            "passed": 5,
+            "total": 5,
+            "rate": 1.0
+          }
+        },
+        "cross_document_source_coverage": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "exception_rule_correctness": {
+          "before": {
+            "passed": 2,
+            "total": 5,
+            "rate": 0.4
+          },
+          "after": {
+            "passed": 2,
+            "total": 5,
+            "rate": 0.4
+          }
+        },
+        "false_premise_correctness": {
+          "before": {
+            "passed": 1,
+            "total": 4,
+            "rate": 0.25
+          },
+          "after": {
+            "passed": 2,
+            "total": 4,
+            "rate": 0.5
+          }
+        },
+        "conversation_followup_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "topic_switch_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "not_found_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "helpful_not_found_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "overview_correctness": {
+          "before": {
+            "passed": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 2,
+            "total": 2,
+            "rate": 1.0
+          }
+        },
+        "citation_availability": {
+          "before": {
+            "passed": 45,
+            "total": 49,
+            "rate": 0.9184
+          },
+          "after": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          }
+        },
+        "citation_evidence_correctness": {
+          "before": {
+            "passed": 34,
+            "total": 49,
+            "rate": 0.6939
+          },
+          "after": {
+            "passed": 37,
+            "total": 49,
+            "rate": 0.7551
+          }
+        },
+        "citation_required_source_coverage": {
+          "before": {
+            "passed": 45,
+            "total": 49,
+            "rate": 0.9184
+          },
+          "after": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          }
+        }
+      },
+      "both_passed": [
+        "SF02",
+        "SF03",
+        "SF04",
+        "SF05",
+        "SF06",
+        "SF07",
+        "SF08",
+        "SF09",
+        "SF10",
+        "PR02",
+        "CP03",
+        "CP05",
+        "XD02",
+        "EX01",
+        "FP04",
+        "FU01",
+        "FU02",
+        "FU03",
+        "FU04",
+        "TS01",
+        "TS02",
+        "TS03",
+        "NF01",
+        "NF02",
+        "NF03",
+        "NF04",
+        "OV01",
+        "OV02",
+        "CI02",
+        "CI03",
+        "CI04"
+      ],
+      "retrieval_alignment": [
+        {
+          "id": "SF01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF06",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF07",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF08",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF09",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF10",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": false
+        },
+        {
+          "id": "CP05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FU01",
+          "standalone_query_equal": false,
+          "primary_ids_equal": false,
+          "context_ids_equal": false,
+          "generation_input_equal": false
+        },
+        {
+          "id": "FU02",
+          "standalone_query_equal": false,
+          "primary_ids_equal": false,
+          "context_ids_equal": false,
+          "generation_input_equal": false
+        },
+        {
+          "id": "FU03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FU04",
+          "standalone_query_equal": false,
+          "primary_ids_equal": false,
+          "context_ids_equal": false,
+          "generation_input_equal": false
+        },
+        {
+          "id": "TS01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "TS02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "TS03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "TS04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "OV01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "OV02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        }
+      ]
+    },
+    "generator_only_16d": {
+      "fixed_cases": [
+        "CP01",
+        "CP04"
+      ],
+      "regressions": [
+        "PR01",
+        "PR04",
+        "MT01"
+      ],
+      "still_failed": [
+        "PR05",
+        "MT02",
+        "MT03",
+        "CP02",
+        "XD01",
+        "XD03",
+        "XD04",
+        "EX02",
+        "EX03",
+        "EX04",
+        "EX05",
+        "FP01",
+        "FP02",
+        "TS04"
+      ],
+      "metrics": {
+        "total_pass_rate": {
+          "before": {
+            "passed": 39,
+            "total": 55,
+            "rate": 0.7091
+          },
+          "after": {
+            "passed": 38,
+            "total": 55,
+            "rate": 0.6909
+          }
+        },
+        "retrieval_hit_at_1": {
+          "before": {
+            "passed": 47,
+            "total": 49,
+            "rate": 0.9592
+          },
+          "after": {
+            "passed": 47,
+            "total": 49,
+            "rate": 0.9592
+          }
+        },
+        "retrieval_hit_at_3": {
+          "before": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          }
+        },
+        "answer_factual_correctness": {
+          "before": {
+            "passed": 42,
+            "total": 49,
+            "rate": 0.8571
+          },
+          "after": {
+            "passed": 41,
+            "total": 49,
+            "rate": 0.8367
+          }
+        },
+        "procedure_completeness": {
+          "before": {
+            "passed": 4,
+            "total": 5,
+            "rate": 0.8
+          },
+          "after": {
+            "passed": 4,
+            "total": 5,
+            "rate": 0.8
+          }
+        },
+        "multi_topic_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "comparison_correctness": {
+          "before": {
+            "passed": 5,
+            "total": 5,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 5,
+            "total": 5,
+            "rate": 1.0
+          }
+        },
+        "cross_document_source_coverage": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "exception_rule_correctness": {
+          "before": {
+            "passed": 2,
+            "total": 5,
+            "rate": 0.4
+          },
+          "after": {
+            "passed": 2,
+            "total": 5,
+            "rate": 0.4
+          }
+        },
+        "false_premise_correctness": {
+          "before": {
+            "passed": 3,
+            "total": 4,
+            "rate": 0.75
+          },
+          "after": {
+            "passed": 2,
+            "total": 4,
+            "rate": 0.5
+          }
+        },
+        "conversation_followup_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "topic_switch_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "not_found_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "helpful_not_found_correctness": {
+          "before": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 4,
+            "total": 4,
+            "rate": 1.0
+          }
+        },
+        "overview_correctness": {
+          "before": {
+            "passed": 2,
+            "total": 2,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 2,
+            "total": 2,
+            "rate": 1.0
+          }
+        },
+        "citation_availability": {
+          "before": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          }
+        },
+        "citation_evidence_correctness": {
+          "before": {
+            "passed": 36,
+            "total": 49,
+            "rate": 0.7347
+          },
+          "after": {
+            "passed": 37,
+            "total": 49,
+            "rate": 0.7551
+          }
+        },
+        "citation_required_source_coverage": {
+          "before": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          },
+          "after": {
+            "passed": 49,
+            "total": 49,
+            "rate": 1.0
+          }
+        }
+      },
+      "both_passed": [
+        "SF01",
+        "SF02",
+        "SF03",
+        "SF04",
+        "SF05",
+        "SF06",
+        "SF07",
+        "SF08",
+        "SF09",
+        "SF10",
+        "PR02",
+        "PR03",
+        "MT04",
+        "CP03",
+        "CP05",
+        "XD02",
+        "EX01",
+        "FP03",
+        "FP04",
+        "FU01",
+        "FU02",
+        "FU03",
+        "FU04",
+        "TS01",
+        "TS02",
+        "TS03",
+        "NF01",
+        "NF02",
+        "NF03",
+        "NF04",
+        "OV01",
+        "OV02",
+        "CI01",
+        "CI02",
+        "CI03",
+        "CI04"
+      ],
+      "retrieval_alignment": [
+        {
+          "id": "SF01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF06",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF07",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF08",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF09",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "SF10",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "PR05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "MT04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CP05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "XD04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "EX05",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FP04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FU01",
+          "standalone_query_equal": false,
+          "primary_ids_equal": false,
+          "context_ids_equal": false,
+          "generation_input_equal": false
+        },
+        {
+          "id": "FU02",
+          "standalone_query_equal": false,
+          "primary_ids_equal": false,
+          "context_ids_equal": false,
+          "generation_input_equal": false
+        },
+        {
+          "id": "FU03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "FU04",
+          "standalone_query_equal": false,
+          "primary_ids_equal": false,
+          "context_ids_equal": false,
+          "generation_input_equal": false
+        },
+        {
+          "id": "TS01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "TS02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "TS03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "TS04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "NF04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "OV01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "OV02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI01",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI02",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI03",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        },
+        {
+          "id": "CI04",
+          "standalone_query_equal": true,
+          "primary_ids_equal": true,
+          "context_ids_equal": true,
+          "generation_input_equal": true
+        }
+      ]
+    }
+  },
+  "reviews": [
+    {
+      "id": "SF01",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Hak 12 hari kerja setelah 3 bulan benar. Selector Luna memilih 01p2c1 yang memuat ketentuan operasional, tanpa fallback; HTTP400 transport sudah tidak terjadi."
+    },
+    {
+      "id": "SF03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [
+        "context",
+        "evaluator limitation"
+      ],
+      "notes": "Jawaban memberi batas 1 jam tetapi menyatakan penerima laporan tidak ada dalam context. Raw incident_channel tetap true karena regex menerima kata keamanan pada frasa insiden keamanan, bukan bukti penerima Service Desk/Security terjawab. Raw PASS tidak membuktikan pertanyaan ke mana terjawab. Tidak menambahkan penerima dari luar context."
+    },
+    {
+      "id": "PR01",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evidence selection"
+      ],
+      "notes": "Jawaban leadtime 3 hari dan approval atasan+Head of Division lengkap. Selector hanya memilih 01p2c1; excerpt mencakup Head of Division tetapi tidak atasan langsung. Regresi citation nyata pada cakupan bukti, bukan factual answer."
+    },
+    {
+      "id": "PR02",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [
+        "excerpt limitation"
+      ],
+      "notes": "Approval Rp1,5 juta, bukti asli/digital, batas 30 hari dan pengecualian Head of Division sesuai full context. Raw PASS. Excerpt yang dipilih tidak mengeja asli/digital secara lengkap, meskipun full chunk memuatnya; kelulusan lexical citation tidak menjamin seluruh detail klaim tersalin dalam excerpt."
+    },
+    {
+      "id": "PR03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Laporan Security/Service Desk, 1 jam, blokir akun/sesi dan remote wipe dijawab. Verifier pass; selector memilih ketentuan perangkat dan catatan tindakan segera. Fakta didukung full context; tidak ada revision."
+    },
+    {
+      "id": "PR04",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Verifikasi vendor legalitas/rekening/konflik/layanan sebelum PO lengkap. Citation06p2c3 mendukung klaim tambahan benar bahwa PO diterbitkan setelah approval/pemilihan vendor lengkap. Scorer menolaknya karena bukan gold vendor-verification fact; raw regression tetap FAIL, tanpa bukti citation palsu."
+    },
+    {
+      "id": "PR05",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "layers": [
+        "context",
+        "verifier validation",
+        "evidence coverage",
+        "evaluator limitation"
+      ],
+      "notes": "Handover 5 hari dan batas normal aset onsite tidak masuk context operasional10p2c3. Jawaban mengakui detail tidak tersedia. Verifier meminta detail yang tidak tersedia, lalu output ditolak karena satu missing_point >160 karakter; fallback draft bekerja. Selector mentah memilih10p1c1, tetapi coverage lama menambahkan03p3c1 yang gagal gold citation. Matcher off_assets true akibat aset dan hari terakhir pada klaim berbeda, bukan bukti batas aset normal terjawab."
+    },
+    {
+      "id": "MT01",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evaluator limitation",
+        "excerpt limitation"
+      ],
+      "notes": "Promosi dan pelatihan lengkap; verifier pass. Selector memuat duplikat ID yang dideduplikasi validator lama. Citation tambahan07p3c2 mendukung klaim promosi luar siklus/CHRO/kalibrasi yang benar dalam full chunk, tetapi excerpt350 memotong akhir kalibrasi dan scorer menolak karena bukan gold fact. Raw regression citation, bukan hilangnya jawaban multi-topik."
+    },
+    {
+      "id": "MT02",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Aturan remote, BYOD, keamanan dan laporan 1 jam dijawab; cakupan sumber sesuai. Citation03p2c1 mendukung klaim akun/password yang benar tetapi bukan gold facts registrasi/MFA/VPN/insiden pada kasus ini, sehingga semua-gold-citation rule tetap menggagalkan kasus. Tidak ada overgeneralisasi izin luar kota menjadi luar Indonesia; satuan >5 hari tidak ditulis kerja dalam jawaban."
+    },
+    {
+      "id": "MT03",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evidence selection",
+        "excerpt limitation",
+        "evaluator limitation"
+      ],
+      "notes": "Tenggat card5hari/reimbursement30hari dan bukti asli/digital lengkap pada jawaban. Excerpt02p2c1 memilih bagian pengecualian, melewatkan bukti asli/digital. Citation08p2c1 untuk klaim pemegang kartu sah tetapi ditolak gold rubric; masalah window evidence belum selesai."
+    },
+    {
+      "id": "MT04",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "WFH2hari dengan approval dan reviewApril bukan kenaikan otomatis benar. Kedua topik punya citation; verifier pass, tanpa fallback."
+    },
+    {
+      "id": "CP01",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Definisi proses pengadaan dan pihak vendor dibedakan benar. Selector cukup memilih06p1c1; citation tambahan yang ditolak pada16D tidak dipilih. Raw fail→pass, tanpa perubahan scorer."
+    },
+    {
+      "id": "CP02",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "excerpt limitation",
+        "evaluator limitation"
+      ],
+      "notes": "Definisi reimbursement dibayar karyawan vs kartu perusahaan benar di jawaban/full context. Lima excerpt menonjolkan tenggat dan aturan tambahan, melewatkan definisi komposit gold. Citation untuk tenggat yang benar juga ditolak karena bukan gold definitions. Raw citation tetap gagal."
+    },
+    {
+      "id": "CP03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [
+        "verifier revision"
+      ],
+      "notes": "WFH2hari, izin remote15hari dan registrasi/MFA/VPN dibedakan. Verifier meminta larangan menyimpan data sensitif permanen dan storage perusahaan; revisi memasukkannya sesuai09p2c2. PASS dengan satu revisi; tidak ada retrieval tambahan."
+    },
+    {
+      "id": "CP04",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [
+        "excerpt limitation"
+      ],
+      "notes": "Onboarding leadtime3hari dan offboarding akses hari terakhir lengkap, tanpa truncation. Selector kini menutup kedua gold facts dan raw fail→pass. Excerpt remote tambahan350 masih memotong akhir tenggat kurir; raw PASS bukan bukti seluruh klaim tambahan tersalin penuh dalam kutipan."
+    },
+    {
+      "id": "CP05",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [
+        "verifier validation"
+      ],
+      "notes": "Pelatihan dan promosi dijelaskan lengkap dan grounded. Verifier meminta perbedaan inti, tetapi missing_point >160 karakter ditolak; fallback mempertahankan draft yang lulus. Keberhasilan akhir tidak membuktikan verifier menghasilkan kontrak output yang valid."
+    },
+    {
+      "id": "XD01",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "layers": [
+        "context",
+        "verifier revision",
+        "evaluator limitation"
+      ],
+      "notes": "Bukti phishing yang diwajibkan gold tidak masuk final context, sehingga tidak terjawab. Verifier meminta tindakan segera dan cakupan MFA/VPN; revisi terjadi. Saran segera untuk phishing memperluas catatan yang eksplisit membahas perangkat hilang/akses aktif disalahgunakan; bukan bukti seluruh langkah phishing lengkap. Citation WFH/password benar untuk klaim tambahan tetapi ditolak gold. Tetap FAIL."
+    },
+    {
+      "id": "XD02",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [
+        "verifier validation"
+      ],
+      "notes": "False criticism16D bahwa nominal Rp4juta tidak literal di context tidak terulang. Draft tetap menjawab approval atasan+Head of Division dan PIP belum promotion-ready. Namun verifier Luna meminta syarat promosi tambahan dalam satu missing_point >160 karakter; output invalid, tidak direvisi, draft dipertahankan. Raw PASS dan citation benar; tidak cukup untuk menyimpulkan verifier FullLuna selalu lebih baik."
+    },
+    {
+      "id": "XD03",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evidence selection",
+        "excerpt limitation",
+        "evaluator limitation"
+      ],
+      "notes": "Rekonsiliasi5hari dan larangan reimbursement ganda dijawab benar. Selector tidak menyediakan excerpt yang mendukung larangan ganda pada sumber08; coverage lama menambahkan02p1c1. Excerpt hotel mendukung klaim tambahan yang benar tetapi bukan gold rekonsiliasi. Citation tetap gagal meskipun jawaban factual lulus."
+    },
+    {
+      "id": "XD04",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "citation_evidence"
+      ],
+      "layers": [
+        "evaluator source restriction",
+        "evidence selection"
+      ],
+      "notes": "Larangan hadiah peserta tender dan tolak/laporkan DIDUKUNG final context06p4c1, yang juga dipilih sebagai citation; audit ini tidak menggolongkannya sebagai fakta dari luar context. Gold gift_tender hanya mengizinkan file05, sehingga context_fact_hits/citation tetap false meskipun file06 memuat aturan yang sama. Prosedur PO/invoice juga didukung06p2c3, tetapi bukan gold definisi pengadaan. Verifier pass; raw FAIL dipertahankan. Temuan span06 ini memperjelas diagnosis unsupported sebelumnya, tanpa mengubah laporan historis16D."
+    },
+    {
+      "id": "EX01",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Tidak otomatis ditolak; alasan bisnis tertulis+Director untuk internasional darurat dijawab dan dicite. Verifier pass. Aturan tambahan approval perjalanan atasan+Head of Division ada dalam context."
+    },
+    {
+      "id": "EX02",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "exception"
+      ],
+      "layers": [
+        "context"
+      ],
+      "notes": "Context tidak memuat pengecualian Head of Division untuk klaim terlambat. Jawaban menyebut30hari dan mengakui kondisi pengecualian tidak ditemukan. Tetap incompleteness karena context, bukan hallucination pengecualian. Verifier tidak terpicu menurut rule lama."
+    },
+    {
+      "id": "EX03",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "exception"
+      ],
+      "layers": [
+        "generation completeness",
+        "verifier"
+      ],
+      "notes": "Jawaban mengenali pengecualian pelatihan wajib dan pencatatan biaya/kehadiran tetapi tidak menyebut HR sebagai pemberi pengecualian, padahal tersedia pada tabel context. Verifier pass melewatkan kelengkapan approver. Raw FAIL tetap."
+    },
+    {
+      "id": "EX04",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "exception"
+      ],
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Jawaban tepat: tender aktif melarang hadiah tanpa melihat nilai, Rp300ribu ditolak/dilaporkan, threshold500ribu bukan izin. Citation05p2c3 mendukung. Raw gagal karena gold juga meminta aturan umum >500ribu dan HR yang tidak dijelaskan. Ini batas rubric untuk pertanyaan skenario tender, bukan bukti hadiah dianggap boleh."
+    },
+    {
+      "id": "EX05",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "context",
+        "evidence coverage",
+        "verifier",
+        "evaluator limitation"
+      ],
+      "notes": "Kurir remote3hari setelah hari terakhir dan akses tidak menunggu laptop dijawab. Batas normal aset hari terakhir tidak eksplisit tersedia/jawab, tetapi lexical off_assets true akibat co-occurrence. Verifier pass; tambahan SLA pemberian akses standar1hari grounded namun tidak relevan ke pencabutan. Excerpt350 memotong pemicu setelah hari terakhir dan citation tambahan tidak mendukung gold; raw FAIL tetap."
+    },
+    {
+      "id": "FP01",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "false_premise"
+      ],
+      "layers": [
+        "generation completeness",
+        "verifier"
+      ],
+      "notes": "Premis30hari dikoreksi menjadi12hari setelah3bulan dan pengajuan3hari dijelaskan. Jawaban menyebut tambahan Head of Division untuk5hari, tetapi tidak menyebut persetujuan atasan langsung yang tersedia dalam context. Verifier pass melewatkan kelengkapan ini. Factual/false-premise metric menurun dari16D pada kasus ini; raw overall keduanya tetapFAIL."
+    },
+    {
+      "id": "FP02",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "answer_facts",
+        "false_premise"
+      ],
+      "layers": [
+        "context"
+      ],
+      "notes": "Mengoreksi reviewApril bukan kenaikan otomatis. Tanggal efektif suratHR tidak masuk final context sehingga jawaban menolak menentukan tanggal. Grounded abstention tetapi gold lanjutan tidak terjawab; verifier pass sesuai keterbatasan context. TetapFAIL."
+    },
+    {
+      "id": "FP03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Premis penggunaan pribadi ditolak, bukti5hari dan rujukan setelah perjalanan dijawab. Full context mendukung dan citation memuat larangan pribadi/tenggat. Verifier pass. Tidak ada revision."
+    },
+    {
+      "id": "FP04",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Premis8karakter dikoreksi menjadi minimal12karakter dan larangan password sama akun pribadi. Citation03p2c1 benar; verifier pass."
+    },
+    {
+      "id": "FU01",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Rewriter Luna menghasilkan Kapan bukti transaksi corporate card harus diserahkan? pada attempt pertama. Retrieval menggunakan standalone query dan jawaban5hari sesuai. Tidak ada retry/fallback rewrite."
+    },
+    {
+      "id": "FU02",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Rewriter mempertahankan subjek perjalanan dinas internasional mendadak. Jawaban alasan bisnis tertulis+Director dengan batasnormal10hari lengkap. Rewriting/retrieval berhasil tanpa mengubah algoritma."
+    },
+    {
+      "id": "FU03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Pertanyaan ambigu batas waktunya menjadi Berapa batas waktu pengajuan reimbursement? Jawaban30hari kalender setelah transaksi dan citation benar; attempt pertama."
+    },
+    {
+      "id": "FU04",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Rewriter mempertahankan remote work dari luar Indonesia dan leadtime pengajuan, bukan perjalanan dinas. Jawaban15hari kerja benar. Semua4follow-upPASS tanpa retry."
+    },
+    {
+      "id": "TS01",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Topik baru laptop hilang tidak direwrite ke topik history. Jawaban1jam/ServiceDesk/Security/blokir/wipe grounded; tindakan segera sesuai catatan kehilangan perangkat."
+    },
+    {
+      "id": "TS02",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Topic switch reviewgaji diproses tanpa rewrite; jawabanApril dan citation benar."
+    },
+    {
+      "id": "TS03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Topic switch corporatecard hilang tanpa rewrite. Bank/issuer+Finance, segera maksimal30menit sejakdiketahui dijawab dan dicite; verifier pass."
+    },
+    {
+      "id": "TS04",
+      "raw_pass": false,
+      "raw_failed_checks": [
+        "citation_evidence"
+      ],
+      "layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Vendor onboarding/verifikasi sebelumPO dan detail legal/rekening/konflik/layanan lengkap. Extra citation06p2c3 mendukung klaim benar POsetelahapproval, tetapi ditolak karena bukan goldvendorfact; rawFAIL sama16D. Topic switch berhasil tanpa rewrite."
+    },
+    {
+      "id": "CI01",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Citation cuti menggunakan01p2c1 dengan12hari kerja setelah3bulan; operasional, bukan sekadar cocoknama/topik. RawPASS, tanpa fallback selector."
+    },
+    {
+      "id": "CI02",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Batas klaim30hari kalender setelahtransaksi benar. Selector memilih ringkasan02p4c2 yang tetap memuat fakta lengkap. RawPASS."
+    },
+    {
+      "id": "CI03",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Kedua tenggat card30menit danlaptop1jam terjawab dengandua sumber. Verifierpass; tidak ada kehilangan topik."
+    },
+    {
+      "id": "CI04",
+      "raw_pass": true,
+      "raw_failed_checks": [],
+      "layers": [],
+      "notes": "Approvalpelatihan4juta diterapkan dari threshold2,5juta tanpa salahkritik nominal. PIPbelumlayak sampai selesai/evaluasi berikutnya benar. BerbedaXD02, verifierpassvalid; citation keduatopik tersedia."
+    }
+  ],
+  "verifier_verdict_counts": {
+    "skipped": 25,
+    "pass": 23,
+    "invalid": 3,
+    "revise": 2,
+    "not_applicable_overview": 2
+  },
+  "verifier_invalid_case_ids": [
+    "PR05",
+    "CP05",
+    "XD02"
+  ],
+  "revision_succeeded_case_ids": [
+    "CP03",
+    "XD01"
+  ],
+  "selector_fallback_case_ids": [],
+  "retrieval_alignment_vs_16d": {
+    "standalone_query_equal": 52,
+    "primary_ids_equal": 52,
+    "context_ids_equal": 52,
+    "generation_input_equal": 52
+  },
+  "usage": {
+    "total_requests": 137,
+    "responses_with_usage": 137,
+    "usage_missing_requests": 0,
+    "input_tokens": 274172,
+    "cached_input_tokens": 1505,
+    "output_tokens": 6815,
+    "reasoning_tokens": 0
+  },
+  "usage_by_component": {
+    "preflight": {
+      "total_requests": 1,
+      "responses_with_usage": 1,
+      "usage_missing_requests": 0,
+      "input_tokens": 13,
+      "cached_input_tokens": 0,
+      "output_tokens": 5,
+      "reasoning_tokens": 0
+    },
+    "rewriter": {
+      "total_requests": 4,
+      "responses_with_usage": 4,
+      "usage_missing_requests": 0,
+      "input_tokens": 1598,
+      "cached_input_tokens": 0,
+      "output_tokens": 75,
+      "reasoning_tokens": 0
+    },
+    "rewriter_retry": {
+      "total_requests": 0,
+      "responses_with_usage": 0,
+      "usage_missing_requests": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_tokens": 0
+    },
+    "generator_draft": {
+      "total_requests": 53,
+      "responses_with_usage": 53,
+      "usage_missing_requests": 0,
+      "input_tokens": 93962,
+      "cached_input_tokens": 1505,
+      "output_tokens": 3546,
+      "reasoning_tokens": 0
+    },
+    "generator_revision": {
+      "total_requests": 2,
+      "responses_with_usage": 2,
+      "usage_missing_requests": 0,
+      "input_tokens": 6384,
+      "cached_input_tokens": 0,
+      "output_tokens": 291,
+      "reasoning_tokens": 0
+    },
+    "verifier": {
+      "total_requests": 28,
+      "responses_with_usage": 28,
+      "usage_missing_requests": 0,
+      "input_tokens": 66614,
+      "cached_input_tokens": 0,
+      "output_tokens": 606,
+      "reasoning_tokens": 0
+    },
+    "evidence_selector": {
+      "total_requests": 49,
+      "responses_with_usage": 49,
+      "usage_missing_requests": 0,
+      "input_tokens": 105601,
+      "cached_input_tokens": 0,
+      "output_tokens": 2292,
+      "reasoning_tokens": 0
+    }
+  },
+  "estimated_cost": {
+    "currency": "USD",
+    "rate_per_million": {
+      "input": 0.1,
+      "cached_input": 0.01,
+      "output": 0.5
+    },
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "tier_assumption": "Standard; estimate, not actual invoice",
+    "per_component": {
+      "preflight": 3.8e-06,
+      "rewriter": 0.0001973,
+      "rewriter_retry": 0.0,
+      "generator_draft": 0.01103375,
+      "generator_revision": 0.0007839,
+      "verifier": 0.0069644,
+      "evidence_selector": 0.0117061
+    },
+    "total": 0.03068925,
+    "excludes_prior_diagnostic_run_and_probe": true
+  },
+  "integrity": {
+    "knowledge_base": true,
+    "pdfs": true,
+    "historical_artifacts": true,
+    "engine_frozen": true,
+    "backups": true,
+    "historical_reports": true,
+    "env_file_unchanged": true
+  },
+  "score_modified_by_audit": false,
+  "limitations": [
+    "One run only; temperature=0 does not establish repeated-run determinism.",
+    "Raw lexical rubric may accept negated/mis-scoped facts and reject extra valid citations.",
+    "Manual audit does not replace the official frozen score; not an exhaustive semantic proof of all claims."
+  ]
+}

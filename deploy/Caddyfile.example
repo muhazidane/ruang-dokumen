@@ -1,0 +1,27 @@
+# TEMPLATE ONLY. example.com is reserved documentation text, not an owned domain.
+# Replace with the actual domain before installing/validating on a future server.
+example.com {
+    # Edge maximum covers 10 MiB PDF + 64 KiB multipart overhead.
+    # FastAPI still enforces 128 KiB on ordinary requests and per-file 10 MiB.
+    request_body {
+        max_size 10551296
+    }
+
+    reverse_proxy 127.0.0.1:8000 {
+        # This Caddy instance is the sole internet-facing edge (no CDN in front).
+        # Overwrite incoming forwarding claims rather than trusting clients.
+        header_up X-Forwarded-For {remote_host}
+        header_up X-Forwarded-Proto {scheme}
+        header_up X-Forwarded-Host {host}
+        transport http {
+            dial_timeout 3s
+            # No response-header deadline: RAG is non-streaming and sequential.
+            # Model calls remain bounded at 300s EACH, not 300s per whole chat.
+            response_header_timeout 0
+        }
+        # No retries/cache and no active readiness probes that would hide /health.
+    }
+    # No request-body/header access logging. Application safe logs use journald.
+    # Add reviewed/redacted access logging only; never log X-Admin-Token.
+    # Keep PDF/Range serving through FastAPI's active registry, not file_server.
+}

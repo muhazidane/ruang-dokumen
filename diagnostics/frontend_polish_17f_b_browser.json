@@ -1,0 +1,408 @@
+{
+  "responsive": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "documentWidth": 1280,
+      "pageHeight": 720,
+      "knowledgeOpen": true,
+      "composer": {
+        "x": 350.8000183105469,
+        "y": 569.6000366210938,
+        "w": 868.4000244140625,
+        "h": 61.60000228881836,
+        "bottom": 631.2000389099121
+      },
+      "chat": {
+        "x": 322.8000183105469,
+        "y": 76.5999984741211,
+        "w": 924.4000244140625,
+        "h": 598.1000366210938,
+        "bottom": 674.7000350952148
+      },
+      "conversation": {
+        "x": 322.8000183105469,
+        "y": 134.60000610351562,
+        "w": 924.4000244140625,
+        "h": 416.20001220703125,
+        "bottom": 550.8000183105469
+      }
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "documentWidth": 1366,
+      "pageHeight": 768,
+      "knowledgeOpen": true,
+      "composer": {
+        "x": 350.8000183105469,
+        "y": 617.6000366210938,
+        "w": 954.7999877929688,
+        "h": 61.60000228881836,
+        "bottom": 679.2000389099121
+      },
+      "chat": {
+        "x": 322.8000183105469,
+        "y": 76.5999984741211,
+        "w": 1010.7999877929688,
+        "h": 646.1000366210938,
+        "bottom": 722.7000350952148
+      },
+      "conversation": {
+        "x": 322.8000183105469,
+        "y": 134.60000610351562,
+        "w": 1010.7999877929688,
+        "h": 464.20001220703125,
+        "bottom": 598.8000183105469
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "documentWidth": 1440,
+      "pageHeight": 900,
+      "knowledgeOpen": true,
+      "composer": {
+        "x": 358.8000183105469,
+        "y": 743.6000366210938,
+        "w": 1012.4000244140625,
+        "h": 61.60000228881836,
+        "bottom": 805.2000389099121
+      },
+      "chat": {
+        "x": 330.8000183105469,
+        "y": 88.5999984741211,
+        "w": 1068.4000244140625,
+        "h": 760.1000366210938,
+        "bottom": 848.7000350952148
+      },
+      "conversation": {
+        "x": 330.8000183105469,
+        "y": 146.60000610351562,
+        "w": 1068.4000244140625,
+        "h": 578.2000122070312,
+        "bottom": 724.8000183105469
+      }
+    },
+    {
+      "viewport": [
+        1280,
+        960
+      ],
+      "documentWidth": 1280,
+      "pageHeight": 960,
+      "knowledgeOpen": true,
+      "composer": {
+        "x": 350.8000183105469,
+        "y": 803.6000366210938,
+        "w": 868.4000244140625,
+        "h": 61.60000228881836,
+        "bottom": 865.2000389099121
+      },
+      "chat": {
+        "x": 322.8000183105469,
+        "y": 88.5999984741211,
+        "w": 924.4000244140625,
+        "h": 820.1000366210938,
+        "bottom": 908.7000350952148
+      },
+      "conversation": {
+        "x": 322.8000183105469,
+        "y": 146.60000610351562,
+        "w": 924.4000244140625,
+        "h": 638.2000122070312,
+        "bottom": 784.8000183105469
+      }
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "documentWidth": 768,
+      "pageHeight": 1024,
+      "knowledgeOpen": false,
+      "composer": {
+        "x": 44.79999923706055,
+        "y": 871.6000366210938,
+        "w": 678.4000244140625,
+        "h": 61.60000228881836,
+        "bottom": 933.2000389099121
+      },
+      "chat": {
+        "x": 16.80000114440918,
+        "y": 124.5999984741211,
+        "w": 734.4000244140625,
+        "h": 852.1000366210938,
+        "bottom": 976.7000350952148
+      },
+      "conversation": {
+        "x": 16.80000114440918,
+        "y": 182.60000610351562,
+        "w": 734.4000244140625,
+        "h": 670.2000122070312,
+        "bottom": 852.8000183105469
+      }
+    },
+    {
+      "viewport": [
+        900,
+        900
+      ],
+      "documentWidth": 900,
+      "pageHeight": 900,
+      "knowledgeOpen": false,
+      "composer": {
+        "x": 44.79999923706055,
+        "y": 747.6000366210938,
+        "w": 810.4000244140625,
+        "h": 61.60000228881836,
+        "bottom": 809.2000389099121
+      },
+      "chat": {
+        "x": 16.80000114440918,
+        "y": 124.5999984741211,
+        "w": 866.4000244140625,
+        "h": 728.1000366210938,
+        "bottom": 852.7000350952148
+      },
+      "conversation": {
+        "x": 16.80000114440918,
+        "y": 182.60000610351562,
+        "w": 866.4000244140625,
+        "h": 546.2000122070312,
+        "bottom": 728.8000183105469
+      }
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "documentWidth": 375,
+      "pageHeight": 812,
+      "knowledgeOpen": false,
+      "composer": {
+        "x": 22.80000114440918,
+        "y": 660.6000366210938,
+        "w": 329.6000061035156,
+        "h": 61.60000228881836,
+        "bottom": 722.2000389099121
+      },
+      "chat": {
+        "x": 10.800000190734863,
+        "y": 109,
+        "w": 353.6000061035156,
+        "h": 650.2000122070312,
+        "bottom": 759.2000122070312
+      },
+      "conversation": {
+        "x": 10.800000190734863,
+        "y": 155,
+        "w": 353.6000061035156,
+        "h": 491.8000183105469,
+        "bottom": 646.8000183105469
+      }
+    }
+  ],
+  "errors": {
+    "results": [
+      {
+        "mode": "busy",
+        "text": "Layanan sedang sibuk. Silakan coba lagi sebentar.",
+        "loading": false,
+        "disabled": false,
+        "hasRetry": true,
+        "leak": false
+      },
+      {
+        "mode": "unavailable",
+        "text": "Layanan AI sedang tidak tersedia.",
+        "loading": false,
+        "disabled": false,
+        "hasRetry": true,
+        "leak": false
+      },
+      {
+        "mode": "invalid",
+        "text": "Permintaan tidak valid. Periksa isian Anda dan coba lagi.",
+        "loading": false,
+        "disabled": false,
+        "hasRetry": true,
+        "leak": false
+      },
+      {
+        "mode": "rate",
+        "text": "Terlalu banyak permintaan. Silakan tunggu sebentar dan coba lagi.",
+        "loading": false,
+        "disabled": false,
+        "hasRetry": true,
+        "leak": false
+      },
+      {
+        "mode": "large",
+        "text": "Pesan terlalu panjang. Silakan ringkas pertanyaan Anda.",
+        "loading": false,
+        "disabled": false,
+        "hasRetry": true,
+        "leak": false
+      }
+    ],
+    "retry": {
+      "noDuplicate": true,
+      "samePayload": true,
+      "hasCitation": true
+    },
+    "progress": {
+      "initial": "Sedang memproses pertanyaan...",
+      "at3": "Ruang Dokumen sedang mencari informasi dan menyusun jawaban...",
+      "disabled": true,
+      "at10": "Masih memproses. Terima kasih sudah menunggu.",
+      "animation": "breathe"
+    }
+  },
+  "documents": {
+    "duplicateConfirmed": {
+      "status": "Dokumen berhasil diperbarui: QA_Upload.pdf. Siap ditanyakan.",
+      "put": true
+    },
+    "upload": {
+      "status": "Dokumen berhasil ditambahkan: QA_Upload.pdf. Siap ditanyakan.",
+      "selectionCleared": true,
+      "refresh": 2
+    },
+    "replace": {
+      "title": "Ganti “01_SOP_Cuti_dan_Kehadiran.pdf”?",
+      "status": "Dokumen berhasil diperbarui: 01_SOP_Cuti_dan_Kehadiran.pdf. Siap ditanyakan."
+    },
+    "deletion": {
+      "title": "Hapus “01_SOP_Cuti_dan_Kehadiran.pdf”?",
+      "status": "Dokumen berhasil dihapus: 01_SOP_Cuti_dan_Kehadiran.pdf.",
+      "cancelFocusRestored": true,
+      "request": true
+    },
+    "denied": {
+      "status": "Anda tidak memiliki izin untuk mengubah dokumen.",
+      "forgotten": true,
+      "usable": true,
+      "focus": "document-admin-token"
+    },
+    "forget": {
+      "status": "Belum ada token admin di tab ini.",
+      "passwordEmpty": true,
+      "storedKeys": [
+        0,
+        0
+      ]
+    },
+    "events": [
+      {
+        "url": "/__qa/control",
+        "method": "POST"
+      },
+      {
+        "url": "/documents/upload",
+        "method": "POST"
+      },
+      {
+        "url": "/documents/QA_Upload.pdf",
+        "method": "PUT"
+      },
+      {
+        "url": "/documents",
+        "method": "GET"
+      },
+      {
+        "url": "/__qa/control",
+        "method": "POST"
+      },
+      {
+        "url": "/documents/upload",
+        "method": "POST"
+      },
+      {
+        "url": "/documents",
+        "method": "GET"
+      },
+      {
+        "url": "/documents/01_SOP_Cuti_dan_Kehadiran.pdf",
+        "method": "PUT"
+      },
+      {
+        "url": "/documents",
+        "method": "GET"
+      },
+      {
+        "url": "/documents/01_SOP_Cuti_dan_Kehadiran.pdf",
+        "method": "DELETE"
+      },
+      {
+        "url": "/documents",
+        "method": "GET"
+      },
+      {
+        "url": "/__qa/control",
+        "method": "POST"
+      },
+      {
+        "url": "/documents/upload",
+        "method": "POST"
+      },
+      {
+        "url": "/documents",
+        "method": "GET"
+      }
+    ]
+  },
+  "additional": {
+    "pdfLink": {
+      "url": "/documents/file/02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf#page=1",
+      "target": "_blank",
+      "rel": "noopener noreferrer",
+      "mockResponse": 200,
+      "contentType": "application/pdf",
+      "nativePdfViewerVisualVerified": false
+    },
+    "notFound": {
+      "sourcesEmpty": true,
+      "linkAbsent": true,
+      "composerUsable": true
+    },
+    "mobileDialog": {
+      "bounds": {
+        "x": 19,
+        "y": 259.2,
+        "width": 337.2,
+        "height": 293.6
+      },
+      "cancelInitiallyFocused": true,
+      "escapeCloses": true,
+      "focusRestoresTo": "upload-button",
+      "selectionRetained": true
+    },
+    "longAnswer": {
+      "characters": 1338,
+      "whiteSpace": "pre-wrap",
+      "lineHeightMobile": "27.75px",
+      "horizontalOverflow": false
+    },
+    "fixtureOnly": true,
+    "accessibility": {
+      "multiline": {
+        "height": 92,
+        "value": "Baris pertama\nBaris kedua\nBaris ketiga",
+        "composerBottom": 722.2000350952148,
+        "viewportHeight": 812
+      },
+      "reducedMotionAnimation": "none",
+      "cleanup": true,
+      "focused": "question"
+    }
+  }
+}

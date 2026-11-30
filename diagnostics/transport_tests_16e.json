@@ -1,0 +1,92 @@
+{
+  "commands": [
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "test_frontend_history.cjs",
+        "test_frontend_documents.cjs"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "diagnostics/test_json_transport_candidate.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "before": {
+    "knowledge_base": true,
+    "pdfs": true,
+    "historical_artifacts": true,
+    "engine_frozen": true,
+    "backups": true,
+    "historical_reports": true,
+    "env_file_unchanged": true
+  },
+  "after": {
+    "knowledge_base": true,
+    "pdfs": true,
+    "historical_artifacts": true,
+    "engine_frozen": true,
+    "backups": true,
+    "historical_reports": true,
+    "env_file_unchanged": true
+  },
+  "foundation_sha256": {
+    "answer_verifier.py": "0fb02d6c549dc0db26403498e7b4a50da2eec48d9bc6fcf4d184d837aba1051d",
+    "api.py": "6a10202b61e0b2885b82d811b855a4e6ad8518b727b6391ef8b8f8c23776e9c2",
+    "chunker.py": "31e778f4dfeeda6ea2ee1ef4d8f4fb1527a0261c7373ba5777d4e5a65991e927",
+    "context_expansion.py": "46dd9aa34d5dbf3994bf1cab958d8d5072c8207f9ae7eb435364a2b726a0f553",
+    "corpus_migration.py": "7a5def18e40decb56a9fef6411cb1e76210eadd2487a74bef66c44bc323335b2",
+    "corpus_smart_index_16c.py": "bf0f18586b7a35019d2c53ec6cdf4f1c3cdd8d4bf54f7391438d0c3015de9bbc",
+    "corpus_v2_build_cases_16b.py": "7f9df1074ceb9fc81e7643eb61f86a94cb7baedb2d47df671810d172b9d4820b",
+    "document_files.py": "6c7c30aee6cb2cc03f9521bc2ea5fbfd248dd1f7139a05cfd836d2e089fede54",
+    "document_ingestion.py": "64160c19aa35a1aca068486f0a99ad8c0d70f43e0d739d0e631c12af19d929eb",
+    "embedder.py": "83754d036c5d864be2b1cbee2abf30dd72f0834a63b3b3f8fa9ad771ff030f5d",
+    "evaluate_14c.py": "43cccefecb238069135469ef3da4d33fb147c0f1af28943a14a9245d8af0a178",
+    "evaluate_14d.py": "a4b458d9b91258dedbafb60dacfa8d359cb5b61e0d35f44dd9ae9eb033215036",
+    "evaluate_14e.py": "1104381d5668d546e612f4b4fa818b647a610991beb0bc8c622e7e6b0c3ef2cf",
+    "evaluate_16c.py": "0809008f8175531a4d3b85d6efbbcadca2ca6b64cba0c1b361eca79f8dc362a3",
+    "evaluate_16d.py": "20889b3e112ae3d444ee60f3c1da034b4b950531baf5606fc031bba3a290a8c3",
+    "evaluate_16e.py": "43b066688301371197ee7b1092a4a14b92e4c73aaf631caa4cfe651aa81700f0",
+    "evaluate_citations.py": "bc6fd9dc8767251953518893527b3076e09c9fd91a1da67993501832fa1c616c",
+    "evaluate_hard_rag.py": "4b718e05e0f52055e5d244276669dd0cce7b731b6b615197b1017b35d8c8bf1d",
+    "evaluate_rag.py": "b476583c740c3cc829dbd405047c8e915de08546947449992509f4a07b893ce5",
+    "evidence_selector.py": "0b772daeece73e9b45701d293308b9c43fc9ff940c2ebf093e1070ef095dd843",
+    "frontend\\app.js": "dceb61825c2a6fd32b5b205063567aa8e42bd9148707fb95b4c71e5dc46fea99",
+    "frontend\\documents.js": "4dfacbd86c7420369ad554fb4ecce0cf864e4f0f7911b89de5cc7f3f741474c7",
+    "frontend\\index.html": "a0980655a7e67f192ad0963bea02875815f2c47bf301d571aa62d2cefc132054",
+    "frontend\\style.css": "e35f619355c36fe33cd9b8abf7909497bf474f20ee9cb9730963b09e149a5e45",
+    "generation_context.py": "c832ce1192b291b48e006b03c073c74a007a9ad60e2231d9aa4ee3c7375c3803",
+    "knowledge_catalog.py": "3181f0578d3e1c5c45ff61ff5362b155d545fee7f2f8b5a464fd7b28475edd86",
+    "llm_provider.py": "1b3620a782076905ede80ed7f857dc7908bca52ccb6b83c1fb2edb00b57f990e",
+    "main.py": "0f1e475343c3086dcff25ef17cf3566918826a3541fc8181a38ab3f3c1a0144e",
+    "pdf_reader.py": "d67ca120788884bfdec373712d4995cd6bf4bd8f177f16870758971bf4e4f15a",
+    "query_rewriter.py": "c1706d5ad6915cec5d51463feee9f8243543c809ed274e72533b76e579b86705",
+    "query_router.py": "f02eb9ed54b8e23593e07cf735a9e333c0129cf05740e8d5e24e38e567c2f093",
+    "rag_chat.py": "b9e595abb0cdf07db157daac507442e776f96c69ca991e7324d3199b5d708293",
+    "requirements.txt": "7d1a8d9dc7e8abe922deef0b1571f020ead56242fe30bb9760a6481137c33e82",
+    "retriever.py": "8f0fb216c37d6ba72840e43770a91346a4d98ac95f93ab2f094270ab7e2df14d",
+    "smoke_corpus_v2.py": "7fb11e62127e1cc151479dd1c66ca83f7b485af945e1cc979131f9d7d31d73b7",
+    "vector_store.py": "beaa7c6bc80ab75c43c169aa010877abcabe58eac094a62f6a720ee99675d9a2"
+  },
+  "runtime_default_model": "qwen3:4b-instruct",
+  "provider_scope_default_is_none": true,
+  "only_runtime_file_changed": [
+    "llm_provider.py"
+  ],
+  "official_run_started": false
+}

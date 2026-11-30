@@ -1,0 +1,76 @@
+{
+  "stage": "17B-A",
+  "commands": [
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "test_frontend_history.cjs",
+        "test_frontend_documents.cjs"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "diagnostics/test_json_transport_candidate.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "checks": {
+    "database": true,
+    "pdfs": true,
+    "historical_files": true,
+    "backups": true,
+    "harness": true,
+    "dataset": true,
+    "scorer": true,
+    "only_frontend_runtime_delta_since_17a": true,
+    "backend_17a_unchanged": true,
+    "all_preexisting_reports_and_diagnostics_unchanged": true,
+    "official_16f_b_result_unchanged": true
+  },
+  "frontend_delta": {
+    "frontend\\app.js": {
+      "before": "ce8301093cb14b59b696d0d344752857ad1238f5753ce5bf4597da7c01ea6969",
+      "after": "c8a4f177f6948633aa561e5722e2337f613a4ad392cc95cac636be46e23edd18"
+    },
+    "frontend\\style.css": {
+      "before": "e35f619355c36fe33cd9b8abf7909497bf474f20ee9cb9730963b09e149a5e45",
+      "after": "3fa62ad8f501c155559bdf3d62e6023149cd5af7cbfba29cdf6658099b36d321"
+    }
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true
+  },
+  "live_ai_calls": 0,
+  "benchmarks_run": 0
+}

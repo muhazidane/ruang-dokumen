@@ -1,0 +1,20 @@
+{
+  "files": {
+    "api.py": {
+      "before": "b9e8b6ec0092d57a8114dfd00818d6cecb6deb5ff081a7921fb0a38c6337a267",
+      "after": "33db13cb4948e52f70c10cedba9c9659d49508e2fd88a5bfdc9a0bef4cd623c4"
+    },
+    "security.py": {
+      "before": null,
+      "after": "48b450ac0ef352443552509136b6725cd086e8fd06293f596ad73a114d9e60ab"
+    },
+    "frontend\\app.js": {
+      "before": "c8a4f177f6948633aa561e5722e2337f613a4ad392cc95cac636be46e23edd18",
+      "after": "98e15f89832318362c23bef3841697c63e73f9ed3028fe2fd98e11b26e013322"
+    },
+    "frontend\\documents.js": {
+      "before": "752447b69fc424dfde0973d25c6c4a8676fb2d3ed60476e0994eac54eec3ce4d",
+      "after": "6f719d8f31ad5652ec2c95bb1444beea998d485ab5b511afdf813dcf2e7d4870"
+    }
+  }
+}

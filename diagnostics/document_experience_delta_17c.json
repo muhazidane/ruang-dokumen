@@ -1,0 +1,24 @@
+{
+  "files": {
+    "api.py": {
+      "before": "c20d818f30357befbdbeb167356c3067aa6d33d504fc23711b934b172071a107",
+      "after": "b9e8b6ec0092d57a8114dfd00818d6cecb6deb5ff081a7921fb0a38c6337a267"
+    },
+    "document_ingestion.py": {
+      "before": "64160c19aa35a1aca068486f0a99ad8c0d70f43e0d739d0e631c12af19d929eb",
+      "after": "30254608e59b8c8fb33425cfcd8383c00e9da3dacb21cbaace095200c5fe95be"
+    },
+    "frontend\\documents.js": {
+      "before": "4dfacbd86c7420369ad554fb4ecce0cf864e4f0f7911b89de5cc7f3f741474c7",
+      "after": "752447b69fc424dfde0973d25c6c4a8676fb2d3ed60476e0994eac54eec3ce4d"
+    },
+    "frontend\\index.html": {
+      "before": "a0980655a7e67f192ad0963bea02875815f2c47bf301d571aa62d2cefc132054",
+      "after": "c9065b1b54d575a93a3cfd425f3c0fa3b8ecaad3f5b6673865133a7bb7157f72"
+    },
+    "frontend\\style.css": {
+      "before": "3fa62ad8f501c155559bdf3d62e6023149cd5af7cbfba29cdf6658099b36d321",
+      "after": "79a1fd4391c3b4f26006b2c8d71c00b97165e1e5588b7d0ac5b25b9e1db5d4bd"
+    }
+  }
+}

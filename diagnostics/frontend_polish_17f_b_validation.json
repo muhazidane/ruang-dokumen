@@ -1,0 +1,110 @@
+{
+  "stage": "17F-B",
+  "changed_existing": [
+    "frontend/app.js",
+    "frontend/documents.js",
+    "frontend/index.html",
+    "frontend/style.css",
+    "test_api.py",
+    "test_frontend_documents.cjs",
+    "test_frontend_history.cjs",
+    "test_twohop_expansion.py"
+  ],
+  "preexisting_files": 320,
+  "checks": {
+    "all_other_existing_files_identical": true,
+    "backend_runtime_identical": true,
+    "active_pdf_and_chroma_trees_identical": true,
+    "logical_fingerprint_identical": true,
+    "all_regressions_pass": true,
+    "configured_secret_matches": 0
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true,
+    "pdf_count": 10,
+    "page_count": 40
+  },
+  "logical_check": "temporary copy only; no active SDK open",
+  "tests": {
+    "regression": 424,
+    "frontend": 64,
+    "transport": 5,
+    "total": 493,
+    "failed": 0,
+    "added": 8
+  },
+  "screenshots": {
+    "17f_b_ai_unavailable_mobile.png": {
+      "width": 375,
+      "height": 812
+    },
+    "17f_b_answer_citation_desktop.png": {
+      "width": 1280,
+      "height": 960
+    },
+    "17f_b_answer_citation_mobile.png": {
+      "width": 375,
+      "height": 812
+    },
+    "17f_b_before_desktop.png": {
+      "width": 1600,
+      "height": 915
+    },
+    "17f_b_document_management_desktop.png": {
+      "width": 1280,
+      "height": 960
+    },
+    "17f_b_duplicate_dialog_mobile.png": {
+      "width": 375,
+      "height": 812
+    },
+    "17f_b_empty_desktop.png": {
+      "width": 1280,
+      "height": 960
+    },
+    "17f_b_empty_desktop_1280x720.png": {
+      "width": 1280,
+      "height": 720
+    },
+    "17f_b_empty_tablet.png": {
+      "width": 768,
+      "height": 1024
+    },
+    "17f_b_long_answer_mobile.png": {
+      "width": 375,
+      "height": 812
+    },
+    "17f_b_progress_desktop.png": {
+      "width": 1280,
+      "height": 960
+    }
+  },
+  "secret_scan": {
+    "configured_values_scanned": true,
+    "text_files_scanned": 300,
+    "configured_secret_matches": 0,
+    "frontend_persistent_token_storage": false,
+    "env_ignore_rule_present": true
+  },
+  "live_ai_calls": 0,
+  "quality_benchmarks": 0,
+  "reindex": false,
+  "deployment": false
+}

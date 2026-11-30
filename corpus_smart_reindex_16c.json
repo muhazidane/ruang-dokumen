@@ -1,0 +1,154 @@
+{
+  "stage": "16C",
+  "status": "complete",
+  "backup": "C:\\REDACTED_USER\\Documents\\001 SEMUA FILE VSCODE\\Latihan_Chatbot\\chroma_data_backup_corpus_v2_char_chunking_20261020_161536",
+  "staging": "C:\\REDACTED_USER\\Documents\\001 SEMUA FILE VSCODE\\Latihan_Chatbot\\chroma_data_smart_staging_20261020_162614_daf6e149",
+  "before": {
+    "record_count": 141,
+    "embedding_count": 141,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 16,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 15,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 14,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 13,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 14,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 13,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 14,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 14,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 13,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 15
+    },
+    "unique_ids": 141,
+    "sha256": "997d7f64d6a814a9c523daf2116cfaaf0d9ccaacfecde9f3d179a2c3fc629748",
+    "exact_fresh_chunks_match": false
+  },
+  "inspection_sha256": "e0b183f0bdf2735280f010aeeaf21b7939024aa63f296d8684f0e0d589d10c37",
+  "after": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true,
+    "document_files": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": {
+        "sha256": "96b3eb62cfd8fa1bce4e9397920e66eeab529482f64a1ddcda74c67449b7028f",
+        "pages": 4,
+        "chunks": 8
+      },
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": {
+        "sha256": "97242e3bb67c6fd226786012002c2feab5c7cc3efaaf84fe03b0270723d76c95",
+        "pages": 4,
+        "chunks": 8
+      },
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": {
+        "sha256": "1bfaab35a4f9b8fe46b0a94f1587dd69c5388fb1cb9bafeed783c0127223bfdb",
+        "pages": 4,
+        "chunks": 8
+      },
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": {
+        "sha256": "8cb18e52e8dea6a4b2b2c7fdd12a944c83ea4b711871fe5bdfefe3f018168a92",
+        "pages": 4,
+        "chunks": 8
+      },
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": {
+        "sha256": "cb0f52e6f2d319d2207a55ed6bcbdfc42a65111540deec4f70ad3b0cab3dd1c2",
+        "pages": 4,
+        "chunks": 8
+      },
+      "06_SOP_Pengadaan_dan_Vendor.pdf": {
+        "sha256": "c0305834b1d8603b4e0f6486cbae4a95f9c2376b92ef29acee97ac11b2d35044",
+        "pages": 4,
+        "chunks": 8
+      },
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": {
+        "sha256": "dd62b74b95d60e38d33f36a243b4c0ee3291e0a5b217706ae33d436739829140",
+        "pages": 4,
+        "chunks": 8
+      },
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": {
+        "sha256": "7bbb68940ff0023fbe0d67bd05231879b23ed8aae0ff7fec742dcfd63d6ee533",
+        "pages": 4,
+        "chunks": 8
+      },
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": {
+        "sha256": "c1fe506ea9614db5dfa5c0d4dd9805669e228f5389904826f7696fd7358fb882",
+        "pages": 4,
+        "chunks": 8
+      },
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": {
+        "sha256": "8551d330408ee9d49d5b11adf1fac70a3f0e007c2bf628e4df88c933dc9e09ca",
+        "pages": 4,
+        "chunks": 8
+      }
+    },
+    "catalog": [
+      {
+        "topic": "Cuti dan Kehadiran",
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Reimbursement dan Perjalanan Dinas",
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Keamanan Akses dan Perangkat",
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Kinerja dan Pengembangan",
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Komunikasi dan Etika Kerja",
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Pengadaan dan Vendor",
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Kebijakan Kompensasi dan Promosi",
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Kebijakan Corporate Card dan Pengeluaran Bisnis",
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Kebijakan Remote Work dan BYOD",
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "page_number": 1
+      },
+      {
+        "topic": "Onboarding Mutasi dan Offboarding",
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 1
+      }
+    ]
+  },
+  "persistence_new_process": true,
+  "fresh_chunks_exact": true,
+  "historical_baselines_unchanged": true
+}

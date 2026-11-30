@@ -1,0 +1,50 @@
+RUANG DOKUMEN — BAHAN DEMO PPT
+Tanggal: 30 November 2026
+Aplikasi: http://127.0.0.1:8000
+Pengambilan: MCP Chrome DevTools, PNG 1920 x 1080, DPR 1.
+UI aplikasi memakai mode terang. PDF memakai viewer bawaan Chrome.
+Screenshot merupakan tangkapan aplikasi berjalan, tanpa mock jawaban atau perubahan isi UI.
+Model lokal: qwen3:4b-instruct dan qwen3-embedding:0.6b.
+
+URUTAN GAMBAR DAN CAPTION SLIDE
+01_halaman_awal.png
+  Beranda Ruang Dokumen: tanyakan isi PDF melalui percakapan lokal.
+02_administrasi_dokumen.png
+  Panel akses admin dan penambahan PDF. Ini tampilan kontrol; upload/ganti/hapus tidak dijalankan.
+03_jawaban_cuti.png
+  Contoh pertanyaan faktual: aplikasi menjawab 12 hari kerja. Respons ini tidak menampilkan citation.
+04_proses_pertanyaan.png
+  Indikator pemrosesan ketika aplikasi mencari informasi dan menyusun jawaban.
+05_jawaban_reimbursement.png
+  Pertanyaan prosedural: persetujuan, bukti transaksi, dan batas pengajuan reimbursement.
+06_kutipan_dan_sumber.png
+  Dua kutipan sumber dengan nama PDF, halaman, chunk, dan tautan Buka sumber.
+07_alur_rag.png
+  Panel proses RAG untuk respons reimbursement yang cocok dengan request ID backend.
+08_retrieval_generation_evidence.png
+  Detail retrieval, context, budget vs token aktual, serta evidence selector pada request yang sama.
+09_pdf_sumber_halaman_2.png
+  Tautan citation membuka PDF asli pada halaman 2; viewer disetel fit to page (90%).
+10_pertanyaan_lanjutan.png
+  Pertanyaan lanjutan dalam percakapan reimbursement yang sudah diberi nama.
+
+PILIHAN UNTUK DEMO SINGKAT
+Gunakan gambar 01, 05, 06, 09, 07, dan 10.
+Gambar 02 dan 08 dapat dipakai untuk penjelasan fitur administrasi dan teknis.
+
+CATATAN HASIL AKTUAL
+- Corpus adalah dokumen simulasi perusahaan fiktif, bukan kebijakan perusahaan nyata.
+- Runtime memuat 10 PDF, 80 record, dimensi embedding 1024.
+- Respons reimbursement pada gambar 05–08 memiliki dua citation: halaman 2 dan 3.
+- Total backend 14,75 detik dan generation 142 token adalah hasil satu request ini;
+  angka tersebut bukan benchmark umum atau janji latency.
+- Verification dilewati pada request tersebut; evidence selector memilih dua kandidat tanpa fallback.
+- Teks markdown **...** terlihat literal karena demikian hasil rendering aplikasi saat pengambilan.
+- Gambar 10 menunjukkan follow-up dan citation yang aktual. Pembuka "Tidak" pada respons
+  terlalu tegas dibanding pengecualian yang dijelaskan sesudahnya; jelaskan pengecualian
+  persetujuan tertulis saat presentasi, atau gunakan sebagai contoh batas kualitas jawaban.
+- Tidak ada upload, penggantian, penghapusan, atau reindex corpus untuk pengambilan gambar.
+- Ollama sempat tertahan pada deteksi Vulkan. Proses yang dijalankan untuk sesi ini
+  menggunakan OLLAMA_VULKAN=false; model tetap sama dan CUDA terdeteksi.
+- Aplikasi dan Ollama dibiarkan berjalan agar demo dapat dilanjutkan.
+- Folder _qa menyimpan log runtime, trace reimbursement, dan hasil pemeriksaan file.

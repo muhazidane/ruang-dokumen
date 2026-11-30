@@ -1,0 +1,22 @@
+{
+  "stage": "17D-1",
+  "test_server_admin_unconfigured": true,
+  "mock_credentials_only": true,
+  "mobile": {"viewport": 375, "body_scroll_width": 375, "no_token_mutation_requests": 0, "focused_input": "document-admin-token", "password_type": "password", "observed_csp_violations": []},
+  "desktop": {"viewport": 1280, "body_scroll_width": 1280, "admin_left": 148.8, "admin_right": 1131.2},
+  "after_apply": {"password_field_empty": true, "token_visible_in_ui": false, "token_in_local_storage": false, "token_in_session_storage": false},
+  "mutation_request_metadata": {"custom_header_present": true, "multipart_fields": ["file"], "raw_header_values_saved": false},
+  "mock_403": {"permission_message_safe": true, "upload_button_usable": true, "chat_button_usable": true, "credential_forgotten": true},
+  "explicit_retry_mock_success": {"selection_reset": true, "catalog_refreshed": true},
+  "public_chat_mock": {"admin_header_present": false, "body_fields": ["question", "history"]},
+  "real_health_status": "ok",
+  "real_unconfigured_mutation_status": 403,
+  "real_http_preflight": {"status": 200, "allowed_origin": "http://127.0.0.1:8879", "custom_header_allowed": true},
+  "preflight_note": "A synthetic same-origin fetch OPTIONS did not constitute a browser CORS preflight; verified separately with real HTTP Origin/Access-Control-Request headers.",
+  "reload": {"password_empty": true, "forget_button_disabled": true, "token_in_persistent_storage": false},
+  "document_mutations_on_active_corpus": 0,
+  "live_ai_calls": 0,
+  "benchmarks_run": 0,
+  "qa_server_stopped": true,
+  "isolated_browser_tab_closed": true
+}

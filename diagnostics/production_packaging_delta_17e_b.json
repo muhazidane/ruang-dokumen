@@ -1,0 +1,42 @@
+{
+  "stage": "17E-B",
+  "scope": "Configuration/readiness/admission and busy UX only",
+  "files": {
+    "api.py": {
+      "before": "318f8393bfe2b95e59a18c0484c393033a0082da2166e9c32a6b304837e4628a",
+      "after": "8904a2e0cb10344f0e9dba4ed13605f74561836f82ee9e1451f0b8861f961f93"
+    },
+    "rag_chat.py": {
+      "before": "b9e595abb0cdf07db157daac507442e776f96c69ca991e7324d3199b5d708293",
+      "after": "af924208903dd32582d37cddf012a1996aff084ed6ac41359f8a6c7546402523"
+    },
+    "embedder.py": {
+      "before": "83754d036c5d864be2b1cbee2abf30dd72f0834a63b3b3f8fa9ad771ff030f5d",
+      "after": "dbbbe49d1c96991d8a0b3177bada12d00f76b276e392cfb74a080741d43c49bc"
+    },
+    "pdf_reader.py": {
+      "before": "d67ca120788884bfdec373712d4995cd6bf4bd8f177f16870758971bf4e4f15a",
+      "after": "13bef7317e0236728aac139cc8e3ed1693710489051c0e4d0efcfb8a32d0a4cc"
+    },
+    "vector_store.py": {
+      "before": "beaa7c6bc80ab75c43c169aa010877abcabe58eac094a62f6a720ee99675d9a2",
+      "after": "f81a3da8f142691ca8f310cd27a07145324da62db289f94b100f97d023f3ea61"
+    },
+    "runtime_config.py": {
+      "before": null,
+      "after": "26923b02f6bb550e382cf190c2e1ac69317bda89601196ec0f654647bd09d174"
+    },
+    "service_readiness.py": {
+      "before": null,
+      "after": "c39c63c5c77a2050bce27e7148a825651df2f5b25b967ba3248b0117f9fec093"
+    },
+    "chat_capacity.py": {
+      "before": null,
+      "after": "0f1b34d31af912e41a6d722e55d0247abd4182af19febfb7da0e19cd22e8ed7f"
+    },
+    "frontend\\app.js": {
+      "before": "98e15f89832318362c23bef3841697c63e73f9ed3028fe2fd98e11b26e013322",
+      "after": "00b679886932f7825c1ded64b56ace834b1f3dfe4dc12239828507bd16c95fdc"
+    }
+  }
+}

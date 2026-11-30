@@ -1,0 +1,810 @@
+{
+  "stage": "15A",
+  "timestamp": "2026-10-20T05:24:15.897524+00:00",
+  "total": 5,
+  "passed": 5,
+  "cases": [
+    {
+      "id": "CIT01",
+      "question": "Berapa hari cuti tahunan?",
+      "facts": [
+        [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "(?:12|dua belas) hari kerja"
+        ]
+      ],
+      "candidate_chunks": [
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "chunk_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 1\n SOP Cuti, Kehadiran, dan Work From Home\n Versi Latihan RAG - September 2026\n PT Nusantara Digital Prima (Fiktif)\nKode Dokumen\nHR-SOP-001\nPemilik Kebijakan\nHuman Resources\nBerlaku\n1 September 2026\nStatus\nDokumen Latihan\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur cuti, izin ketidakhadiran, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kont"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "page_number": 1,
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "text": "n, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kontrak.\nPrinsip utama\n Karyawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan.\n \n Pengajuan cuti terencana disampaikan minimal 3 hari kerja sebelum tanggal cuti.\n \n Persetujuan cuti diberikan oleh atasan langsung. Untuk cuti 5 hari kerja berturut-turut atau lebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti darurat dapat diajukan pada har"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "chunk_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "text": "ebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti darurat dapat diajukan pada hari yang sama, tetapi karyawan wajib memberi kabar sebelum pukul 09.00\n kepada atasan langsung.\nCatatan penting\nKetidakhadiran tanpa pemberitahuan selama 2 hari kerja berturut-turut akan diteruskan ke HR untuk klarifikasi\nformal.\n"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "chunk_number": 1,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nHak cuti tahunan\n12 hari kerja setelah masa kerja 3 bulan.\nPengajuan cuti\nMinimal 3 hari kerja sebelum tanggal cuti.\nApprover cuti\nAtasan langsung; Head of Division jika cuti >= 5 hari berturut-turut.\nCuti darurat\nBoleh pada hari yang sama, pemberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nBatas permintaan WFH\nPalin"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "text": "emberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nBatas permintaan WFH\nPaling lambat 15.00 pada hari kerja sebelumnya.\n5. Contoh Tanya Jawab\nT: Saya ingin cuti dua hari minggu depan. Kapan paling lambat mengajukan?\nJ: Minimal 3 hari kerja sebelum tanggal cuti.\nT: Siapa yang menyetujui cuti saya?\nJ: Atasan langsung. Jika cuti 5 hari kerja berturut-turut atau lebih, perlu persetujuan tambahan Head of Division.\nT: Berapa hari saya boleh WFH dalam satu minggu?\nJ: Maksimal 2 h"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+          "page_number": 3,
+          "chunk_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "text": "setujuan tambahan Head of Division.\nT: Berapa hari saya boleh WFH dalam satu minggu?\nJ: Maksimal 2 hari kerja.\n"
+        }
+      ],
+      "semantic_query_count": 1,
+      "citation_started": true,
+      "answer_before_citation": "12 hari kerja setelah melewati masa kerja 3 bulan.",
+      "citation": {
+        "candidate_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|3"
+        ],
+        "selected_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|2"
+        ],
+        "fallback_used": false,
+        "fallback_ids": [],
+        "error": null
+      },
+      "primary_ids": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|2"
+      ],
+      "final_context_ids": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|3"
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "cuti"
+        ],
+        "subqueries": [
+          "Berapa hari cuti tahunan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "12 hari kerja setelah melewati masa kerja 3 bulan.",
+        "sources": [
+          {
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "n, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kontrak.\nPrinsip utama\n Karyawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan.\n \n Pengajuan cuti terencana disampaikan minimal 3 hari kerja sebelum tanggal cuti.\n \n Persetujuan cuti diberikan oleh atasan",
+            "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2"
+          }
+        ]
+      },
+      "elapsed_seconds": 8.1,
+      "checks": {
+        "source_schema": true,
+        "ids_in_final_context": true,
+        "original_excerpt_and_metadata": true,
+        "no_duplicates": true,
+        "answer_contains_requested_facts": true,
+        "evidence_covers_requested_facts": true,
+        "http_ok": true,
+        "answer_unchanged_by_citation": true,
+        "no_extra_semantic_query": true
+      },
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "CIT02",
+      "question": "Berapa lama batas klaim pengeluaran kantor?",
+      "facts": [
+        [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "(?:30|tiga puluh) hari kalender"
+        ]
+      ],
+      "candidate_chunks": [
+        {
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 1,
+          "page_number": 3,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nBatas reimbursement\nMaksimal 30 hari kalender setelah transaksi.\nBukti transaksi\nWajib dilampirkan dan harus dapat diverifikasi.\nTransaksi > Rp1 juta\nButuh atasan langsung + Head of Division.\nPerjalanan domestik\nDiajukan minimal 5 hari kerja sebelum berangkat.\nPerjalanan internasional\nDiajukan minimal 10 hari kerja sebelum berangkat.\n"
+        },
+        {
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 2,
+          "page_number": 3,
+          "text": "kerja sebelum berangkat.\nPerjalanan internasional\nDiajukan minimal 10 hari kerja sebelum berangkat.\nPertanggungjawaban uang\nmuka\nMaksimal 7 hari kalender setelah kembali.\nPembayaran reimbursement\nPaling lambat 7 hari kerja setelah valid.\n5. Contoh Tanya Jawab\nT: Saya punya struk makan dengan klien dari 20 hari lalu. Masih bisa diajukan?\nJ: Bisa, selama masih dalam batas 30 hari kalender dan memenuhi ketentuan bisnis.\nT: Siapa yang menyetujui perjalanan dinas?\nJ: Atasan langsung dan Head of Divis"
+        },
+        {
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "chunk_number": 3,
+          "page_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "text": "hi ketentuan bisnis.\nT: Siapa yang menyetujui perjalanan dinas?\nJ: Atasan langsung dan Head of Division.\n"
+        },
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 1,
+          "page_number": 3,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nMFA\nWajib untuk email, VPN, dan aplikasi dengan data sensitif.\nPassword\nMinimal 12 karakter; rotasi 90 hari untuk sistem yang mewajibkan.\nApprover akses\nAtasan langsung + pemilik aplikasi.\nSLA akses standar\nMaksimal 1 hari kerja setelah approval lengkap.\nScreen lock\nMaksimal 10 menit tidak aktif.\nPelaporan insiden\nMaksimal 1 jam setelah dik"
+        },
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "page_number": 3,
+          "chunk_number": 2,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "text": "val lengkap.\nScreen lock\nMaksimal 10 menit tidak aktif.\nPelaporan insiden\nMaksimal 1 jam setelah diketahui.\n5. Contoh Tanya Jawab\nT: Saya kehilangan laptop kantor. Apa yang harus dilakukan?\nJ: Laporkan maksimal 1 jam setelah diketahui dan minta pemblokiran akun/sesi aktif.\nT: Siapa yang menyetujui akses aplikasi internal?\nJ: Atasan langsung dan pemilik aplikasi.\n"
+        },
+        {
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1,
+          "chunk_number": 2,
+          "text": "valuasi kinerja, sesi 1-on-1, rencana pengembangan, dan pengajuan\npelatihan.\nSiklus Kinerja\n Sasaran kerja ditetapkan pada awal setiap kuartal dan dikonfirmasi oleh atasan langsung.\n \n Check-in kinerja dilakukan minimal 1 kali setiap bulan.\n \n Evaluasi formal dilakukan setiap akhir kuartal.\n \n Penilaian harus didukung bukti hasil kerja, capaian sasaran, kualitas kolaborasi, dan perilaku kerja.\n \nCatatan penting\nKaryawan berhak meminta klarifikasi atas penilaian dan menyampaikan bukti tambaha"
+        },
+        {
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+          "chunk_number": 3,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1,
+          "text": "\n \nCatatan penting\nKaryawan berhak meminta klarifikasi atas penilaian dan menyampaikan bukti tambahan maksimal 5 hari kerja\nsetelah hasil evaluasi diterima.\n"
+        }
+      ],
+      "semantic_query_count": 1,
+      "citation_started": true,
+      "answer_before_citation": "Maksimal 30 hari kalender setelah transaksi.",
+      "citation": {
+        "candidate_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3"
+        ],
+        "selected_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1"
+        ],
+        "fallback_used": false,
+        "fallback_ids": [],
+        "error": null
+      },
+      "primary_ids": [
+        "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2"
+      ],
+      "final_context_ids": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3"
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "reimbursement"
+        ],
+        "subqueries": [
+          "Berapa lama batas klaim pengeluaran kantor?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "Maksimal 30 hari kalender setelah transaksi.",
+        "sources": [
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 3,
+            "chunk_number": 1,
+            "excerpt": "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nBatas reimbursement\nMaksimal 30 hari kalender setelah transaksi.\nBukti transaksi\nWajib dilampirkan dan harus dapat diverifikasi.\nTransaksi > Rp1 juta\nButuh atasan langsung + Head of",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1"
+          }
+        ]
+      },
+      "elapsed_seconds": 7.994,
+      "checks": {
+        "source_schema": true,
+        "ids_in_final_context": true,
+        "original_excerpt_and_metadata": true,
+        "no_duplicates": true,
+        "answer_contains_requested_facts": true,
+        "evidence_covers_requested_facts": true,
+        "http_ok": true,
+        "answer_unchanged_by_citation": true,
+        "no_extra_semantic_query": true
+      },
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "CIT03",
+      "question": "Kalau laptop kantor hilang, berapa cepat saya harus melapor?",
+      "facts": [
+        [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "maksimal (?:1|satu) jam"
+        ]
+      ],
+      "candidate_chunks": [
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+          "page_number": 2,
+          "chunk_number": 1,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "text": "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 2\n2. Akses Sistem dan Perangkat\nPermintaan akses ke aplikasi internal diajukan melalui Service Desk dan harus disetujui atasan langsung serta\npemilik aplikasi.\n Akses standar diproses maksimal 1 hari kerja setelah seluruh persetujuan lengkap.\n \n Akses privileged/admin harus memiliki alasan bisnis dan masa berlaku yang jelas.\n \n Laptop perusahaan wajib menggunakan screen lock otomatis m"
+        },
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 2,
+          "chunk_number": 2,
+          "text": "n bisnis dan masa berlaku yang jelas.\n \n Laptop perusahaan wajib menggunakan screen lock otomatis maksimal setelah 10 menit tidak aktif.\n \n Instalasi software yang tidak berlisensi atau tidak disetujui IT dilarang.\n \n3. Insiden Keamanan\nKehilangan perangkat, dugaan phishing, kebocoran data, atau akses tidak sah harus dilaporkan ke Service\nDesk atau Security maksimal 1 jam setelah diketahui.\n Jangan menghapus bukti email atau pesan yang dicurigai sebelum diminta oleh tim Security.\n \n Jika per"
+        },
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|3",
+          "page_number": 2,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 3,
+          "text": "ngan menghapus bukti email atau pesan yang dicurigai sebelum diminta oleh tim Security.\n \n Jika perangkat hilang, karyawan harus segera meminta pemblokiran akun dan sesi aktif.\n "
+        },
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "page_number": 3,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nMFA\nWajib untuk email, VPN, dan aplikasi dengan data sensitif.\nPassword\nMinimal 12 karakter; rotasi 90 hari untuk sistem yang mewajibkan.\nApprover akses\nAtasan langsung + pemilik aplikasi.\nSLA akses standar\nMaksimal 1 hari kerja setelah approval lengkap.\nScreen lock\nMaksimal 10 menit tidak aktif.\nPelaporan insiden\nMaksimal 1 jam setelah dik"
+        },
+        {
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "chunk_number": 2,
+          "page_number": 3,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "text": "val lengkap.\nScreen lock\nMaksimal 10 menit tidak aktif.\nPelaporan insiden\nMaksimal 1 jam setelah diketahui.\n5. Contoh Tanya Jawab\nT: Saya kehilangan laptop kantor. Apa yang harus dilakukan?\nJ: Laporkan maksimal 1 jam setelah diketahui dan minta pemblokiran akun/sesi aktif.\nT: Siapa yang menyetujui akses aplikasi internal?\nJ: Atasan langsung dan pemilik aplikasi.\n"
+        },
+        {
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|1",
+          "page_number": 3,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "chunk_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nKomunikasi & Etika\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nKeputusan penting\nDirangkum melalui email atau dokumentasi resmi.\nDokumen rahasia\nTidak boleh dikirim ke email/cloud pribadi.\nNotulen/ringkasan rapat\nMaksimal 1 hari kerja setelah rapat.\nAction item\nWajib memiliki PIC dan target waktu.\nKonflik kepentingan\nDilaporkan ke atasan langsung dan HR.\nHadiah vendor > Rp500 ribu\nWajib dilaporkan ke"
+        },
+        {
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2",
+          "page_number": 3,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "chunk_number": 2,
+          "text": "lik kepentingan\nDilaporkan ke atasan langsung dan HR.\nHadiah vendor > Rp500 ribu\nWajib dilaporkan kepada HR.\nPelanggaran etika\nDapat dilaporkan melalui HR atau kanal resmi.\n5. Contoh Tanya Jawab\nT: Boleh kirim file rahasia ke email pribadi supaya mudah dibuka di rumah?\nJ: Tidak. Dokumen rahasia hanya boleh menggunakan kanal dan storage perusahaan yang disetujui.\nT: Kapan ringkasan rapat harus dibagikan?\nJ: Maksimal 1 hari kerja setelah rapat.\n"
+        }
+      ],
+      "semantic_query_count": 1,
+      "citation_started": true,
+      "answer_before_citation": "Maksimal 1 jam setelah diketahui.",
+      "citation": {
+        "candidate_ids": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|3",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|1",
+          "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2"
+        ],
+        "selected_ids": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2"
+        ],
+        "fallback_used": true,
+        "fallback_ids": [
+          "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2"
+        ],
+        "error": "Selector gagal: Evidence terpilih tidak memiliki kecocokan fakta jawaban."
+      },
+      "primary_ids": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2"
+      ],
+      "final_context_ids": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|3",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|1",
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2"
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "keamanan akun"
+        ],
+        "subqueries": [
+          "Kalau laptop kantor hilang, berapa cepat saya harus melapor?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "Maksimal 1 jam setelah diketahui.",
+        "sources": [
+          {
+            "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+            "page_number": 3,
+            "chunk_number": 2,
+            "excerpt": "val lengkap.\nScreen lock\nMaksimal 10 menit tidak aktif.\nPelaporan insiden\nMaksimal 1 jam setelah diketahui.\n5. Contoh Tanya Jawab\nT: Saya kehilangan laptop kantor. Apa yang harus dilakukan?\nJ: Laporkan maksimal 1 jam setelah diketahui dan minta pemblokiran akun/sesi aktif.\nT: Siapa yang menyetujui akses aplikasi internal?\nJ: Atasan langsung dan",
+            "evidence_id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2"
+          }
+        ]
+      },
+      "elapsed_seconds": 8.576,
+      "checks": {
+        "source_schema": true,
+        "ids_in_final_context": true,
+        "original_excerpt_and_metadata": true,
+        "no_duplicates": true,
+        "answer_contains_requested_facts": true,
+        "evidence_covers_requested_facts": true,
+        "http_ok": true,
+        "answer_unchanged_by_citation": true,
+        "no_extra_semantic_query": true
+      },
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "CIT04",
+      "question": "Bagaimana aturan reimbursement dan cuti?",
+      "facts": [
+        [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "(?:30|tiga puluh) hari kalender"
+        ],
+        [
+          "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "(?:12|dua belas) hari kerja"
+        ]
+      ],
+      "candidate_chunks": [
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "chunk_number": 1,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 1\n SOP Cuti, Kehadiran, dan Work From Home\n Versi Latihan RAG - September 2026\n PT Nusantara Digital Prima (Fiktif)\nKode Dokumen\nHR-SOP-001\nPemilik Kebijakan\nHuman Resources\nBerlaku\n1 September 2026\nStatus\nDokumen Latihan\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur cuti, izin ketidakhadiran, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kont"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "page_number": 1,
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "text": "n, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kontrak.\nPrinsip utama\n Karyawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan.\n \n Pengajuan cuti terencana disampaikan minimal 3 hari kerja sebelum tanggal cuti.\n \n Persetujuan cuti diberikan oleh atasan langsung. Untuk cuti 5 hari kerja berturut-turut atau lebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti darurat dapat diajukan pada har"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "chunk_number": 3,
+          "page_number": 1,
+          "text": "ebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti darurat dapat diajukan pada hari yang sama, tetapi karyawan wajib memberi kabar sebelum pukul 09.00\n kepada atasan langsung.\nCatatan penting\nKetidakhadiran tanpa pemberitahuan selama 2 hari kerja berturut-turut akan diteruskan ke HR untuk klarifikasi\nformal.\n"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "chunk_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nHak cuti tahunan\n12 hari kerja setelah masa kerja 3 bulan.\nPengajuan cuti\nMinimal 3 hari kerja sebelum tanggal cuti.\nApprover cuti\nAtasan langsung; Head of Division jika cuti >= 5 hari berturut-turut.\nCuti darurat\nBoleh pada hari yang sama, pemberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nBatas permintaan WFH\nPalin"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "chunk_number": 2,
+          "text": "emberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nBatas permintaan WFH\nPaling lambat 15.00 pada hari kerja sebelumnya.\n5. Contoh Tanya Jawab\nT: Saya ingin cuti dua hari minggu depan. Kapan paling lambat mengajukan?\nJ: Minimal 3 hari kerja sebelum tanggal cuti.\nT: Siapa yang menyetujui cuti saya?\nJ: Atasan langsung. Jika cuti 5 hari kerja berturut-turut atau lebih, perlu persetujuan tambahan Head of Division.\nT: Berapa hari saya boleh WFH dalam satu minggu?\nJ: Maksimal 2 h"
+        },
+        {
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+          "chunk_number": 1,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 1\n SOP Reimbursement dan Perjalanan Dinas\n Versi Latihan RAG - September 2026\n PT Nusantara Digital Prima (Fiktif)\nKode Dokumen\nFIN-SOP-002\nPemilik Kebijakan\nFinance & General Affairs\nBerlaku\n1 September 2026\nStatus\nDokumen Latihan\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur penggantian biaya bisnis, bukti transaksi, perjalanan dinas, uang muka, dan proses\npersetujuan biaya.\nKetent"
+        },
+        {
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+          "page_number": 1,
+          "chunk_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "text": "ian biaya bisnis, bukti transaksi, perjalanan dinas, uang muka, dan proses\npersetujuan biaya.\nKetentuan Reimbursement\n Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah tanggal transaksi.\n \n Bukti pembayaran asli atau bukti digital yang dapat diverifikasi wajib dilampirkan.\n \n Pengeluaran di atas Rp1.000.000 per transaksi memerlukan persetujuan Head of Division selain atasan\n langsung.\n Biaya pribadi, denda, dan pembelian tanpa hubungan dengan pekerjaan tidak dapat di"
+        },
+        {
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1,
+          "chunk_number": 3,
+          "text": "asan\n langsung.\n Biaya pribadi, denda, dan pembelian tanpa hubungan dengan pekerjaan tidak dapat direimburse.\n \nCatatan penting\nReimbursement yang diajukan melewati 30 hari kalender dapat ditolak oleh Finance kecuali ada persetujuan\ntertulis Head of Division.\n"
+        }
+      ],
+      "semantic_query_count": 2,
+      "citation_started": true,
+      "answer_before_citation": "reimbursement:  \nPengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah tanggal transaksi dan harus dilampiri bukti pembayaran asli atau digital yang dapat diverifikasi. Pengeluaran di atas Rp1.000.000 per transaksi memerlukan persetujuan Head of Division selain atasan langsung, sedangkan biaya pribadi, denda, dan pembelian tanpa hubungan dengan pekerjaan tidak dapat direimburse.\n\ncuti:  \nKaryawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan. Pengajuan cuti terencana harus disampaikan minimal 3 hari kerja sebelum tanggal cuti, dengan persetujuan dari atasan langsung dan Head of Division jika cuti mencapai 5 hari kerja berturut-turut atau lebih.",
+      "citation": {
+        "candidate_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3"
+        ],
+        "selected_ids": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3"
+        ],
+        "fallback_used": false,
+        "fallback_ids": [],
+        "error": null
+      },
+      "primary_ids": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|1"
+      ],
+      "final_context_ids": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3"
+      ],
+      "routing": {
+        "query_type": "multi_topic",
+        "topics": [
+          "reimbursement",
+          "cuti"
+        ],
+        "subqueries": [
+          "Bagaimana ketentuan dan pengajuan reimbursement pengeluaran kantor?",
+          "Apa ketentuan cuti tahunan dan kehadiran karyawan?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "reimbursement:  \nPengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah tanggal transaksi dan harus dilampiri bukti pembayaran asli atau digital yang dapat diverifikasi. Pengeluaran di atas Rp1.000.000 per transaksi memerlukan persetujuan Head of Division selain atasan langsung, sedangkan biaya pribadi, denda, dan pembelian tanpa hubungan dengan pekerjaan tidak dapat direimburse.\n\ncuti:  \nKaryawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan. Pengajuan cuti terencana harus disampaikan minimal 3 hari kerja sebelum tanggal cuti, dengan persetujuan dari atasan langsung dan Head of Division jika cuti mencapai 5 hari kerja berturut-turut atau lebih.",
+        "sources": [
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": "reimbursement wajib dilakukan maksimal 30 hari kalender setelah tanggal transaksi.\n \n Bukti pembayaran asli atau bukti digital yang dapat diverifikasi wajib dilampirkan.\n \n Pengeluaran di atas Rp1.000.000 per transaksi memerlukan persetujuan Head of Division selain atasan\n langsung.\n Biaya pribadi, denda, dan pembelian tanpa hubungan",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2"
+          },
+          {
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 1,
+            "chunk_number": 2,
+            "excerpt": " Karyawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan.\n \n Pengajuan cuti terencana disampaikan minimal 3 hari kerja sebelum tanggal cuti.\n \n Persetujuan cuti diberikan oleh atasan langsung. Untuk cuti 5 hari kerja berturut-turut atau lebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti",
+            "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2"
+          },
+          {
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 3,
+            "chunk_number": 1,
+            "excerpt": "Topik\nKetentuan Ringkas\nHak cuti tahunan\n12 hari kerja setelah masa kerja 3 bulan.\nPengajuan cuti\nMinimal 3 hari kerja sebelum tanggal cuti.\nApprover cuti\nAtasan langsung; Head of Division jika cuti >= 5 hari berturut-turut.\nCuti darurat\nBoleh pada hari yang sama, pemberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.",
+            "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|1"
+          },
+          {
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 3,
+            "chunk_number": 2,
+            "excerpt": "15.00 pada hari kerja sebelumnya.\n5. Contoh Tanya Jawab\nT: Saya ingin cuti dua hari minggu depan. Kapan paling lambat mengajukan?\nJ: Minimal 3 hari kerja sebelum tanggal cuti.\nT: Siapa yang menyetujui cuti saya?\nJ: Atasan langsung. Jika cuti 5 hari kerja berturut-turut atau lebih, perlu persetujuan tambahan Head of Division.\nT: Berapa hari saya",
+            "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2"
+          },
+          {
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 1,
+            "chunk_number": 3,
+            "excerpt": "asan\n langsung.\n Biaya pribadi, denda, dan pembelian tanpa hubungan dengan pekerjaan tidak dapat direimburse.\n \nCatatan penting\nReimbursement yang diajukan melewati 30 hari kalender dapat ditolak oleh Finance kecuali ada persetujuan\ntertulis Head of Division.",
+            "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3"
+          }
+        ]
+      },
+      "elapsed_seconds": 17.938,
+      "checks": {
+        "source_schema": true,
+        "ids_in_final_context": true,
+        "original_excerpt_and_metadata": true,
+        "no_duplicates": true,
+        "answer_contains_requested_facts": true,
+        "evidence_covers_requested_facts": true,
+        "http_ok": true,
+        "answer_unchanged_by_citation": true,
+        "no_extra_semantic_query": true
+      },
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "CIT05",
+      "question": "Berapa bonus Lebaran setiap karyawan?",
+      "facts": [],
+      "not_found": true,
+      "candidate_chunks": [
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "chunk_number": 1,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 1\n SOP Cuti, Kehadiran, dan Work From Home\n Versi Latihan RAG - September 2026\n PT Nusantara Digital Prima (Fiktif)\nKode Dokumen\nHR-SOP-001\nPemilik Kebijakan\nHuman Resources\nBerlaku\n1 September 2026\nStatus\nDokumen Latihan\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur cuti, izin ketidakhadiran, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kont"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "text": "n, keterlambatan, dan pola kerja dari kantor maupun dari rumah untuk\nseluruh karyawan tetap dan kontrak.\nPrinsip utama\n Karyawan memperoleh hak cuti tahunan sebanyak 12 hari kerja setelah melewati masa kerja 3 bulan.\n \n Pengajuan cuti terencana disampaikan minimal 3 hari kerja sebelum tanggal cuti.\n \n Persetujuan cuti diberikan oleh atasan langsung. Untuk cuti 5 hari kerja berturut-turut atau lebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti darurat dapat diajukan pada har"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "chunk_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "text": "ebih, diperlukan\n persetujuan tambahan dari Head of Division.\n Cuti darurat dapat diajukan pada hari yang sama, tetapi karyawan wajib memberi kabar sebelum pukul 09.00\n kepada atasan langsung.\nCatatan penting\nKetidakhadiran tanpa pemberitahuan selama 2 hari kerja berturut-turut akan diteruskan ke HR untuk klarifikasi\nformal.\n"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "chunk_number": 1,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "text": "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nHak cuti tahunan\n12 hari kerja setelah masa kerja 3 bulan.\nPengajuan cuti\nMinimal 3 hari kerja sebelum tanggal cuti.\nApprover cuti\nAtasan langsung; Head of Division jika cuti >= 5 hari berturut-turut.\nCuti darurat\nBoleh pada hari yang sama, pemberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nBatas permintaan WFH\nPalin"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "chunk_number": 2,
+          "text": "emberitahuan sebelum 09.00.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nBatas permintaan WFH\nPaling lambat 15.00 pada hari kerja sebelumnya.\n5. Contoh Tanya Jawab\nT: Saya ingin cuti dua hari minggu depan. Kapan paling lambat mengajukan?\nJ: Minimal 3 hari kerja sebelum tanggal cuti.\nT: Siapa yang menyetujui cuti saya?\nJ: Atasan langsung. Jika cuti 5 hari kerja berturut-turut atau lebih, perlu persetujuan tambahan Head of Division.\nT: Berapa hari saya boleh WFH dalam satu minggu?\nJ: Maksimal 2 h"
+        },
+        {
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+          "chunk_number": 3,
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "text": "setujuan tambahan Head of Division.\nT: Berapa hari saya boleh WFH dalam satu minggu?\nJ: Maksimal 2 hari kerja.\n"
+        },
+        {
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "page_number": 1,
+          "chunk_number": 2,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "text": "valuasi kinerja, sesi 1-on-1, rencana pengembangan, dan pengajuan\npelatihan.\nSiklus Kinerja\n Sasaran kerja ditetapkan pada awal setiap kuartal dan dikonfirmasi oleh atasan langsung.\n \n Check-in kinerja dilakukan minimal 1 kali setiap bulan.\n \n Evaluasi formal dilakukan setiap akhir kuartal.\n \n Penilaian harus didukung bukti hasil kerja, capaian sasaran, kualitas kolaborasi, dan perilaku kerja.\n \nCatatan penting\nKaryawan berhak meminta klarifikasi atas penilaian dan menyampaikan bukti tambaha"
+        },
+        {
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+          "page_number": 1,
+          "chunk_number": 3,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "text": "\n \nCatatan penting\nKaryawan berhak meminta klarifikasi atas penilaian dan menyampaikan bukti tambahan maksimal 5 hari kerja\nsetelah hasil evaluasi diterima.\n"
+        }
+      ],
+      "semantic_query_count": 1,
+      "citation_started": true,
+      "answer_before_citation": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "citation": {
+        "candidate_ids": [
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3"
+        ],
+        "selected_ids": [],
+        "fallback_used": false,
+        "fallback_ids": [],
+        "error": null
+      },
+      "primary_ids": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|2"
+      ],
+      "final_context_ids": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+        "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3"
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [],
+        "subqueries": [
+          "Berapa bonus Lebaran setiap karyawan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "http_status": 200,
+      "response": {
+        "answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+        "sources": []
+      },
+      "elapsed_seconds": 5.018,
+      "checks": {
+        "source_schema": true,
+        "ids_in_final_context": true,
+        "original_excerpt_and_metadata": true,
+        "no_duplicates": true,
+        "not_found_no_sources": true,
+        "http_ok": true,
+        "answer_unchanged_by_citation": true,
+        "no_extra_semantic_query": true
+      },
+      "passed": true,
+      "failed_checks": []
+    }
+  ],
+  "protected_files_before": {
+    "evaluation_cases.json": "ef7eab17138368a7aacb8f98aa52d320625580d0a746596d8d9fb7021fbb4a6f",
+    "evaluation_hard_cases.json": "22079d98e87a9768f1e3220ef2df73e95a2157927a53904b51f9c7db7844644f",
+    "evaluation_result.json": "248584c55fa5365b0c012d02d09dbb747c48483ba3871900195fbc1280f36298",
+    "evaluation_hard_result.json": "a6dc60a281ffd860b3f7bc520b1fb0575fbf3104308ad08f8be248452b1738fa",
+    "evaluation_hard_result_initial.json": "19f704fb182be285a352f03f32ff171c2cb809df512350b2e099ba78eac9e71b",
+    "evaluate_rag.py": "b476583c740c3cc829dbd405047c8e915de08546947449992509f4a07b893ce5",
+    "evaluate_hard_rag.py": "4b718e05e0f52055e5d244276669dd0cce7b731b6b615197b1017b35d8c8bf1d",
+    "evaluation_hard_result_14c.json": "439c5ceecc34ad0ec4d392d884161758e4ffedfed35d3bf4aa218b3002140a55",
+    "evaluation_hard_result_14c_initial.json": "ef61bcec9eb53c9bb1f3e42a6fcc02a508bbe5c274d0c90d91d794b4726b5494",
+    "evaluate_14c.py": "43cccefecb238069135469ef3da4d33fb147c0f1af28943a14a9245d8af0a178",
+    "context_expansion.py": "46dd9aa34d5dbf3994bf1cab958d8d5072c8207f9ae7eb435364a2b726a0f553",
+    "evaluate_14d.py": "a4b458d9b91258dedbafb60dacfa8d359cb5b61e0d35f44dd9ae9eb033215036",
+    "evaluation_hard_result_14d.json": "cddc1f5e0bf3f2428dbc2ba06004dda5d5adfc3a408c48cf5147a5d84de86831",
+    "chunker.py": "4c588516a05cfde336322986d8af66f3436ec685e2fdf22de215b24596c5742a",
+    "document_ingestion.py": "2fa54e484b5d2828648917a7382483d247999949942413a92bfbb37c341817a7",
+    "embedder.py": "7eef5fad9ad8e8684a100d56e54f793b72fe26f87e6dd300d50f01b6da6f475f",
+    "generation_context.py": "c832ce1192b291b48e006b03c073c74a007a9ad60e2231d9aa4ee3c7375c3803",
+    "knowledge_catalog.py": "3181f0578d3e1c5c45ff61ff5362b155d545fee7f2f8b5a464fd7b28475edd86",
+    "main.py": "0f1e475343c3086dcff25ef17cf3566918826a3541fc8181a38ab3f3c1a0144e",
+    "pdf_reader.py": "d67ca120788884bfdec373712d4995cd6bf4bd8f177f16870758971bf4e4f15a",
+    "query_rewriter.py": "c1706d5ad6915cec5d51463feee9f8243543c809ed274e72533b76e579b86705",
+    "query_router.py": "c08285a176c97e1c6bfe7f41f16f66d4f23b858c008c12a10d39c90db76a67ec",
+    "retriever.py": "8f0fb216c37d6ba72840e43770a91346a4d98ac95f93ab2f094270ab7e2df14d",
+    "vector_store.py": "17ccf5278663a2b7073a9b1a7641925d1d7aa15406b9db02fc5d55738866b6e8",
+    "answer_verifier.py": "0fb02d6c549dc0db26403498e7b4a50da2eec48d9bc6fcf4d184d837aba1051d",
+    "evaluate_14e.py": "1104381d5668d546e612f4b4fa818b647a610991beb0bc8c622e7e6b0c3ef2cf",
+    "evaluation_hard_result_14e.json": "c9ee659e308f72f468054297a43a004e0458211d59034b71437b8f215e7cf150"
+  },
+  "protected_files_after": {
+    "evaluation_cases.json": "ef7eab17138368a7aacb8f98aa52d320625580d0a746596d8d9fb7021fbb4a6f",
+    "evaluation_hard_cases.json": "22079d98e87a9768f1e3220ef2df73e95a2157927a53904b51f9c7db7844644f",
+    "evaluation_result.json": "248584c55fa5365b0c012d02d09dbb747c48483ba3871900195fbc1280f36298",
+    "evaluation_hard_result.json": "a6dc60a281ffd860b3f7bc520b1fb0575fbf3104308ad08f8be248452b1738fa",
+    "evaluation_hard_result_initial.json": "19f704fb182be285a352f03f32ff171c2cb809df512350b2e099ba78eac9e71b",
+    "evaluate_rag.py": "b476583c740c3cc829dbd405047c8e915de08546947449992509f4a07b893ce5",
+    "evaluate_hard_rag.py": "4b718e05e0f52055e5d244276669dd0cce7b731b6b615197b1017b35d8c8bf1d",
+    "evaluation_hard_result_14c.json": "439c5ceecc34ad0ec4d392d884161758e4ffedfed35d3bf4aa218b3002140a55",
+    "evaluation_hard_result_14c_initial.json": "ef61bcec9eb53c9bb1f3e42a6fcc02a508bbe5c274d0c90d91d794b4726b5494",
+    "evaluate_14c.py": "43cccefecb238069135469ef3da4d33fb147c0f1af28943a14a9245d8af0a178",
+    "context_expansion.py": "46dd9aa34d5dbf3994bf1cab958d8d5072c8207f9ae7eb435364a2b726a0f553",
+    "evaluate_14d.py": "a4b458d9b91258dedbafb60dacfa8d359cb5b61e0d35f44dd9ae9eb033215036",
+    "evaluation_hard_result_14d.json": "cddc1f5e0bf3f2428dbc2ba06004dda5d5adfc3a408c48cf5147a5d84de86831",
+    "chunker.py": "4c588516a05cfde336322986d8af66f3436ec685e2fdf22de215b24596c5742a",
+    "document_ingestion.py": "2fa54e484b5d2828648917a7382483d247999949942413a92bfbb37c341817a7",
+    "embedder.py": "7eef5fad9ad8e8684a100d56e54f793b72fe26f87e6dd300d50f01b6da6f475f",
+    "generation_context.py": "c832ce1192b291b48e006b03c073c74a007a9ad60e2231d9aa4ee3c7375c3803",
+    "knowledge_catalog.py": "3181f0578d3e1c5c45ff61ff5362b155d545fee7f2f8b5a464fd7b28475edd86",
+    "main.py": "0f1e475343c3086dcff25ef17cf3566918826a3541fc8181a38ab3f3c1a0144e",
+    "pdf_reader.py": "d67ca120788884bfdec373712d4995cd6bf4bd8f177f16870758971bf4e4f15a",
+    "query_rewriter.py": "c1706d5ad6915cec5d51463feee9f8243543c809ed274e72533b76e579b86705",
+    "query_router.py": "c08285a176c97e1c6bfe7f41f16f66d4f23b858c008c12a10d39c90db76a67ec",
+    "retriever.py": "8f0fb216c37d6ba72840e43770a91346a4d98ac95f93ab2f094270ab7e2df14d",
+    "vector_store.py": "17ccf5278663a2b7073a9b1a7641925d1d7aa15406b9db02fc5d55738866b6e8",
+    "answer_verifier.py": "0fb02d6c549dc0db26403498e7b4a50da2eec48d9bc6fcf4d184d837aba1051d",
+    "evaluate_14e.py": "1104381d5668d546e612f4b4fa818b647a610991beb0bc8c622e7e6b0c3ef2cf",
+    "evaluation_hard_result_14e.json": "c9ee659e308f72f468054297a43a004e0458211d59034b71437b8f215e7cf150"
+  },
+  "protected_files_unchanged": true,
+  "knowledge_base_before": {
+    "record_count": 42,
+    "sources": [
+      "01_SOP_Cuti_dan_Kehadiran.pdf",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+      "06_SOP_Pengadaan_dan_Vendor.pdf"
+    ],
+    "sha256": "80b590b42f10568fdf1f5e4f6f8fee8213d7850e0e87329ceaa14cc2b2800811"
+  },
+  "knowledge_base_after": {
+    "record_count": 42,
+    "sources": [
+      "01_SOP_Cuti_dan_Kehadiran.pdf",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+      "06_SOP_Pengadaan_dan_Vendor.pdf"
+    ],
+    "sha256": "80b590b42f10568fdf1f5e4f6f8fee8213d7850e0e87329ceaa14cc2b2800811"
+  },
+  "knowledge_base_unchanged": true,
+  "document_hashes_before": {
+    "01_SOP_Cuti_dan_Kehadiran.pdf": "412497d9b76a88ac4ecc1a69e4f049acecf1e360bcc681f59cedf1b30a8f67f3",
+    "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": "f720f16637e1567b2244378a8491812ce57e1fe842b23b8b7cf5dbb8e47c7f62",
+    "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": "cba276cffd8ebc7c215949f74641896682204dfba46ffb547d860806b028aa2b",
+    "04_SOP_Kinerja_dan_Pengembangan.pdf": "271631bfd237ecf51b00e99da46da1ebf8fa9102a55e0749b38c77ce9274d599",
+    "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": "51d810b1671aeaf5e2f8ac8644c0bde7e0ad0618f2171fb9376355a7101bd2e9",
+    "06_SOP_Pengadaan_dan_Vendor.pdf": "87bb8353d1bc11a7b569b41d5f74f85bf76cf5e5537e792ebdc5b21cee7818d3"
+  },
+  "document_hashes_after": {
+    "01_SOP_Cuti_dan_Kehadiran.pdf": "412497d9b76a88ac4ecc1a69e4f049acecf1e360bcc681f59cedf1b30a8f67f3",
+    "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": "f720f16637e1567b2244378a8491812ce57e1fe842b23b8b7cf5dbb8e47c7f62",
+    "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": "cba276cffd8ebc7c215949f74641896682204dfba46ffb547d860806b028aa2b",
+    "04_SOP_Kinerja_dan_Pengembangan.pdf": "271631bfd237ecf51b00e99da46da1ebf8fa9102a55e0749b38c77ce9274d599",
+    "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": "51d810b1671aeaf5e2f8ac8644c0bde7e0ad0618f2171fb9376355a7101bd2e9",
+    "06_SOP_Pengadaan_dan_Vendor.pdf": "87bb8353d1bc11a7b569b41d5f74f85bf76cf5e5537e792ebdc5b21cee7818d3"
+  },
+  "documents_unchanged": true,
+  "notes": [
+    "Citation-specific checks only; original 14A-E datasets, evaluators and results are unchanged.",
+    "Real POST /chat requests; Ollama local and existing read-only ChromaDB.",
+    "Excerpts must be exact substrings of supplied context, with original metadata and supported requested facts.",
+    "No new get/query allowed after evidence selection begins; original final answer must remain unchanged."
+  ]
+}

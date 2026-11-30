@@ -1,0 +1,97 @@
+{
+  "stage": "17F-D",
+  "preexisting_files": 361,
+  "changed_existing": [
+    "frontend/app.js",
+    "frontend/index.html",
+    "frontend/style.css",
+    "test_api.py",
+    "test_frontend_history.cjs",
+    "test_twohop_expansion.py"
+  ],
+  "new_frontend": [
+    "frontend/explainability.js"
+  ],
+  "checks": {
+    "all_other_existing_files_identical": true,
+    "backend_runtime_identical": true,
+    "conversation_store_identical": true,
+    "diagnostics_not_persisted_by_ui": true,
+    "documents_js_and_admin_logic_identical": true,
+    "active_pdf_chroma_trees_identical": true,
+    "logical_fingerprint_identical": true,
+    "all_regressions_pass": true
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true,
+    "pdf_count": 10,
+    "page_count": 40
+  },
+  "logical_check": "temporary copy only; active SDK never opened",
+  "tests": {
+    "regression": 424,
+    "frontend": 125,
+    "transport": 5,
+    "total": 554,
+    "failed": 0,
+    "added": 33
+  },
+  "screenshots": {
+    "17f_d_generation_desktop.png": {
+      "width": 1440,
+      "height": 900
+    },
+    "17f_d_mismatch_desktop.png": {
+      "width": 1440,
+      "height": 900
+    },
+    "17f_d_process_desktop.png": {
+      "width": 1440,
+      "height": 900
+    },
+    "17f_d_process_mobile.png": {
+      "width": 375,
+      "height": 812
+    },
+    "17f_d_runtime_desktop.png": {
+      "width": 1440,
+      "height": 900
+    },
+    "17f_d_timing_desktop.png": {
+      "width": 1440,
+      "height": 900
+    },
+    "17f_d_timing_mobile.png": {
+      "width": 375,
+      "height": 812
+    }
+  },
+  "configured_secret_scan": {
+    "configured_values_scanned": true,
+    "text_files_scanned": 329,
+    "configured_secret_matches": 0,
+    "env_ignore_rule_present": true,
+    "admin_token_persistent_storage": false
+  },
+  "live_ai_calls": 0,
+  "benchmarks": 0,
+  "reindex": false,
+  "deployment": false
+}

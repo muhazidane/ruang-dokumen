@@ -1,0 +1,44 @@
+{
+  "unittest_exit": 0,
+  "before": {
+    "record_count": 141,
+    "embedding_count": 141,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 16,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 15,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 14,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 13,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 14,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 13,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 14,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 14,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 13,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 15
+    },
+    "unique_ids": 141,
+    "sha256": "997d7f64d6a814a9c523daf2116cfaaf0d9ccaacfecde9f3d179a2c3fc629748",
+    "exact_fresh_chunks_match": false
+  },
+  "after": {
+    "record_count": 141,
+    "embedding_count": 141,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 16,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 15,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 14,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 13,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 14,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 13,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 14,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 14,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 13,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 15
+    },
+    "unique_ids": 141,
+    "sha256": "997d7f64d6a814a9c523daf2116cfaaf0d9ccaacfecde9f3d179a2c3fc629748",
+    "exact_fresh_chunks_match": false
+  },
+  "runtime_unchanged": true
+}

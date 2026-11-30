@@ -1,0 +1,22 @@
+--- a/llm_provider.py
++++ b/llm_provider.py
+@@ -118,12 +118,15 @@
+                       "prompt_sha256": sha256(prompt.encode()).hexdigest()}
+             self.requests.append(record)
+             try:
+-                options = {}
++                options = {"instructions": system, "input": prompt}
+                 if purpose in ("verifier", "evidence"):
+-                    # Ekuivalen format=json Ollama, tanpa prompt/schema baru.
+-                    options["text"] = {"format": {"type": "json_object"}}
++                    # JSON mode requires 'json' in input messages. Keep the
++                    # existing system/user text exactly, without duplication.
++                    options = {"input": [{"role": "system", "content": system},
++                                         {"role": "user", "content": prompt}],
++                               "text": {"format": {"type": "json_object"}}}
+                 response = self.client.responses.create(
+-                    model=ALLOWED_MODEL, instructions=system, input=prompt,
++                    model=ALLOWED_MODEL,
+                     max_output_tokens=max_output_tokens, temperature=0,
+                     reasoning={"effort": "none"}, stream=False, store=False, **options,
+                 )

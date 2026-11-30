@@ -1,0 +1,22 @@
+{
+  "stage": "17F-D",
+  "scope": "read-only RAG explainability only; backend/RAG unchanged",
+  "files": {
+    "frontend\\index.html": {
+      "before": "291f0113290c257148227b12894cce028538eceea9eec608f82610228cf8d19a",
+      "after": "bb4aca8e79468a6ba32b41b00960fe8048f9a2b6cedc1b43a285c0ae2a6dd27c"
+    },
+    "frontend\\style.css": {
+      "before": "e279faf408e4106eb7a35fde05a841c36b5f88a03ccf330a2c8d847102649a73",
+      "after": "1db555e3267bdabc0fc4bee4669352ff340742a030db2cc84eba0da0e72cb753"
+    },
+    "frontend\\app.js": {
+      "before": "ed7c60f36421d2aba06a7cc659fa412b29a68f740846d5d81c73a0861423f68a",
+      "after": "c23aa0c384ab383b0c9effa33ee7bd01d39d034a677b65777d24da736e215a2a"
+    },
+    "frontend\\explainability.js": {
+      "before": null,
+      "after": "43647829679ef658d50a00c541b246ff012326a21320673023b1ca91ef140c28"
+    }
+  }
+}

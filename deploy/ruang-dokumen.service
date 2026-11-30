@@ -1,0 +1,30 @@
+# TEMPLATE: generic paths/user. Prepare these on an authorized Linux server.
+[Unit]
+Description=Ruang Dokumen FastAPI
+Wants=network-online.target ollama.service
+After=network-online.target ollama.service
+StartLimitIntervalSec=120
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=ruang-dokumen
+Group=ruang-dokumen
+WorkingDirectory=/opt/ruang-dokumen/app
+EnvironmentFile=/etc/ruang-dokumen/environment
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/ruang-dokumen/venv/bin/python -m uvicorn api:app --host 127.0.0.1 --port 8000 --workers 1 --proxy-headers --forwarded-allow-ips=127.0.0.1 --timeout-graceful-shutdown 540
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=600
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/ruang-dokumen/documents /var/lib/ruang-dokumen/chroma
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

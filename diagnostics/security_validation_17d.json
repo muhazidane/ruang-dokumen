@@ -1,0 +1,163 @@
+{
+  "stage": "17D",
+  "commands": [
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "test_frontend_history.cjs",
+        "test_frontend_documents.cjs"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "diagnostics/test_json_transport_candidate.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "checks": {
+    "database": true,
+    "pdfs": true,
+    "historical_files": true,
+    "backups": true,
+    "harness": true,
+    "dataset": true,
+    "scorer": true,
+    "only_authorized_http_security_delta": true,
+    "all_other_preexisting_files_identical": true,
+    "adaptive_budget_helper_identical": true,
+    "official_17c1_result_identical": true
+  },
+  "secret_audit": {
+    "env_ignore_rule_present": true,
+    "frontend_key_variable_absent": true,
+    "configured_secret_values_scanned": true,
+    "scanned_text_files": 239,
+    "configured_secret_matches": 0
+  },
+  "production_delta": {
+    "api.py": {
+      "before": "b9e8b6ec0092d57a8114dfd00818d6cecb6deb5ff081a7921fb0a38c6337a267",
+      "after": "33db13cb4948e52f70c10cedba9c9659d49508e2fd88a5bfdc9a0bef4cd623c4"
+    },
+    "security.py": {
+      "before": null,
+      "after": "48b450ac0ef352443552509136b6725cd086e8fd06293f596ad73a114d9e60ab"
+    },
+    "frontend\\app.js": {
+      "before": "c8a4f177f6948633aa561e5722e2337f613a4ad392cc95cac636be46e23edd18",
+      "after": "98e15f89832318362c23bef3841697c63e73f9ed3028fe2fd98e11b26e013322"
+    },
+    "frontend\\documents.js": {
+      "before": "752447b69fc424dfde0973d25c6c4a8676fb2d3ed60476e0994eac54eec3ce4d",
+      "after": "6f719d8f31ad5652ec2c95bb1444beea998d485ab5b511afdf813dcf2e7d4870"
+    }
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true
+  },
+  "answer_budgets": {
+    "simple": 384,
+    "medium": 768,
+    "complex": 1024
+  },
+  "security_defaults": {
+    "chat_max_chars": 4000,
+    "history_max_messages": 24,
+    "request_max_bytes": 131072,
+    "upload_request_max_bytes": 10551296,
+    "body_timeout_seconds": 30,
+    "rate_window_seconds": 60,
+    "rate_limit_chat": 20,
+    "rate_limit_upload": 5,
+    "rate_limit_replace": 5,
+    "rate_limit_delete": 10,
+    "rate_max_keys": 4096,
+    "allowed_origins": [
+      "http://localhost:8000",
+      "http://127.0.0.1:8000"
+    ]
+  },
+  "database_physical_delta": {
+    "chroma_data\\chroma.sqlite3": {
+      "before": "63929309fc5f0ae0951578867c954dab6af0ebfd56e92718f1e02a74bde99083",
+      "after": "e82c3b6555eaf91e90ca9cdffd501eb9b0f3f565e2fe059979ec15ae2c3776c0"
+    },
+    "chroma_data\\4a8b4797-ec25-4ab8-9efc-8fd6bb80b957\\length.bin": {
+      "before": "4062782e0aba1e8f2412dbb2de901ea74dc718ec681b910774c9b6b2b97f9f78",
+      "after": "861c687515a4f25563a4f7b3232c2140c39ab4893d6b1e3f986b868843921909"
+    }
+  },
+  "live_ai_calls": 0,
+  "benchmarks_run": 0,
+  "automated_tests": {
+    "python": 345,
+    "frontend": 45,
+    "transport": 5,
+    "total": 395,
+    "failed": 0
+  },
+  "browser_qa": {
+    "stage": "17D",
+    "test_server": "127.0.0.1:8879, temporary, --no-proxy-headers",
+    "document_catalog_and_chat_requests_mocked_in_browser": true,
+    "ui_title": "Ruang Dokumen — Chat Lokal",
+    "observed_csp_violations_on_ui": [],
+    "mock_429_message": "Terlalu banyak permintaan. Silakan tunggu sebentar dan coba lagi.",
+    "after_mock_429": {
+      "send_disabled": false,
+      "progress_count": 0
+    },
+    "real_health": {
+      "status": "ok"
+    },
+    "real_4001_character_chat": {
+      "status": 413,
+      "code": "CHAT_TOO_LONG",
+      "pipeline_called": false
+    },
+    "native_pdf_viewer": {
+      "source": "01_SOP_Cuti_dan_Kehadiran.pdf",
+      "fragment": "#page=1",
+      "observed_page": 1,
+      "observed_total_pages": 4,
+      "title": "SOP Cuti, Kehadiran, dan Work From Home",
+      "viewer": "Chrome built-in PDF viewer",
+      "console_note": "One resource 404 observed; resource identity not investigated. PDF viewer loaded successfully."
+    },
+    "document_mutations": 0,
+    "live_ai_calls": 0,
+    "temporary_server_stopped": true,
+    "isolated_tabs_closed": true
+  }
+}

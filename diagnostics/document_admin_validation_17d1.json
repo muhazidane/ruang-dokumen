@@ -1,0 +1,183 @@
+{
+  "stage": "17D-1",
+  "commands": [
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "test_frontend_history.cjs",
+        "test_frontend_documents.cjs"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "diagnostics/test_json_transport_candidate.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "live_ai_calls": 0,
+  "benchmarks_run": 0,
+  "checks": {
+    "database": true,
+    "pdfs": true,
+    "historical_files": true,
+    "backups": true,
+    "harness": true,
+    "dataset": true,
+    "scorer": true,
+    "only_authorized_document_admin_delta": true,
+    "all_other_preexisting_files_identical": true,
+    "adaptive_budget_helper_identical": true,
+    "official_17c1_result_identical": true
+  },
+  "production_delta": {
+    "api.py": {
+      "before": "33db13cb4948e52f70c10cedba9c9659d49508e2fd88a5bfdc9a0bef4cd623c4",
+      "after": "318f8393bfe2b95e59a18c0484c393033a0082da2166e9c32a6b304837e4628a"
+    },
+    "security.py": {
+      "before": "48b450ac0ef352443552509136b6725cd086e8fd06293f596ad73a114d9e60ab",
+      "after": "3b45654f2e83de85ba298cb3dc4a89b88f5f9e25148eadfd2591ff694c5efca2"
+    },
+    "document_admin.py": {
+      "before": null,
+      "after": "ee042b773db37d8de2c1fff239af074a80e3f39ea862fbd1f9a4ffc4ef58bb96"
+    },
+    "frontend\\documents.js": {
+      "before": "6f719d8f31ad5652ec2c95bb1444beea998d485ab5b511afdf813dcf2e7d4870",
+      "after": "0d0dc3ff0518476c0f889a660e832ec275204aecf55da3ef227cd3dcdbf65a8c"
+    },
+    "frontend\\index.html": {
+      "before": "c9065b1b54d575a93a3cfd425f3c0fa3b8ecaad3f5b6673865133a7bb7157f72",
+      "after": "af39606b27c5312660058c997ef319c2f863c408aa9cf249eb130cec33f1fbdc"
+    },
+    "frontend\\style.css": {
+      "before": "79a1fd4391c3b4f26006b2c8d71c00b97165e1e5588b7d0ac5b25b9e1db5d4bd",
+      "after": "fa4f52f39a0f6e031c4b3c9b60551545018cfa5a25ba0ea8bada201a9e19e025"
+    }
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true
+  },
+  "physical_database_delta": {
+    "chroma_data\\chroma.sqlite3": {
+      "before": "e82c3b6555eaf91e90ca9cdffd501eb9b0f3f565e2fe059979ec15ae2c3776c0",
+      "after": "06e41999520d30fe4037a7366702dc5a04d2f24bd4e0d78ef2490bf70b7eae11"
+    },
+    "chroma_data\\4a8b4797-ec25-4ab8-9efc-8fd6bb80b957\\length.bin": {
+      "before": "861c687515a4f25563a4f7b3232c2140c39ab4893d6b1e3f986b868843921909",
+      "after": "ab7c0bff493e19026fb813c20a3c07afa366291a7f3fb8ba30d84bbb1796bc2b"
+    }
+  },
+  "credential_scan": {
+    "configured_values_scanned": true,
+    "text_files_scanned": 251,
+    "configured_secret_matches": 0,
+    "frontend_persistent_token_storage": false,
+    "env_ignore_rule_present": true
+  },
+  "automated_tests": {
+    "python": 362,
+    "frontend": 55,
+    "transport": 5,
+    "total": 422,
+    "failed": 0
+  },
+  "browser_qa": {
+    "stage": "17D-1",
+    "test_server_admin_unconfigured": true,
+    "mock_credentials_only": true,
+    "mobile": {
+      "viewport": 375,
+      "body_scroll_width": 375,
+      "no_token_mutation_requests": 0,
+      "focused_input": "document-admin-token",
+      "password_type": "password",
+      "observed_csp_violations": []
+    },
+    "desktop": {
+      "viewport": 1280,
+      "body_scroll_width": 1280,
+      "admin_left": 148.8,
+      "admin_right": 1131.2
+    },
+    "after_apply": {
+      "password_field_empty": true,
+      "token_visible_in_ui": false,
+      "token_in_local_storage": false,
+      "token_in_session_storage": false
+    },
+    "mutation_request_metadata": {
+      "custom_header_present": true,
+      "multipart_fields": [
+        "file"
+      ],
+      "raw_header_values_saved": false
+    },
+    "mock_403": {
+      "permission_message_safe": true,
+      "upload_button_usable": true,
+      "chat_button_usable": true,
+      "credential_forgotten": true
+    },
+    "explicit_retry_mock_success": {
+      "selection_reset": true,
+      "catalog_refreshed": true
+    },
+    "public_chat_mock": {
+      "admin_header_present": false,
+      "body_fields": [
+        "question",
+        "history"
+      ]
+    },
+    "real_health_status": "ok",
+    "real_unconfigured_mutation_status": 403,
+    "real_http_preflight": {
+      "status": 200,
+      "allowed_origin": "http://127.0.0.1:8879",
+      "custom_header_allowed": true
+    },
+    "preflight_note": "A synthetic same-origin fetch OPTIONS did not constitute a browser CORS preflight; verified separately with real HTTP Origin/Access-Control-Request headers.",
+    "reload": {
+      "password_empty": true,
+      "forget_button_disabled": true,
+      "token_in_persistent_storage": false
+    },
+    "document_mutations_on_active_corpus": 0,
+    "live_ai_calls": 0,
+    "benchmarks_run": 0,
+    "qa_server_stopped": true,
+    "isolated_browser_tab_closed": true
+  }
+}

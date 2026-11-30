@@ -1,0 +1,884 @@
+{
+  "utc": "2026-10-21T13:41:48.013187+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "live_ai_calls": 0,
+  "benchmarks_run": 0,
+  "hardware": {
+    "exit_code": 0,
+    "stdout": "{\n    \"gpu\":  [\n                {\n                    \"Name\":  \"AMD Radeon(TM) Graphics\",\n                    \"AdapterRAM\":  536870912\n                },\n                {\n                    \"Name\":  \"NVIDIA GeForce RTX 2060\",\n                    \"AdapterRAM\":  4293918720\n                }\n            ],\n    \"cpu\":  {\n                \"Name\":  \"AMD Ryzen 7 4800H with Radeon Graphics         \",\n                \"NumberOfCores\":  8,\n                \"NumberOfLogicalProcessors\":  16\n            },\n    \"disks\":  [\n                  {\n                      \"Name\":  \"C\",\n                      \"Used\":  463579885568,\n                      \"Free\":  47261171712\n                  },\n                  {\n                      \"Name\":  \"D\",\n                      \"Used\":  315018838016,\n                      \"Free\":  197073170432\n                  }\n              ],\n    \"computer\":  {\n                     \"TotalPhysicalMemory\":  16495435776,\n                     \"NumberOfLogicalProcessors\":  16\n                 },\n    \"listeners\":  [\n\n                  ]\n}",
+    "stderr": ""
+  },
+  "nvidia_smi": {
+    "exit_code": 0,
+    "stdout": "NVIDIA GeForce RTX 2060, 6144 MiB, 0 MiB, 592.82",
+    "stderr": ""
+  },
+  "ollama_get": {
+    "version": {
+      "error_type": "URLError",
+      "available": false
+    },
+    "tags": {
+      "error_type": "URLError",
+      "available": false
+    },
+    "ps": {
+      "error_type": "URLError",
+      "available": false
+    }
+  },
+  "sizes": {
+    "documents": {
+      "files": 10,
+      "bytes": 516731
+    },
+    "chroma_data": {
+      "files": 5,
+      "bytes": 1616036
+    },
+    "frontend": {
+      "files": 4,
+      "bytes": 47141
+    },
+    "diagnostics": {
+      "files": 89,
+      "bytes": 2724053
+    }
+  },
+  "model_storage": {
+    "default_or_shell_override_exists": true,
+    "files": 20,
+    "bytes": 12029271941,
+    "manifests": [
+      {
+        "name": "huggingface.co/bartowski/google_gemma-4-E4B-it-GGUF/Q4_K_M",
+        "sha256": "42c34a25cc8373c81914304edd8f27333ea48eecb254c26d4c163da4437cf412",
+        "referenced_bytes": 6395541576,
+        "all_blob_sizes_match": true,
+        "manifest": {
+          "schemaVersion": 2,
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "config": {
+            "digest": "sha256:a1d0cd5d5a5e01579c5f5436b0c13687d615675013aed2b626ff9b72401e243f",
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "size": 629
+          },
+          "layers": [
+            {
+              "digest": "sha256:51865750adafd22de56994a343d5a887cc1a589b9bae41d62b748c8bd0ca9c76",
+              "mediaType": "application/vnd.ollama.image.model",
+              "size": 5405168384
+            },
+            {
+              "digest": "sha256:f56e8459650d8354cf701fa5b0ddaea9a7986a271d7f55677152d1355ab5afb6",
+              "mediaType": "application/vnd.ollama.image.template",
+              "size": 159
+            },
+            {
+              "digest": "sha256:fd29ffa385f51ed8df3e8f48a865c7997ff6d01ed50c11bed2ae90f0d75f104e",
+              "mediaType": "application/vnd.ollama.image.projector",
+              "size": 990372352
+            },
+            {
+              "digest": "sha256:f5107f3ab6b0815958755af9391fb4149e62d2cd3535f3a4ecbd3c3938d47d3e",
+              "mediaType": "application/vnd.ollama.image.params",
+              "size": 52
+            }
+          ]
+        }
+      },
+      {
+        "name": "registry.ollama.ai/library/qwen3/4b",
+        "sha256": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "referenced_bytes": 2497293931,
+        "all_blob_sizes_match": true,
+        "manifest": {
+          "schemaVersion": 2,
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "config": {
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "digest": "sha256:e18a783aae5525fd2852fc94c985541a77e791e034abc2d3056474d59de336fc",
+            "size": 487
+          },
+          "layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+              "size": 2497280480
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.template",
+              "digest": "sha256:2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+              "size": 1506
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.license",
+              "digest": "sha256:d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+              "size": 11338
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.params",
+              "digest": "sha256:cff3f395ef3756ab63e58b0ad1b32bb6f802905cae1472e6a12034e4246fbbdb",
+              "size": 120
+            }
+          ]
+        }
+      },
+      {
+        "name": "registry.ollama.ai/library/qwen3/4b-instruct",
+        "sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+        "referenced_bytes": 2497293803,
+        "all_blob_sizes_match": true,
+        "manifest": {
+          "schemaVersion": 2,
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "config": {
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "digest": "sha256:b72accf9724e93698c57cbd3b1af2d3341b3d05ec2089d86d273d97964853cd2",
+            "size": 487
+          },
+          "layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+              "size": 2497280480
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.template",
+              "digest": "sha256:eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec",
+              "size": 1379
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.license",
+              "digest": "sha256:d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+              "size": 11338
+            },
+            {
+              "mediaType": "application/vnd.ollama.image.params",
+              "digest": "sha256:0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a",
+              "size": 119
+            }
+          ]
+        }
+      },
+      {
+        "name": "registry.ollama.ai/library/qwen3-embedding/0.6b",
+        "sha256": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+        "referenced_bytes": 639150858,
+        "all_blob_sizes_match": true,
+        "manifest": {
+          "schemaVersion": 2,
+          "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+          "config": {
+            "mediaType": "application/vnd.docker.container.image.v1+json",
+            "digest": "sha256:9202febed9e2dadac14bca089be90864571336fa9f4375b690a26ed548957fde",
+            "size": 266
+          },
+          "layers": [
+            {
+              "mediaType": "application/vnd.ollama.image.model",
+              "digest": "sha256:06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+              "size": 639150592,
+              "from": "/Users/ollama/.ollama/models/blobs/sha256-06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "shell_env_presence_only": {
+    "DOCUMENT_ADMIN_TOKEN": false,
+    "ALLOWED_ORIGINS": false,
+    "OPENAI_API_KEY": false,
+    "OPENAI_MODEL": false,
+    "RAG_DEBUG": false,
+    "OLLAMA_HOST": false,
+    "OLLAMA_MODELS": false,
+    "OLLAMA_NUM_PARALLEL": false,
+    "OLLAMA_MAX_LOADED_MODELS": false,
+    "OLLAMA_CONTEXT_LENGTH": false,
+    "OLLAMA_MAX_QUEUE": false,
+    "OLLAMA_KEEP_ALIVE": false
+  },
+  "dotenv_variables": [
+    {
+      "name": "OPENAI_API_KEY",
+      "nonempty": true
+    },
+    {
+      "name": "OPENAI_MODEL",
+      "nonempty": true
+    }
+  ],
+  "runtime_local_import_closure": [
+    "answer_verifier",
+    "api",
+    "chunker",
+    "context_expansion",
+    "document_admin",
+    "document_files",
+    "document_ingestion",
+    "embedder",
+    "evidence_selector",
+    "generation_context",
+    "knowledge_catalog",
+    "llm_provider",
+    "pdf_reader",
+    "query_rewriter",
+    "query_router",
+    "rag_chat",
+    "retriever",
+    "security",
+    "vector_store"
+  ],
+  "preexisting_size_excluding_env_cache": {
+    "files": 279,
+    "bytes": 28047600
+  },
+  "last_17d1_db_physical_match": {
+    "chroma_data\\chroma.sqlite3": true,
+    "chroma_data\\4a8b4797-ec25-4ab8-9efc-8fd6bb80b957\\length.bin": true
+  },
+  "last_verified_knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true
+  },
+  "historical_tests_not_rerun": {
+    "python": 362,
+    "frontend": 55,
+    "transport": 5,
+    "total": 422,
+    "failed": 0
+  },
+  "historical_analysis_keys": [
+    "baseline",
+    "expanded",
+    "case_deltas",
+    "improved",
+    "regressed",
+    "retrieval_changes",
+    "context_changes",
+    "generation_context_changes"
+  ],
+  "historical_baseline": {
+    "passed": 35,
+    "total": 55,
+    "metrics": {
+      "total_pass_rate": {
+        "passed": 35,
+        "total": 55,
+        "rate": 0.6364
+      },
+      "retrieval_hit_at_1": {
+        "passed": 47,
+        "total": 49,
+        "rate": 0.9592
+      },
+      "retrieval_hit_at_3": {
+        "passed": 49,
+        "total": 49,
+        "rate": 1.0
+      },
+      "answer_factual_correctness": {
+        "passed": 37,
+        "total": 49,
+        "rate": 0.7551
+      },
+      "procedure_completeness": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2
+      },
+      "multi_topic_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "comparison_correctness": {
+        "passed": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "cross_document_source_coverage": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "exception_rule_correctness": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4
+      },
+      "false_premise_correctness": {
+        "passed": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "conversation_followup_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "topic_switch_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "helpful_not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "overview_correctness": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "citation_availability": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      },
+      "citation_evidence_correctness": {
+        "passed": 35,
+        "total": 49,
+        "rate": 0.7143
+      },
+      "citation_required_source_coverage": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      }
+    },
+    "by_category": {
+      "citation": {
+        "pass": 3,
+        "total": 4
+      },
+      "comparison": {
+        "pass": 2,
+        "total": 5
+      },
+      "conversation_followup": {
+        "pass": 4,
+        "total": 4
+      },
+      "cross_document": {
+        "pass": 1,
+        "total": 4
+      },
+      "exception_rule": {
+        "pass": 1,
+        "total": 5
+      },
+      "false_premise": {
+        "pass": 2,
+        "total": 4
+      },
+      "multi_topic": {
+        "pass": 2,
+        "total": 4
+      },
+      "not_found": {
+        "pass": 4,
+        "total": 4
+      },
+      "overview": {
+        "pass": 2,
+        "total": 2
+      },
+      "procedure": {
+        "pass": 1,
+        "total": 5
+      },
+      "single_fact": {
+        "pass": 9,
+        "total": 10
+      },
+      "topic_switch": {
+        "pass": 4,
+        "total": 4
+      }
+    },
+    "latency_seconds": {
+      "n": 55,
+      "min": 0.018,
+      "max": 28.281,
+      "mean": 15.07709090909091,
+      "median": 13.83
+    },
+    "final_answer_characters": {
+      "n": 54,
+      "min": 13,
+      "max": 695,
+      "mean": 246.5185185185185,
+      "median": 169.5
+    },
+    "generation_budget": {
+      "256": 32,
+      "384": 7,
+      "512": 15
+    },
+    "output_tokens": {
+      "n": 54,
+      "min": 6,
+      "max": 256,
+      "mean": 74,
+      "median": 46.0
+    },
+    "completion_reasons_all": {
+      "stop": 115,
+      "length": 18
+    },
+    "completion_reasons_answers": {
+      "stop": 53,
+      "length": 1
+    },
+    "length_cases_by_phase": {
+      "generation": [
+        "CP04"
+      ],
+      "revision": [],
+      "verifier": [
+        "MT01",
+        "CP05",
+        "XD01",
+        "XD03"
+      ],
+      "evidence": [
+        "PR05",
+        "MT01",
+        "MT02",
+        "MT03",
+        "CP02",
+        "CP05",
+        "XD01",
+        "XD02",
+        "XD03",
+        "XD04",
+        "EX05",
+        "CI03",
+        "CI04"
+      ]
+    },
+    "verifier": {
+      "skipped": 25,
+      "pass": 19,
+      "invalid": 7,
+      "not_reached": 3,
+      "revise": 1
+    },
+    "revisions_attempted": 1,
+    "revisions_succeeded": 1,
+    "timeout_calls": [],
+    "empty_sources_factual": [
+      "SF01",
+      "CP04",
+      "EX02",
+      "CI01"
+    ]
+  },
+  "historical_expanded": {
+    "passed": 34,
+    "total": 55,
+    "metrics": {
+      "total_pass_rate": {
+        "passed": 34,
+        "total": 55,
+        "rate": 0.6182
+      },
+      "retrieval_hit_at_1": {
+        "passed": 47,
+        "total": 49,
+        "rate": 0.9592
+      },
+      "retrieval_hit_at_3": {
+        "passed": 49,
+        "total": 49,
+        "rate": 1.0
+      },
+      "answer_factual_correctness": {
+        "passed": 37,
+        "total": 49,
+        "rate": 0.7551
+      },
+      "procedure_completeness": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2
+      },
+      "multi_topic_correctness": {
+        "passed": 3,
+        "total": 4,
+        "rate": 0.75
+      },
+      "comparison_correctness": {
+        "passed": 5,
+        "total": 5,
+        "rate": 1.0
+      },
+      "cross_document_source_coverage": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "exception_rule_correctness": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4
+      },
+      "false_premise_correctness": {
+        "passed": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "conversation_followup_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "topic_switch_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "helpful_not_found_correctness": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "overview_correctness": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "citation_availability": {
+        "passed": 46,
+        "total": 49,
+        "rate": 0.9388
+      },
+      "citation_evidence_correctness": {
+        "passed": 34,
+        "total": 49,
+        "rate": 0.6939
+      },
+      "citation_required_source_coverage": {
+        "passed": 46,
+        "total": 49,
+        "rate": 0.9388
+      }
+    },
+    "by_category": {
+      "citation": {
+        "pass": 3,
+        "total": 4
+      },
+      "comparison": {
+        "pass": 2,
+        "total": 5
+      },
+      "conversation_followup": {
+        "pass": 4,
+        "total": 4
+      },
+      "cross_document": {
+        "pass": 1,
+        "total": 4
+      },
+      "exception_rule": {
+        "pass": 1,
+        "total": 5
+      },
+      "false_premise": {
+        "pass": 2,
+        "total": 4
+      },
+      "multi_topic": {
+        "pass": 1,
+        "total": 4
+      },
+      "not_found": {
+        "pass": 4,
+        "total": 4
+      },
+      "overview": {
+        "pass": 2,
+        "total": 2
+      },
+      "procedure": {
+        "pass": 1,
+        "total": 5
+      },
+      "single_fact": {
+        "pass": 9,
+        "total": 10
+      },
+      "topic_switch": {
+        "pass": 4,
+        "total": 4
+      }
+    },
+    "latency_seconds": {
+      "n": 55,
+      "min": 0.016,
+      "max": 27.795,
+      "mean": 14.955236363636363,
+      "median": 14.519
+    },
+    "final_answer_characters": {
+      "n": 55,
+      "min": 13,
+      "max": 1305,
+      "mean": 250.85454545454544,
+      "median": 147
+    },
+    "generation_budget": {
+      "384": 15,
+      "768": 24,
+      "1024": 15
+    },
+    "output_tokens": {
+      "n": 54,
+      "min": 6,
+      "max": 369,
+      "mean": 71.88888888888889,
+      "median": 37.5
+    },
+    "completion_reasons_all": {
+      "stop": 121,
+      "length": 14
+    },
+    "completion_reasons_answers": {
+      "stop": 54
+    },
+    "length_cases_by_phase": {
+      "generation": [],
+      "revision": [],
+      "verifier": [
+        "XD01",
+        "XD03"
+      ],
+      "evidence": [
+        "PR05",
+        "MT01",
+        "MT02",
+        "MT03",
+        "CP02",
+        "CP05",
+        "XD01",
+        "XD02",
+        "XD04",
+        "EX05",
+        "CI03",
+        "CI04"
+      ]
+    },
+    "verifier": {
+      "skipped": 25,
+      "pass": 20,
+      "invalid": 7,
+      "revise": 1,
+      "not_reached": 2
+    },
+    "revisions_attempted": 1,
+    "revisions_succeeded": 1,
+    "timeout_calls": [],
+    "empty_sources_factual": [
+      "SF01",
+      "EX02",
+      "CI01"
+    ]
+  },
+  "historical_17c1_metadata": {
+    "status": "complete",
+    "started_at": "2026-10-21T09:45:22.871183+00:00",
+    "finished_at": "2026-10-21T09:59:08.213261+00:00",
+    "total": 55,
+    "passed": 34,
+    "failed": 21,
+    "statistics": {
+      "answer_calls_by_budget": {
+        "384": 15,
+        "768": 24,
+        "1024": 15
+      },
+      "draft_calls_by_budget": {
+        "384": 15,
+        "768": 23,
+        "1024": 15
+      },
+      "revision_calls_by_budget": {
+        "768": 1
+      },
+      "answer_done_reason": {
+        "stop": 54
+      },
+      "timeout_count_all_phases": 0,
+      "output_tokens": {
+        "observed": 54,
+        "min": 6,
+        "max": 369,
+        "mean": 71.88888888888889,
+        "median": 37.5,
+        "values": [
+          7,
+          11,
+          45,
+          26,
+          14,
+          27,
+          12,
+          34,
+          31,
+          14,
+          68,
+          142,
+          31,
+          15,
+          172,
+          194,
+          126,
+          113,
+          148,
+          85,
+          133,
+          155,
+          369,
+          171,
+          191,
+          119,
+          155,
+          156,
+          62,
+          14,
+          50,
+          81,
+          144,
+          38,
+          67,
+          34,
+          36,
+          28,
+          37,
+          103,
+          22,
+          12,
+          33,
+          12,
+          33,
+          46,
+          14,
+          14,
+          14,
+          14,
+          6,
+          15,
+          80,
+          109
+        ]
+      },
+      "case_latency_seconds": {
+        "mean": 14.955236363636363,
+        "median": 14.519
+      },
+      "verifier_verdicts": {
+        "skipped": 25,
+        "pass": 20,
+        "invalid": 7,
+        "revise": 1,
+        "not_run": 2
+      }
+    }
+  },
+  "historical_case_sample_keys": [
+    "id",
+    "category",
+    "question",
+    "trace",
+    "score",
+    "suspected_failure_layers"
+  ],
+  "historical_local_request_sample_keys": [
+    "phase",
+    "model",
+    "num_predict",
+    "temperature",
+    "think",
+    "timeout_seconds",
+    "elapsed_seconds",
+    "done_reason",
+    "eval_count",
+    "prompt_eval_count",
+    "total_duration",
+    "load_duration",
+    "prompt_eval_duration",
+    "eval_duration",
+    "case_id"
+  ],
+  "historical_phase_latency_seconds": {
+    "generation": {
+      "n": 53,
+      "mean": 4.9518867924528305,
+      "median": 4.204,
+      "max": 9.721
+    },
+    "evidence": {
+      "n": 48,
+      "mean": 5.4749375,
+      "median": 4.7989999999999995,
+      "max": 7.986
+    },
+    "verifier": {
+      "n": 28,
+      "mean": 4.632285714285715,
+      "median": 4.6765,
+      "max": 6.804
+    },
+    "revision": {
+      "n": 1,
+      "mean": 4.061,
+      "median": 4.061,
+      "max": 4.061
+    },
+    "rewriting": {
+      "n": 5,
+      "mean": 2.7474,
+      "median": 2.745,
+      "max": 2.949
+    }
+  },
+  "historical_request_counts": {
+    "generation": 53,
+    "evidence": 48,
+    "verifier": 28,
+    "revision": 1,
+    "rewriting": 5
+  }
+}

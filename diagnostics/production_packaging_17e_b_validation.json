@@ -1,0 +1,71 @@
+{
+  "stage": "17E-B",
+  "checks": {
+    "active_chroma_bytes": true,
+    "active_pdfs": true,
+    "historical_artifacts_and_all_other_preexisting_files": true,
+    "logical_fingerprint": true,
+    "only_authorized_preexisting_changes": true,
+    "no_configured_secret_leaks": true,
+    "recorded_test_suites_passed": true,
+    "report_21_sections": true
+  },
+  "preexisting_files": 285,
+  "changed_preexisting": [
+    "api.py",
+    "embedder.py",
+    "pdf_reader.py",
+    "rag_chat.py",
+    "test_api.py",
+    "test_frontend_history.cjs",
+    "test_twohop_expansion.py",
+    "vector_store.py",
+    "frontend/app.js"
+  ],
+  "active_chroma_files_compared": 5,
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true,
+    "pdf_count": 10,
+    "page_count": 40
+  },
+  "logical_validation_location": "Temporary copy only; active DB never opened by SDK",
+  "secret_scan": {
+    "configured_values_scanned": true,
+    "text_files_scanned": 272,
+    "configured_secret_matches": 0,
+    "frontend_persistent_token_storage": false,
+    "env_ignore_rule_present": true
+  },
+  "live_ai_calls": 0,
+  "benchmarks_run": 0,
+  "deployment_performed": false,
+  "automated_tests": {
+    "python": 392,
+    "frontend": 56,
+    "transport": 5,
+    "total": 453,
+    "failed": 0
+  },
+  "test_evidence": [
+    "diagnostics/packaging_17e_b_regression.log",
+    "diagnostics/packaging_17e_b_frontend.log",
+    "diagnostics/packaging_17e_b_transport.log"
+  ]
+}

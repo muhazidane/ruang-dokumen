@@ -1,0 +1,25 @@
+# TEMPLATE ONLY. Copy to /etc/ruang-dokumen/environment on a future server.
+# Real HTTPS origin(s), comma-separated, no path. Empty intentionally fails closed
+# for browser POSTs until the operator supplies the actual production origin.
+ALLOWED_ORIGINS=
+# Set a strong secret to enable administration; empty = read-only public demo.
+DOCUMENT_ADMIN_TOKEN=
+
+DOCUMENTS_DIR=/var/lib/ruang-dokumen/documents
+CHROMA_DIR=/var/lib/ruang-dokumen/chroma
+OLLAMA_BASE_URL=http://127.0.0.1:11434
+# Models stay fixed: qwen3:4b-instruct and qwen3-embedding:0.6b.
+MAX_CONCURRENT_CHATS=1
+
+# Current security defaults; keep Caddy body limits aligned if changing these.
+CHAT_MAX_CHARS=4000
+HISTORY_MAX_MESSAGES=24
+REQUEST_MAX_BYTES=131072
+UPLOAD_REQUEST_MAX_BYTES=10551296
+BODY_TIMEOUT_SECONDS=30
+RATE_WINDOW_SECONDS=60
+RATE_LIMIT_CHAT=20
+RATE_LIMIT_UPLOAD=5
+RATE_LIMIT_REPLACE=5
+RATE_LIMIT_DELETE=10
+RATE_MAX_KEYS=4096

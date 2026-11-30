@@ -1,0 +1,2385 @@
+{
+  "timestamp": "2026-10-19T08:45:35.220854+00:00",
+  "finished_at": "2026-10-19T08:48:03.594809+00:00",
+  "total_cases": 25,
+  "passed": 25,
+  "failed": 0,
+  "categories": {
+    "single_topic": 12,
+    "multi_topic": 4,
+    "not_found": 3,
+    "overview": 2,
+    "conversation_followup": 4
+  },
+  "metrics": {
+    "retrieval_hit_at_1": {
+      "passed": 20,
+      "total": 20,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "retrieval_hit_at_3": {
+      "passed": 20,
+      "total": 20,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "answer_correctness": {
+      "passed": 20,
+      "total": 20,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "not_found_correctness": {
+      "passed": 3,
+      "total": 3,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "multi_topic_source_coverage": {
+      "passed": 4,
+      "total": 4,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "multi_topic_correctness": {
+      "passed": 4,
+      "total": 4,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "overview_correctness": {
+      "passed": 2,
+      "total": 2,
+      "rate": 1.0,
+      "percentage": 100.0
+    },
+    "conversation_followup_correctness": {
+      "passed": 4,
+      "total": 4,
+      "rate": 1.0,
+      "percentage": 100.0
+    }
+  },
+  "metric_definitions": {
+    "retrieval_hit_at_1": "Any expected file at rank 1; excludes overview/not_found.",
+    "retrieval_hit_at_3": "Any expected file in first 3 context chunks; excludes overview/not_found.",
+    "answer_correctness": "All expected term groups match factual/multi/follow-up answers; nested groups are OR alternatives.",
+    "not_found_correctness": "Normalized answer equals the pipeline's information-not-found message, without extra claims.",
+    "multi_topic_source_coverage": "ALL required sources appear in the full merged context, after pipeline deduplication/limit.",
+    "multi_topic_correctness": "Source coverage, answer terms, routing and execution all pass.",
+    "overview_correctness": "Expected labels/sources match and returned source files equal ALL active indexed files.",
+    "conversation_followup_correctness": "Retrieval, answer, expected rewriting flag and standalone-query terms all pass.",
+    "case_pass": "All applicable required checks pass. Hit@1 is diagnostic; single/follow-up require Hit@3; multi requires full-context source coverage."
+  },
+  "dataset": "C:\\REDACTED_USER\\Documents\\001 SEMUA FILE VSCODE\\Latihan_Chatbot\\evaluation_cases.json",
+  "dataset_sha256": "ef7eab17138368a7aacb8f98aa52d320625580d0a746596d8d9fb7021fbb4a6f",
+  "configuration": {
+    "embedding_model": "qwen3-embedding:0.6b",
+    "generation_model": "qwen3:4b-instruct",
+    "top_k": 3,
+    "collection": "dokumen_latihan",
+    "chroma_path": "C:\\REDACTED_USER\\Documents\\001 SEMUA FILE VSCODE\\Latihan_Chatbot\\chroma_data"
+  },
+  "pipeline_sha256": {
+    "api.py": "5748f58a3e905048fff4a703dd56d8d0026eaf8ea68906a86b9b083752c732a9",
+    "chunker.py": "4c588516a05cfde336322986d8af66f3436ec685e2fdf22de215b24596c5742a",
+    "document_ingestion.py": "2fa54e484b5d2828648917a7382483d247999949942413a92bfbb37c341817a7",
+    "embedder.py": "7eef5fad9ad8e8684a100d56e54f793b72fe26f87e6dd300d50f01b6da6f475f",
+    "knowledge_catalog.py": "3181f0578d3e1c5c45ff61ff5362b155d545fee7f2f8b5a464fd7b28475edd86",
+    "main.py": "0f1e475343c3086dcff25ef17cf3566918826a3541fc8181a38ab3f3c1a0144e",
+    "pdf_reader.py": "d67ca120788884bfdec373712d4995cd6bf4bd8f177f16870758971bf4e4f15a",
+    "query_rewriter.py": "ba25d1de57c88a31d2351dc631f2f34135748f9cd109a70a092c31d0b31b7260",
+    "query_router.py": "87644d8d5421711e24e4e5c34f583cb3e5bc8420131732821d8a9cad57f65012",
+    "rag_chat.py": "c6615ec840fd9ecb46d565b5793b0f1ad9401162f4014d557e8ab3616333f135",
+    "retriever.py": "8f0fb216c37d6ba72840e43770a91346a4d98ac95f93ab2f094270ab7e2df14d",
+    "vector_store.py": "17ccf5278663a2b7073a9b1a7641925d1d7aa15406b9db02fc5d55738866b6e8"
+  },
+  "knowledge_base_before": {
+    "record_count": 42,
+    "sources": [
+      "01_SOP_Cuti_dan_Kehadiran.pdf",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+      "06_SOP_Pengadaan_dan_Vendor.pdf"
+    ],
+    "sha256": "80b590b42f10568fdf1f5e4f6f8fee8213d7850e0e87329ceaa14cc2b2800811"
+  },
+  "knowledge_base_after": {
+    "record_count": 42,
+    "sources": [
+      "01_SOP_Cuti_dan_Kehadiran.pdf",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+      "06_SOP_Pengadaan_dan_Vendor.pdf"
+    ],
+    "sha256": "80b590b42f10568fdf1f5e4f6f8fee8213d7850e0e87329ceaa14cc2b2800811"
+  },
+  "knowledge_base_unchanged": true,
+  "document_hashes_before": {
+    "01_SOP_Cuti_dan_Kehadiran.pdf": "412497d9b76a88ac4ecc1a69e4f049acecf1e360bcc681f59cedf1b30a8f67f3",
+    "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": "f720f16637e1567b2244378a8491812ce57e1fe842b23b8b7cf5dbb8e47c7f62",
+    "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": "cba276cffd8ebc7c215949f74641896682204dfba46ffb547d860806b028aa2b",
+    "04_SOP_Kinerja_dan_Pengembangan.pdf": "271631bfd237ecf51b00e99da46da1ebf8fa9102a55e0749b38c77ce9274d599",
+    "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": "51d810b1671aeaf5e2f8ac8644c0bde7e0ad0618f2171fb9376355a7101bd2e9",
+    "06_SOP_Pengadaan_dan_Vendor.pdf": "87bb8353d1bc11a7b569b41d5f74f85bf76cf5e5537e792ebdc5b21cee7818d3"
+  },
+  "document_hashes_after": {
+    "01_SOP_Cuti_dan_Kehadiran.pdf": "412497d9b76a88ac4ecc1a69e4f049acecf1e360bcc681f59cedf1b30a8f67f3",
+    "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": "f720f16637e1567b2244378a8491812ce57e1fe842b23b8b7cf5dbb8e47c7f62",
+    "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": "cba276cffd8ebc7c215949f74641896682204dfba46ffb547d860806b028aa2b",
+    "04_SOP_Kinerja_dan_Pengembangan.pdf": "271631bfd237ecf51b00e99da46da1ebf8fa9102a55e0749b38c77ce9274d599",
+    "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": "51d810b1671aeaf5e2f8ac8644c0bde7e0ad0618f2171fb9376355a7101bd2e9",
+    "06_SOP_Pengadaan_dan_Vendor.pdf": "87bb8353d1bc11a7b569b41d5f74f85bf76cf5e5537e792ebdc5b21cee7818d3"
+  },
+  "documents_unchanged": true,
+  "dataset_missing_sources": [],
+  "cases": [
+    {
+      "id": "S01",
+      "category": "single_topic",
+      "question": "Berapa hari hak cuti tahunan seorang karyawan?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "12",
+          "dua belas"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "distance": 0.6074680685997009
+        },
+        {
+          "rank": 2,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "chunk_number": 1,
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 0.8577657341957092
+        },
+        {
+          "rank": 3,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "distance": 0.9145116806030273
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "cuti"
+        ],
+        "subqueries": [
+          "Berapa hari hak cuti tahunan seorang karyawan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Berapa hari hak cuti tahunan seorang karyawan?",
+        "rewriting_used": false,
+        "standalone_query": "Berapa hari hak cuti tahunan seorang karyawan?"
+      },
+      "answer": "12 hari kerja.",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 14.638,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S02",
+      "category": "single_topic",
+      "question": "Saya ingin cuti terencana minggu depan. Harus mengajukan berapa hari lebih awal?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "3",
+          "tiga"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3,
+          "distance": 0.8004317283630371
+        },
+        {
+          "rank": 2,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "distance": 0.9160798788070679
+        },
+        {
+          "rank": 3,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "chunk_number": 3,
+          "distance": 0.9539855718612671
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "cuti"
+        ],
+        "subqueries": [
+          "Saya ingin cuti terencana minggu depan. Harus mengajukan berapa hari lebih awal?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Saya ingin cuti terencana minggu depan. Harus mengajukan berapa hari lebih awal?",
+        "rewriting_used": false,
+        "standalone_query": "Saya ingin cuti terencana minggu depan. Harus mengajukan berapa hari lebih awal?"
+      },
+      "answer": "Minimal 3 hari kerja sebelum tanggal cuti.",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 6.954,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S03",
+      "category": "single_topic",
+      "question": "Berapa lama tenggat untuk mengajukan reimbursement setelah transaksi?",
+      "expected_sources": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "30",
+          "tiga puluh"
+        ],
+        "hari kalender"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1,
+          "chunk_number": 2,
+          "distance": 0.7242651581764221
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 1,
+          "page_number": 3,
+          "distance": 0.8090951442718506
+        },
+        {
+          "rank": 3,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3",
+          "page_number": 1,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 3,
+          "distance": 0.8577269315719604
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "reimbursement"
+        ],
+        "subqueries": [
+          "Berapa lama tenggat untuk mengajukan reimbursement setelah transaksi?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Berapa lama tenggat untuk mengajukan reimbursement setelah transaksi?",
+        "rewriting_used": false,
+        "standalone_query": "Berapa lama tenggat untuk mengajukan reimbursement setelah transaksi?"
+      },
+      "answer": "Maksimal 30 hari kalender setelah tanggal transaksi.",
+      "answer_sources": [
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.972,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S04",
+      "category": "single_topic",
+      "question": "Kalau laptop kantor hilang, maksimal berapa lama saya harus melapor?",
+      "expected_sources": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "1",
+          "satu"
+        ],
+        "jam"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "page_number": 3,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 2,
+          "distance": 0.6537975668907166
+        },
+        {
+          "rank": 2,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+          "chunk_number": 2,
+          "page_number": 2,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "distance": 0.8571937084197998
+        },
+        {
+          "rank": 3,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2",
+          "page_number": 3,
+          "chunk_number": 2,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "distance": 0.9709692001342773
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "keamanan akun"
+        ],
+        "subqueries": [
+          "Kalau laptop kantor hilang, maksimal berapa lama saya harus melapor?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Kalau laptop kantor hilang, maksimal berapa lama saya harus melapor?",
+        "rewriting_used": false,
+        "standalone_query": "Kalau laptop kantor hilang, maksimal berapa lama saya harus melapor?"
+      },
+      "answer": "Maksimal 1 jam setelah diketahui.",
+      "answer_sources": [
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.989,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S05",
+      "category": "single_topic",
+      "question": "Berapa hari sebelum berangkat permohonan perjalanan internasional harus masuk?",
+      "expected_sources": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "10",
+          "sepuluh"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 1,
+          "page_number": 2,
+          "distance": 0.5604308247566223
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 2,
+          "page_number": 3,
+          "distance": 0.652459979057312
+        },
+        {
+          "rank": 3,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+          "page_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 2,
+          "distance": 0.8353192806243896
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [],
+        "subqueries": [
+          "Berapa hari sebelum berangkat permohonan perjalanan internasional harus masuk?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Berapa hari sebelum berangkat permohonan perjalanan internasional harus masuk?",
+        "rewriting_used": false,
+        "standalone_query": "Berapa hari sebelum berangkat permohonan perjalanan internasional harus masuk?"
+      },
+      "answer": "Minimal 10 hari kerja sebelum berangkat.",
+      "answer_sources": [
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 5.04,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S06",
+      "category": "single_topic",
+      "question": "Dalam seminggu, maksimal berapa hari saya boleh WFH?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "2",
+          "dua"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+          "chunk_number": 3,
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 0.4250432252883911
+        },
+        {
+          "rank": 2,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "chunk_number": 2,
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 0.6223388910293579
+        },
+        {
+          "rank": 3,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 2,
+          "chunk_number": 2,
+          "distance": 0.7279365062713623
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "WFH"
+        ],
+        "subqueries": [
+          "Dalam seminggu, maksimal berapa hari saya boleh WFH?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Dalam seminggu, maksimal berapa hari saya boleh WFH?",
+        "rewriting_used": false,
+        "standalone_query": "Dalam seminggu, maksimal berapa hari saya boleh WFH?"
+      },
+      "answer": "Maksimal 2 hari kerja per minggu.",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.95,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S07",
+      "category": "single_topic",
+      "question": "Password untuk akun kantor paling sedikit harus berapa karakter?",
+      "expected_sources": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "12",
+          "dua belas"
+        ],
+        "karakter"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 2,
+          "page_number": 1,
+          "distance": 0.9088404774665833
+        },
+        {
+          "rank": 2,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3,
+          "chunk_number": 1,
+          "distance": 0.964294970035553
+        },
+        {
+          "rank": 3,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3,
+          "chunk_number": 2,
+          "distance": 1.0718605518341064
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "keamanan akun"
+        ],
+        "subqueries": [
+          "Password untuk akun kantor paling sedikit harus berapa karakter?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Password untuk akun kantor paling sedikit harus berapa karakter?",
+        "rewriting_used": false,
+        "standalone_query": "Password untuk akun kantor paling sedikit harus berapa karakter?"
+      },
+      "answer": "Minimal 12 karakter.",
+      "answer_sources": [
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.943,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S08",
+      "category": "single_topic",
+      "question": "Seberapa sering check-in kinerja dengan atasan perlu dilakukan?",
+      "expected_sources": [
+        "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "1",
+          "satu",
+          "sekali"
+        ],
+        [
+          "bulan",
+          "sebulan",
+          "bulanan"
+        ]
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+          "chunk_number": 2,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1,
+          "distance": 0.8627421259880066
+        },
+        {
+          "rank": 2,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+          "page_number": 3,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "chunk_number": 2,
+          "distance": 0.9882135987281799
+        },
+        {
+          "rank": 3,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|2|2",
+          "page_number": 2,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "chunk_number": 2,
+          "distance": 1.192533016204834
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "kinerja"
+        ],
+        "subqueries": [
+          "Seberapa sering check-in kinerja dengan atasan perlu dilakukan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Seberapa sering check-in kinerja dengan atasan perlu dilakukan?",
+        "rewriting_used": false,
+        "standalone_query": "Seberapa sering check-in kinerja dengan atasan perlu dilakukan?"
+      },
+      "answer": "Minimal satu kali setiap bulan.",
+      "answer_sources": [
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.875,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S09",
+      "category": "single_topic",
+      "question": "Kalau ingin ikut pelatihan, berapa hari sebelumnya pengajuan harus dibuat?",
+      "expected_sources": [
+        "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "10",
+          "sepuluh"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "chunk_number": 2,
+          "page_number": 3,
+          "distance": 0.8014077544212341
+        },
+        {
+          "rank": 2,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|2|2",
+          "page_number": 2,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "chunk_number": 2,
+          "distance": 0.8952451944351196
+        },
+        {
+          "rank": 3,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|2|1",
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 2,
+          "chunk_number": 1,
+          "distance": 0.981431245803833
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "pengembangan karyawan"
+        ],
+        "subqueries": [
+          "Kalau ingin ikut pelatihan, berapa hari sebelumnya pengajuan harus dibuat?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Kalau ingin ikut pelatihan, berapa hari sebelumnya pengajuan harus dibuat?",
+        "rewriting_used": false,
+        "standalone_query": "Kalau ingin ikut pelatihan, berapa hari sebelumnya pengajuan harus dibuat?"
+      },
+      "answer": "Minimal 10 hari kerja sebelumnya.",
+      "answer_sources": [
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.964,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S10",
+      "category": "single_topic",
+      "question": "Selesai rapat yang menghasilkan keputusan, kapan paling lambat ringkasannya dibagikan?",
+      "expected_sources": [
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "1",
+          "satu"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|1",
+          "chunk_number": 1,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 2,
+          "distance": 0.7944905757904053
+        },
+        {
+          "rank": 2,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2",
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 3,
+          "chunk_number": 2,
+          "distance": 0.9930621385574341
+        },
+        {
+          "rank": 3,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|1",
+          "chunk_number": 1,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 3,
+          "distance": 1.0655608177185059
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "komunikasi dan etika kerja"
+        ],
+        "subqueries": [
+          "Selesai rapat yang menghasilkan keputusan, kapan paling lambat ringkasannya dibagikan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Selesai rapat yang menghasilkan keputusan, kapan paling lambat ringkasannya dibagikan?",
+        "rewriting_used": false,
+        "standalone_query": "Selesai rapat yang menghasilkan keputusan, kapan paling lambat ringkasannya dibagikan?"
+      },
+      "answer": "Paling lambat ringkasan rapat yang menghasilkan keputusan harus dibagikan maksimal 1 hari kerja setelah rapat.",
+      "answer_sources": [
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 5.258,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S11",
+      "category": "single_topic",
+      "question": "Setelah pekerjaan vendor beres, paling lambat kapan invoice harus diserahkan?",
+      "expected_sources": [
+        "06_SOP_Pengadaan_dan_Vendor.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "14",
+          "empat belas"
+        ],
+        "hari"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "06_SOP_Pengadaan_dan_Vendor.pdf|1|2",
+          "page_number": 1,
+          "chunk_number": 2,
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "distance": 0.3461487293243408
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3,
+          "chunk_number": 2,
+          "distance": 1.0288426876068115
+        },
+        {
+          "rank": 3,
+          "id": "06_SOP_Pengadaan_dan_Vendor.pdf|1|1",
+          "chunk_number": 1,
+          "page_number": 1,
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "distance": 1.0507712364196777
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [],
+        "subqueries": [
+          "Setelah pekerjaan vendor beres, paling lambat kapan invoice harus diserahkan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Setelah pekerjaan vendor beres, paling lambat kapan invoice harus diserahkan?",
+        "rewriting_used": false,
+        "standalone_query": "Setelah pekerjaan vendor beres, paling lambat kapan invoice harus diserahkan?"
+      },
+      "answer": "Paling lambat 14 hari setelah pekerjaan selesai.",
+      "answer_sources": [
+        {
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.924,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "S12",
+      "category": "single_topic",
+      "question": "Kalau beli barang kantor senilai Rp7 juta, siapa yang berwenang menyetujuinya?",
+      "expected_sources": [
+        "06_SOP_Pengadaan_dan_Vendor.pdf"
+      ],
+      "expected_answer_terms": [
+        "Finance Manager"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "06_SOP_Pengadaan_dan_Vendor.pdf|1|1",
+          "chunk_number": 1,
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "page_number": 1,
+          "distance": 0.8806597590446472
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "chunk_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3,
+          "distance": 1.0087562799453735
+        },
+        {
+          "rank": 3,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|2|1",
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 2,
+          "chunk_number": 1,
+          "distance": 1.063675880432129
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [],
+        "subqueries": [
+          "Kalau beli barang kantor senilai Rp7 juta, siapa yang berwenang menyetujuinya?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Kalau beli barang kantor senilai Rp7 juta, siapa yang berwenang menyetujuinya?",
+        "rewriting_used": false,
+        "standalone_query": "Kalau beli barang kantor senilai Rp7 juta, siapa yang berwenang menyetujuinya?"
+      },
+      "answer": "Pembelian barang dengan nilai di atas Rp5.000.000 harus mendapatkan persetujuan Finance Manager.  \nKarena Rp7 juta lebih dari Rp5.000.000, maka yang berwenang menyetujuinya adalah Finance Manager.",
+      "answer_sources": [
+        {
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 5.66,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "M01",
+      "category": "multi_topic",
+      "question": "Jelaskan aturan reimbursement dan cuti.",
+      "expected_sources": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "reimbursement",
+          "reimburse",
+          "penggantian biaya"
+        ],
+        "cuti"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 2,
+          "page_number": 1,
+          "distance": 0.8851351141929626
+        },
+        {
+          "rank": 2,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "page_number": 1,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "chunk_number": 2,
+          "distance": 0.7764346599578857
+        },
+        {
+          "rank": 3,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3",
+          "chunk_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1,
+          "distance": 0.9841703772544861
+        },
+        {
+          "rank": 4,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "chunk_number": 1,
+          "distance": 0.8472369313240051
+        },
+        {
+          "rank": 5,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+          "page_number": 1,
+          "chunk_number": 1,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 1.019582986831665
+        },
+        {
+          "rank": 6,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+          "chunk_number": 1,
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 0.9242416620254517
+        }
+      ],
+      "routing": {
+        "query_type": "multi_topic",
+        "topics": [
+          "reimbursement",
+          "cuti"
+        ],
+        "subqueries": [
+          "Bagaimana ketentuan dan pengajuan reimbursement pengeluaran kantor?",
+          "Apa ketentuan cuti tahunan dan kehadiran karyawan?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "query_context": {
+        "original_question": "Jelaskan aturan reimbursement dan cuti.",
+        "rewriting_used": false,
+        "standalone_query": "Jelaskan aturan reimbursement dan cuti."
+      },
+      "answer": "**Reimbursement:**  \nPengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah tanggal transaksi dan memerlukan bukti transaksi yang dapat diverifikasi.  \n\n**Cuti:**  \nKaryawan memperoleh hak cuti tahunan 12 hari kerja setelah melewati masa kerja 3 bulan.",
+      "answer_sources": [
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 8.58,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "M02",
+      "category": "multi_topic",
+      "question": "Jelaskan keamanan akun dan perjalanan dinas.",
+      "expected_sources": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "akun",
+          "MFA",
+          "kata sandi"
+        ],
+        [
+          "dinas",
+          "perjalanan"
+        ]
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+          "page_number": 1,
+          "chunk_number": 1,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "distance": 0.8290161490440369
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "page_number": 3,
+          "chunk_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 0.6867380142211914
+        },
+        {
+          "rank": 3,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "page_number": 3,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 1,
+          "distance": 0.9789755940437317
+        },
+        {
+          "rank": 4,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+          "chunk_number": 1,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2,
+          "distance": 0.8044767379760742
+        },
+        {
+          "rank": 5,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+          "page_number": 2,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 1,
+          "distance": 1.0437731742858887
+        },
+        {
+          "rank": 6,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "chunk_number": 2,
+          "page_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 0.9701513648033142
+        }
+      ],
+      "routing": {
+        "query_type": "multi_topic",
+        "topics": [
+          "keamanan akun",
+          "perjalanan dinas"
+        ],
+        "subqueries": [
+          "Apa ketentuan keamanan akun, akses, kata sandi, dan perangkat kantor?",
+          "Bagaimana ketentuan dan pengajuan perjalanan dinas karyawan?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "query_context": {
+        "original_question": "Jelaskan keamanan akun dan perjalanan dinas.",
+        "rewriting_used": false,
+        "standalone_query": "Jelaskan keamanan akun dan perjalanan dinas."
+      },
+      "answer": "**Keamanan akun:** Wajib menggunakan MFA untuk email, VPN, dan aplikasi dengan data sensitif.  \n\n**Perjalanan dinas:** Harus disetujui oleh atasan langsung dan Head of Division.",
+      "answer_sources": [
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 8.131,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "M03",
+      "category": "multi_topic",
+      "question": "Dalam seminggu boleh WFH berapa hari, dan perjalanan dinas internasional harus diajukan berapa hari sebelumnya?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "2",
+          "dua"
+        ],
+        [
+          "10",
+          "sepuluh"
+        ],
+        "hari kerja",
+        "minggu"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+          "page_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "chunk_number": 2,
+          "distance": 0.9401558637619019
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3,
+          "chunk_number": 3,
+          "distance": 0.6867380142211914
+        },
+        {
+          "rank": 3,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "chunk_number": 3,
+          "distance": 1.0142282247543335
+        },
+        {
+          "rank": 4,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+          "chunk_number": 1,
+          "page_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 0.8044767379760742
+        },
+        {
+          "rank": 5,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "page_number": 3,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "chunk_number": 2,
+          "distance": 1.0294326543807983
+        },
+        {
+          "rank": 6,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "chunk_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3,
+          "distance": 0.9701513648033142
+        }
+      ],
+      "routing": {
+        "query_type": "multi_topic",
+        "topics": [
+          "WFH",
+          "perjalanan dinas"
+        ],
+        "subqueries": [
+          "Apa ketentuan dan prosedur Work From Home (WFH)?",
+          "Bagaimana ketentuan dan pengajuan perjalanan dinas karyawan?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "query_context": {
+        "original_question": "Dalam seminggu boleh WFH berapa hari, dan perjalanan dinas internasional harus diajukan berapa hari sebelumnya?",
+        "rewriting_used": false,
+        "standalone_query": "Dalam seminggu boleh WFH berapa hari, dan perjalanan dinas internasional harus diajukan berapa hari sebelumnya?"
+      },
+      "answer": "WFH: Maksimal 2 hari kerja per minggu.  \nPerjalanan dinas: Dijajukan minimal 10 hari kerja sebelum berangkat.",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 7.828,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "M04",
+      "category": "multi_topic",
+      "question": "Berapa lama password harus dirotasi dan kapan ringkasan rapat harus dibagikan?",
+      "expected_sources": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "90",
+          "sembilan puluh"
+        ],
+        [
+          "1",
+          "satu"
+        ],
+        "hari kerja"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 1,
+          "chunk_number": 1,
+          "distance": 0.8290161490440369
+        },
+        {
+          "rank": 2,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|1",
+          "page_number": 1,
+          "chunk_number": 1,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "distance": 0.8312458395957947
+        },
+        {
+          "rank": 3,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3,
+          "chunk_number": 1,
+          "distance": 0.9789755940437317
+        },
+        {
+          "rank": 4,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|2",
+          "chunk_number": 2,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 2,
+          "distance": 1.1142886877059937
+        },
+        {
+          "rank": 5,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+          "chunk_number": 1,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 2,
+          "distance": 1.0437731742858887
+        },
+        {
+          "rank": 6,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|1",
+          "page_number": 3,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "chunk_number": 1,
+          "distance": 1.1463987827301025
+        }
+      ],
+      "routing": {
+        "query_type": "multi_topic",
+        "topics": [
+          "keamanan akun",
+          "komunikasi dan etika kerja"
+        ],
+        "subqueries": [
+          "Apa ketentuan keamanan akun, akses, kata sandi, dan perangkat kantor?",
+          "Apa ketentuan komunikasi dan etika kerja karyawan?"
+        ],
+        "retrieval_used": "top_3_per_topic"
+      },
+      "query_context": {
+        "original_question": "Berapa lama password harus dirotasi dan kapan ringkasan rapat harus dibagikan?",
+        "rewriting_used": false,
+        "standalone_query": "Berapa lama password harus dirotasi dan kapan ringkasan rapat harus dibagikan?"
+      },
+      "answer": "- **Keamanan akun**: Password harus dirotasi setiap 90 hari untuk sistem yang mewajibkan.  \n- **Komunikasi dan etika kerja**: Ringkasan rapat harus dibagikan maksimal 1 hari kerja setelah rapat.",
+      "answer_sources": [
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 8.297,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "N01",
+      "category": "not_found",
+      "question": "Berapa bonus Lebaran setiap karyawan?",
+      "expected_sources": [],
+      "expected_not_found": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "page_number": 1,
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 1.1885020732879639
+        },
+        {
+          "rank": 2,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+          "page_number": 1,
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "chunk_number": 3,
+          "distance": 1.2951242923736572
+        },
+        {
+          "rank": 3,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "page_number": 3,
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 1.3421601057052612
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [],
+        "subqueries": [
+          "Berapa bonus Lebaran setiap karyawan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Berapa bonus Lebaran setiap karyawan?",
+        "rewriting_used": false,
+        "standalone_query": "Berapa bonus Lebaran setiap karyawan?"
+      },
+      "answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 5.021,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "checks": {
+        "execution": true,
+        "not_found": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "N02",
+      "category": "not_found",
+      "question": "Apakah perusahaan menyediakan mobil dinas?",
+      "expected_sources": [],
+      "expected_not_found": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "chunk_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3,
+          "distance": 1.0368187427520752
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+          "chunk_number": 1,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2,
+          "distance": 1.2344520092010498
+        },
+        {
+          "rank": 3,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+          "chunk_number": 1,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1,
+          "distance": 1.3526830673217773
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "perjalanan dinas"
+        ],
+        "subqueries": [
+          "Apakah perusahaan menyediakan mobil dinas?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Apakah perusahaan menyediakan mobil dinas?",
+        "rewriting_used": false,
+        "standalone_query": "Apakah perusahaan menyediakan mobil dinas?"
+      },
+      "answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "answer_sources": [
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.942,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "checks": {
+        "execution": true,
+        "not_found": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "N03",
+      "category": "not_found",
+      "question": "Berapa plafon asuransi kesehatan untuk keluarga karyawan?",
+      "expected_sources": [],
+      "expected_not_found": true,
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "chunk_number": 3,
+          "page_number": 1,
+          "distance": 1.4300780296325684
+        },
+        {
+          "rank": 2,
+          "id": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|3",
+          "page_number": 1,
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "chunk_number": 3,
+          "distance": 1.4488983154296875
+        },
+        {
+          "rank": 3,
+          "id": "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 3,
+          "chunk_number": 2,
+          "distance": 1.472085952758789
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [],
+        "subqueries": [
+          "Berapa plafon asuransi kesehatan untuk keluarga karyawan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Berapa plafon asuransi kesehatan untuk keluarga karyawan?",
+        "rewriting_used": false,
+        "standalone_query": "Berapa plafon asuransi kesehatan untuk keluarga karyawan?"
+      },
+      "answer": "Informasi tidak ditemukan dalam dokumen yang tersedia.",
+      "answer_sources": [
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 4.81,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "checks": {
+        "execution": true,
+        "not_found": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "O01",
+      "category": "overview",
+      "question": "Topik apa saja yang bisa saya tanyakan?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "06_SOP_Pengadaan_dan_Vendor.pdf"
+      ],
+      "expected_answer_terms": [
+        "Cuti dan Kehadiran",
+        "Reimbursement dan Perjalanan Dinas",
+        "Keamanan Akses dan Perangkat",
+        "Kinerja dan Pengembangan",
+        "Komunikasi dan Etika Kerja",
+        "Pengadaan dan Vendor"
+      ],
+      "retrieved_sources": [],
+      "routing": {
+        "query_type": "overview",
+        "topics": [],
+        "subqueries": [],
+        "retrieval_used": "knowledge_catalog"
+      },
+      "query_context": {
+        "original_question": "Topik apa saja yang bisa saya tanyakan?",
+        "rewriting_used": false,
+        "standalone_query": "Topik apa saja yang bisa saya tanyakan?"
+      },
+      "answer": "Anda dapat bertanya tentang 6 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "page_number": 1
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 0.003,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "checks": {
+        "execution": true,
+        "answer_terms": true,
+        "overview_sources": true,
+        "overview_active_sources": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "O02",
+      "category": "overview",
+      "question": "Knowledge base ini membahas apa?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "06_SOP_Pengadaan_dan_Vendor.pdf"
+      ],
+      "expected_answer_terms": [
+        "Cuti dan Kehadiran",
+        "Reimbursement dan Perjalanan Dinas",
+        "Keamanan Akses dan Perangkat",
+        "Kinerja dan Pengembangan",
+        "Komunikasi dan Etika Kerja",
+        "Pengadaan dan Vendor"
+      ],
+      "retrieved_sources": [],
+      "routing": {
+        "query_type": "overview",
+        "topics": [],
+        "subqueries": [],
+        "retrieval_used": "knowledge_catalog"
+      },
+      "query_context": {
+        "original_question": "Knowledge base ini membahas apa?",
+        "rewriting_used": false,
+        "standalone_query": "Knowledge base ini membahas apa?"
+      },
+      "answer": "Anda dapat bertanya tentang 6 dokumen berikut:\n1. Cuti dan Kehadiran\n2. Reimbursement dan Perjalanan Dinas\n3. Keamanan Akses dan Perangkat\n4. Kinerja dan Pengembangan\n5. Komunikasi dan Etika Kerja\n6. Pengadaan dan Vendor",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+          "page_number": 1
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 0.003,
+      "hit_at_1": null,
+      "hit_at_3": null,
+      "checks": {
+        "execution": true,
+        "answer_terms": true,
+        "overview_sources": true,
+        "overview_active_sources": true,
+        "routing": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "C01",
+      "category": "conversation_followup",
+      "history": [
+        {
+          "role": "user",
+          "content": "Bagaimana cara reimbursement?"
+        },
+        {
+          "role": "assistant",
+          "content": "Pengajuan harus disertai bukti transaksi."
+        }
+      ],
+      "question": "Kalau batas waktunya?",
+      "expected_sources": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "30",
+          "tiga puluh"
+        ],
+        "hari kalender"
+      ],
+      "expected_rewriting": true,
+      "expected_query_terms": [
+        [
+          "reimbursement",
+          "reimburse",
+          "klaim",
+          "penggantian biaya"
+        ],
+        [
+          "waktu",
+          "tenggat",
+          "kapan"
+        ]
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 2,
+          "page_number": 1,
+          "distance": 0.7657142877578735
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3",
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 3,
+          "page_number": 1,
+          "distance": 0.7974957823753357
+        },
+        {
+          "rank": 3,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "chunk_number": 2,
+          "page_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 0.8691300749778748
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "reimbursement"
+        ],
+        "subqueries": [
+          "Berapa batas waktu pengajuan reimbursement?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Kalau batas waktunya?",
+        "rewriting_used": true,
+        "standalone_query": "Berapa batas waktu pengajuan reimbursement?"
+      },
+      "answer": "Batas waktu pengajuan reimbursement adalah maksimal 30 hari kalender setelah tanggal transaksi.",
+      "answer_sources": [
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 7.864,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "rewriting": true,
+        "standalone_query_terms": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "C02",
+      "category": "conversation_followup",
+      "history": [
+        {
+          "role": "user",
+          "content": "Saya mau perjalanan dinas ke luar negeri."
+        },
+        {
+          "role": "assistant",
+          "content": "Apa yang ingin Anda ketahui tentang pengajuannya?"
+        }
+      ],
+      "question": "Berapa hari sebelumnya?",
+      "expected_sources": [
+        "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "10",
+          "sepuluh"
+        ],
+        "hari kerja"
+      ],
+      "expected_rewriting": true,
+      "expected_query_terms": [
+        [
+          "perjalanan dinas",
+          "perjalanan internasional"
+        ],
+        [
+          "internasional",
+          "luar negeri"
+        ]
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+          "page_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "chunk_number": 1,
+          "distance": 0.5018572807312012
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+          "page_number": 3,
+          "chunk_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 0.6168472766876221
+        },
+        {
+          "rank": 3,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+          "page_number": 2,
+          "chunk_number": 2,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 0.8588259816169739
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "perjalanan dinas"
+        ],
+        "subqueries": [
+          "Berapa hari sebelum keberangkatan perjalanan dinas internasional harus diajukan?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Berapa hari sebelumnya?",
+        "rewriting_used": true,
+        "standalone_query": "Berapa hari sebelum keberangkatan perjalanan dinas internasional harus diajukan?"
+      },
+      "answer": "Minimal 10 hari kerja sebelum keberangkatan.",
+      "answer_sources": [
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 2
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 7.757,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "rewriting": true,
+        "standalone_query_terms": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "C03",
+      "category": "conversation_followup",
+      "history": [
+        {
+          "role": "user",
+          "content": "Bagaimana prosedur mengajukan cuti?"
+        },
+        {
+          "role": "assistant",
+          "content": "Silakan jelaskan bagian yang ingin ditanyakan."
+        }
+      ],
+      "question": "Siapa yang menyetujuinya?",
+      "expected_sources": [
+        "01_SOP_Cuti_dan_Kehadiran.pdf"
+      ],
+      "expected_answer_terms": [
+        "atasan langsung"
+      ],
+      "expected_rewriting": true,
+      "expected_query_terms": [
+        "cuti"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1,
+          "distance": 0.9409856796264648
+        },
+        {
+          "rank": 2,
+          "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+          "chunk_number": 3,
+          "page_number": 3,
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "distance": 1.0113612413406372
+        },
+        {
+          "rank": 3,
+          "id": "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+          "page_number": 3,
+          "chunk_number": 2,
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "distance": 1.0665404796600342
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "cuti"
+        ],
+        "subqueries": [
+          "Siapa yang menyetujui pengajuan cuti?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Siapa yang menyetujuinya?",
+        "rewriting_used": true,
+        "standalone_query": "Siapa yang menyetujui pengajuan cuti?"
+      },
+      "answer": "Atasan langsung. Jika cuti 5 hari kerja berturut-turut atau lebih, perlu persetujuan tambahan dari Head of Division.",
+      "answer_sources": [
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 1
+        },
+        {
+          "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+          "page_number": 3
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 7.789,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "rewriting": true,
+        "standalone_query_terms": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    },
+    {
+      "id": "C04",
+      "category": "conversation_followup",
+      "history": [
+        {
+          "role": "user",
+          "content": "Bagaimana cara reimbursement?"
+        },
+        {
+          "role": "assistant",
+          "content": "Pengajuan harus disertai bukti transaksi."
+        }
+      ],
+      "question": "Kalau laptop kantor hilang harus bagaimana?",
+      "expected_sources": [
+        "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      ],
+      "expected_answer_terms": [
+        [
+          "1",
+          "satu"
+        ],
+        "jam",
+        [
+          "pemblokiran",
+          "blokir",
+          "memblokir"
+        ]
+      ],
+      "expected_rewriting": false,
+      "expected_query_terms": [
+        "laptop"
+      ],
+      "retrieved_sources": [
+        {
+          "rank": 1,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+          "chunk_number": 2,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3,
+          "distance": 1.0359166860580444
+        },
+        {
+          "rank": 2,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|3",
+          "chunk_number": 3,
+          "page_number": 2,
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "distance": 1.040594220161438
+        },
+        {
+          "rank": 3,
+          "id": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "chunk_number": 2,
+          "page_number": 2,
+          "distance": 1.093802571296692
+        }
+      ],
+      "routing": {
+        "query_type": "single_topic",
+        "topics": [
+          "keamanan akun"
+        ],
+        "subqueries": [
+          "Kalau laptop kantor hilang harus bagaimana?"
+        ],
+        "retrieval_used": "normal_top_3"
+      },
+      "query_context": {
+        "original_question": "Kalau laptop kantor hilang harus bagaimana?",
+        "rewriting_used": false,
+        "standalone_query": "Kalau laptop kantor hilang harus bagaimana?"
+      },
+      "answer": "Laporkan maksimal 1 jam setelah diketahui dan minta pemblokiran akun/sesi aktif.",
+      "answer_sources": [
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 3
+        },
+        {
+          "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+          "page_number": 2
+        }
+      ],
+      "error": null,
+      "elapsed_seconds": 5.153,
+      "hit_at_1": true,
+      "hit_at_3": true,
+      "checks": {
+        "execution": true,
+        "retrieval_sources": true,
+        "answer_terms": true,
+        "rewriting": true,
+        "standalone_query_terms": true
+      },
+      "missing_answer_terms": [],
+      "missing_query_terms": [],
+      "passed": true,
+      "failed_checks": []
+    }
+  ]
+}

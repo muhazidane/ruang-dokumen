@@ -1,0 +1,62 @@
+{
+  "stage": "17F-A",
+  "direction": "local portfolio demo, no deployment",
+  "checks": {
+    "active_chroma_all_bytes_identical": true,
+    "pdfs_and_all_other_protected_existing_files_identical": true,
+    "rag_ast_identical_without_observation": true,
+    "logical_fingerprint_identical": true,
+    "no_configured_secret_leaks": true,
+    "all_test_suites_pass": true
+  },
+  "preexisting_files": 305,
+  "changed_existing": [
+    "api.py",
+    "rag_chat.py",
+    "runtime_config.py",
+    "security.py",
+    "test_api.py",
+    "test_production_packaging_17e_b.py",
+    "test_twohop_expansion.py"
+  ],
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true,
+    "pdf_count": 10,
+    "page_count": 40
+  },
+  "logical_check": "temporary copy, active SDK never opened",
+  "tests": {
+    "regression": 424,
+    "frontend": 56,
+    "transport": 5,
+    "total": 485,
+    "failed": 0
+  },
+  "secret_scan": {
+    "configured_values_scanned": true,
+    "text_files_scanned": 288,
+    "configured_secret_matches": 0,
+    "frontend_persistent_token_storage": false,
+    "env_ignore_rule_present": true
+  },
+  "live_ai_calls": 0,
+  "quality_benchmarks": 0,
+  "deployment_performed": false
+}

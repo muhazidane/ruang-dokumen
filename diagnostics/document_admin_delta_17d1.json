@@ -1,0 +1,28 @@
+{
+  "files": {
+    "api.py": {
+      "before": "33db13cb4948e52f70c10cedba9c9659d49508e2fd88a5bfdc9a0bef4cd623c4",
+      "after": "318f8393bfe2b95e59a18c0484c393033a0082da2166e9c32a6b304837e4628a"
+    },
+    "security.py": {
+      "before": "48b450ac0ef352443552509136b6725cd086e8fd06293f596ad73a114d9e60ab",
+      "after": "3b45654f2e83de85ba298cb3dc4a89b88f5f9e25148eadfd2591ff694c5efca2"
+    },
+    "document_admin.py": {
+      "before": null,
+      "after": "ee042b773db37d8de2c1fff239af074a80e3f39ea862fbd1f9a4ffc4ef58bb96"
+    },
+    "frontend\\documents.js": {
+      "before": "6f719d8f31ad5652ec2c95bb1444beea998d485ab5b511afdf813dcf2e7d4870",
+      "after": "0d0dc3ff0518476c0f889a660e832ec275204aecf55da3ef227cd3dcdbf65a8c"
+    },
+    "frontend\\index.html": {
+      "before": "c9065b1b54d575a93a3cfd425f3c0fa3b8ecaad3f5b6673865133a7bb7157f72",
+      "after": "af39606b27c5312660058c997ef319c2f863c408aa9cf249eb130cec33f1fbdc"
+    },
+    "frontend\\style.css": {
+      "before": "79a1fd4391c3b4f26006b2c8d71c00b97165e1e5588b7d0ac5b25b9e1db5d4bd",
+      "after": "fa4f52f39a0f6e031c4b3c9b60551545018cfa5a25ba0ea8bada201a9e19e025"
+    }
+  }
+}

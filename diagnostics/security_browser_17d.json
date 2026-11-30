@@ -1,0 +1,24 @@
+{
+  "stage": "17D",
+  "test_server": "127.0.0.1:8879, temporary, --no-proxy-headers",
+  "document_catalog_and_chat_requests_mocked_in_browser": true,
+  "ui_title": "Ruang Dokumen — Chat Lokal",
+  "observed_csp_violations_on_ui": [],
+  "mock_429_message": "Terlalu banyak permintaan. Silakan tunggu sebentar dan coba lagi.",
+  "after_mock_429": {"send_disabled": false, "progress_count": 0},
+  "real_health": {"status": "ok"},
+  "real_4001_character_chat": {"status": 413, "code": "CHAT_TOO_LONG", "pipeline_called": false},
+  "native_pdf_viewer": {
+    "source": "01_SOP_Cuti_dan_Kehadiran.pdf",
+    "fragment": "#page=1",
+    "observed_page": 1,
+    "observed_total_pages": 4,
+    "title": "SOP Cuti, Kehadiran, dan Work From Home",
+    "viewer": "Chrome built-in PDF viewer",
+    "console_note": "One resource 404 observed; resource identity not investigated. PDF viewer loaded successfully."
+  },
+  "document_mutations": 0,
+  "live_ai_calls": 0,
+  "temporary_server_stopped": true,
+  "isolated_tabs_closed": true
+}

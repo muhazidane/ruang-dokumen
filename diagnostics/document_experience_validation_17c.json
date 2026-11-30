@@ -1,0 +1,97 @@
+{
+  "stage": "17C",
+  "commands": [
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "test_frontend_history.cjs",
+        "test_frontend_documents.cjs"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "diagnostics/test_json_transport_candidate.py"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "checks": {
+    "database": true,
+    "pdfs": true,
+    "historical_files": true,
+    "backups": true,
+    "harness": true,
+    "dataset": true,
+    "scorer": true,
+    "only_authorized_document_runtime_delta": true,
+    "all_other_preexisting_files_unchanged": true,
+    "official_16f_b_result_unchanged": true
+  },
+  "production_delta": {
+    "api.py": {
+      "before": "c20d818f30357befbdbeb167356c3067aa6d33d504fc23711b934b172071a107",
+      "after": "b9e8b6ec0092d57a8114dfd00818d6cecb6deb5ff081a7921fb0a38c6337a267"
+    },
+    "document_ingestion.py": {
+      "before": "64160c19aa35a1aca068486f0a99ad8c0d70f43e0d739d0e631c12af19d929eb",
+      "after": "30254608e59b8c8fb33425cfcd8383c00e9da3dacb21cbaace095200c5fe95be"
+    },
+    "frontend\\documents.js": {
+      "before": "4dfacbd86c7420369ad554fb4ecce0cf864e4f0f7911b89de5cc7f3f741474c7",
+      "after": "752447b69fc424dfde0973d25c6c4a8676fb2d3ed60476e0994eac54eec3ce4d"
+    },
+    "frontend\\index.html": {
+      "before": "a0980655a7e67f192ad0963bea02875815f2c47bf301d571aa62d2cefc132054",
+      "after": "c9065b1b54d575a93a3cfd425f3c0fa3b8ecaad3f5b6673865133a7bb7157f72"
+    },
+    "frontend\\style.css": {
+      "before": "3fa62ad8f501c155559bdf3d62e6023149cd5af7cbfba29cdf6658099b36d321",
+      "after": "79a1fd4391c3b4f26006b2c8d71c00b97165e1e5588b7d0ac5b25b9e1db5d4bd"
+    }
+  },
+  "database_binary_delta": {
+    "chroma_data\\4a8b4797-ec25-4ab8-9efc-8fd6bb80b957\\length.bin": {
+      "before": "d8e5d624b6323b1c07424c2bbc11a70268504b8fb6248722497877dc46faef62",
+      "after": "895557c5e2074bdda7ed2e7bb4a8be8a3446ace96bb1272db484b1f35ce9830b"
+    },
+    "chroma_data\\chroma.sqlite3": {
+      "before": "299660b32e139be13e390454395cee28deb3624c2b3c8b1032d6116bc5ba6bc9",
+      "after": "691394b42a99a9c89f0c9a5176a7145e97e24c2c82b2678c9188b01e80dbac2d"
+    }
+  },
+  "knowledge_base": {
+    "record_count": 80,
+    "embedding_count": 80,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 8,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 8,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 8,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 8,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 8,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 8,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 8
+    },
+    "unique_ids": 80,
+    "sha256": "0424e05dc5916cd4aeacc6c4b34a033cb9b164ff8610ea1acb79fb425024f683",
+    "exact_fresh_chunks_match": true
+  },
+  "live_ai_calls": 0,
+  "benchmarks_run": 0
+}

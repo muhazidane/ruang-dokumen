@@ -1,0 +1,70 @@
+"""Budget dan penyajian context; tidak menjalankan atau mengubah retrieval."""
+import re
+
+from query_router import deteksi_topik
+
+
+def budget_generation(question, route):
+    if route["query_type"] == "multi_topic":
+        return 512, "multi_topic: satu jawaban ringkas per topik"
+    # Klaim/premis disertai pertanyaan prosedur/waktu perlu dua bagian jawaban.
+    claim = re.search(r"\b(?:benarkah|bukankah|katanya|berarti|betul|benar|boleh|mendapat|jatah|hak)\b|\d", question, re.I)
+    request = re.search(r"\b(?:bagaimana|gimana|kapan|siapa|mengajukan|pengajuan|prosedur|caranya|sebelum)\b", question, re.I)
+    if claim and request:
+        return 384, "premis dan permintaan lanjutan"
+    return 256, "single_topic sederhana"
+
+
+def fokus_topik(question, topic):
+    clauses = re.split(r"\s+(?:dan|serta|sekaligus|juga)\s+|[;?\n]", question, flags=re.I)
+    relevant = [clause.strip(" ,.") for clause in clauses
+                if topic in [entry["name"] for entry in deteksi_topik(clause)]]
+    return "; ".join(relevant) or question
+
+
+def context_bertopik(hasil, route, trace, question):
+    """Label asal subquery, termasuk neighbor yang mewarisi subject seed.
+
+    Teks chunk bersama hanya ditulis sekali; topik lain merujuk label yang
+    sama. Semua chunk expanded tetap disertakan, tanpa mengubah urutan seed.
+    """
+    groups = []
+    rendered = set()
+    sections = []
+    ids = hasil["ids"][0]
+    parents = hasil.get("parent_ids", [[[] for _ in ids]])[0]
+    for index, topic in enumerate(route["topics"]):
+        seeds = set(trace[index]["primary_ids"]) if index < len(trace) else set()
+        member_indices = [i for i, record_id in enumerate(ids)
+                          if record_id in seeds or seeds.intersection(parents[i])]
+        focus = fokus_topik(question, topic)
+        group = {"topic": topic, "focus": focus, "subquery": route["subqueries"][index],
+                 "chunk_ids": [ids[i] for i in member_indices]}
+        groups.append(group)
+        sections.append(f"TOPIK {index + 1}: {topic}\nFokus user: {focus}\nSub-query retrieval: {group['subquery']}")
+        for i in member_indices:
+            if ids[i] in rendered:
+                sections.append(f"[Context bersama: lihat chunk {ids[i]} yang sudah dikutip di atas.]")
+            else:
+                sections.append(kutip_chunk(hasil, i))
+                rendered.add(ids[i])
+    remaining = [i for i, record_id in enumerate(ids) if record_id not in rendered]
+    if remaining:
+        sections.append("CONTEXT BERSAMA / TAMBAHAN (periksa untuk semua topik):")
+        sections.extend(kutip_chunk(hasil, i) for i in remaining)
+    return "\n\n".join(sections), groups
+
+
+def kutip_chunk(hasil, index):
+    meta = hasil["metadatas"][0][index]
+    return (f"[Chunk {hasil['ids'][0][index]} | File: {meta['source_file']}"
+            f" | Halaman: {meta['page_number']} | Nomor chunk: {meta['chunk_number']}]\n"
+            + hasil["documents"][0][index])
+
+
+def checklist_jawaban(groups):
+    lines = ["CHECKLIST JAWABAN: Jawab setiap topik berikut secara terpisah, jangan melewatkan salah satunya."]
+    for index, group in enumerate(groups, start=1):
+        lines.append(f"{index}. {group['topic']}: jawab fokus user '{group['focus']}' menggunakan kelompok context terkait (termasuk context bersama).")
+    lines.append("Gunakan satu poin per topik, maksimal dua kalimat singkat per poin. Jawab detail yang diminta saja, tanpa merangkum seluruh SOP atau menampilkan reasoning.")
+    return "\n".join(lines)

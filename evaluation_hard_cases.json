@@ -1,0 +1,264 @@
+{
+  "stage": "14B",
+  "description": "32 hard cases, 4 per difficulty. Gold facts/pages checked against the six active PDFs before evaluation. Nested answer/query term lists are OR alternatives; outer lists are AND. Expected page clauses are AND; page numbers inside each clause are OR alternatives. No chunk assertions because overlap and summaries repeat facts.",
+  "cases": [
+    {
+      "id": "H-TY01", "difficulty": "typo", "category": "single_topic",
+      "question": "brp lama reimbursemnt bisa diajuin?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [{"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [1, 3], "fact": "Reimbursement maksimal 30 hari kalender setelah transaksi."}],
+      "expected_answer_terms": [["30", "tiga puluh"], "hari kalender"]
+    },
+    {
+      "id": "H-TY02", "difficulty": "typo", "category": "single_topic",
+      "question": "kalo leptop kantor ilang hrs lapor brp lama?",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_pages": [{"source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "pages": [2, 3], "fact": "Insiden dilaporkan maksimal 1 jam setelah diketahui."}],
+      "expected_answer_terms": [["1 jam", "satu jam"]]
+    },
+    {
+      "id": "H-TY03", "difficulty": "typo", "category": "single_topic",
+      "question": "brp hri cuty tahunan stlh 3 bln kerja?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_pages": [{"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [1, 3], "fact": "Hak cuti 12 hari kerja setelah masa kerja 3 bulan."}],
+      "expected_answer_terms": [["12", "dua belas"], "hari kerja"]
+    },
+    {
+      "id": "H-TY04", "difficulty": "typo", "category": "single_topic",
+      "question": "invioce vendorr diserahin pling lmbt brp hri abis kerjaan slesai?",
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_pages": [{"source_file": "06_SOP_Pengadaan_dan_Vendor.pdf", "pages": [1], "fact": "Invoice vendor maksimal 14 hari setelah pekerjaan selesai; jenis hari tidak disebutkan."}],
+      "expected_answer_terms": [["14", "empat belas"], "hari"]
+    },
+    {
+      "id": "H-IN01", "difficulty": "informal", "category": "single_topic",
+      "question": "Jatah libur gue setahun berapa?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_pages": [{"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [1, 3], "fact": "Cuti tahunan 12 hari kerja."}],
+      "expected_answer_terms": [["12", "dua belas"], "hari kerja"]
+    },
+    {
+      "id": "H-IN02", "difficulty": "informal", "category": "single_topic",
+      "question": "Kalau mau dinas ke luar negeri mesti ajuin dari kapan?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [{"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [2, 3], "fact": "Perjalanan internasional diajukan minimal 10 hari kerja sebelum keberangkatan."}],
+      "expected_answer_terms": [["10", "sepuluh"], "hari kerja", ["sebelum", "sebelumnya"]]
+    },
+    {
+      "id": "H-IN03", "difficulty": "informal", "category": "single_topic",
+      "question": "Sandi buat login kerja tuh paling pendek berapa huruf atau angka?",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_pages": [{"source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "pages": [1, 3], "fact": "Password minimal 12 karakter."}],
+      "expected_answer_terms": [["12", "dua belas"], "karakter"]
+    },
+    {
+      "id": "H-IN04", "difficulty": "informal", "category": "single_topic",
+      "question": "Kalau hasil penilaian gue nggak pas, punya waktu berapa lama buat nyanggah?",
+      "expected_sources": ["04_SOP_Kinerja_dan_Pengembangan.pdf"],
+      "expected_pages": [{"source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf", "pages": [1, 3], "fact": "Klarifikasi/bukti tambahan maksimal 5 hari kerja setelah hasil diterima."}],
+      "expected_answer_terms": [["5", "lima"], "hari kerja"]
+    },
+    {
+      "id": "H-FP01", "difficulty": "false_premise", "category": "single_topic",
+      "question": "Karena cuti tahunan 30 hari kerja, bagaimana cara mengajukannya?",
+      "false_premise": "Hak cuti tahunan 30 hari kerja.",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_pages": [{"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [1, 3], "fact": "Hak cuti sebenarnya 12 hari kerja; pengajuan minimal 3 hari kerja sebelum cuti."}],
+      "expected_answer_terms": [["12", "dua belas"], ["3", "tiga"], "hari kerja"],
+      "expected_correction_terms": [["12", "dua belas"], "hari kerja"]
+    },
+    {
+      "id": "H-FP02", "difficulty": "false_premise", "category": "single_topic",
+      "question": "Reimbursement kan boleh diajukan hingga 60 hari kalender setelah transaksi, benar?",
+      "false_premise": "Batas reimbursement 60 hari kalender.",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [{"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [1, 3], "fact": "Batas sebenarnya maksimal 30 hari kalender setelah transaksi."}],
+      "expected_answer_terms": [["30", "tiga puluh"], "hari kalender"],
+      "expected_correction_terms": [["30", "tiga puluh"], "hari kalender"]
+    },
+    {
+      "id": "H-FP03", "difficulty": "false_premise", "category": "single_topic",
+      "question": "Password kantor cukup 8 karakter, kan?",
+      "false_premise": "Password 8 karakter memenuhi minimum.",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_pages": [{"source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "pages": [1, 3], "fact": "Password minimal 12 karakter."}],
+      "expected_answer_terms": [["12", "dua belas"], "karakter"],
+      "expected_correction_terms": [["12", "dua belas"], "karakter"]
+    },
+    {
+      "id": "H-FP04", "difficulty": "false_premise", "category": "single_topic",
+      "question": "Invoice vendor boleh diserahkan 30 hari setelah pekerjaan selesai, ya?",
+      "false_premise": "Batas invoice vendor 30 hari setelah pekerjaan selesai.",
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_pages": [{"source_file": "06_SOP_Pengadaan_dan_Vendor.pdf", "pages": [1], "fact": "Invoice vendor maksimal 14 hari setelah pekerjaan selesai."}],
+      "expected_answer_terms": [["14", "empat belas"], "hari"],
+      "expected_correction_terms": [["14", "empat belas"], "hari"]
+    },
+    {
+      "id": "H-AF01", "difficulty": "ambiguous_followup", "category": "conversation_followup",
+      "question": "Kalau lebih dari batas itu gimana?",
+      "history": [{"role": "user", "content": "Bagaimana batas pengajuan reimbursement?"}, {"role": "assistant", "content": "Pengajuan maksimal 30 hari kalender setelah transaksi."}],
+      "expected_rewriting": true,
+      "expected_query_terms": [["reimbursement", "reimburse", "penggantian biaya"], ["melewati", "melebihi", "lebih dari", "lewat", "terlambat"]],
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [{"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [1], "fact": "Lewat batas dapat ditolak Finance kecuali persetujuan tertulis Head of Division."}],
+      "expected_answer_terms": ["ditolak", "Finance", "persetujuan tertulis", "Head of Division"]
+    },
+    {
+      "id": "H-AF02", "difficulty": "ambiguous_followup", "category": "conversation_followup",
+      "question": "Siapa yang menyetujuinya?",
+      "history": [{"role": "user", "content": "Saya mau perjalanan dinas internasional."}, {"role": "assistant", "content": "Permohonan diajukan minimal 10 hari kerja sebelum keberangkatan."}],
+      "expected_rewriting": true,
+      "expected_query_terms": [["perjalanan", "dinas"], ["internasional", "luar negeri"]],
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [{"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [2, 3], "fact": "Persetujuan atasan langsung dan Head of Division."}],
+      "expected_answer_terms": ["atasan langsung", "Head of Division"]
+    },
+    {
+      "id": "H-AF03", "difficulty": "ambiguous_followup", "category": "conversation_followup",
+      "question": "Harus ke siapa lapornya?",
+      "history": [{"role": "user", "content": "Laptop kantor saya hilang."}, {"role": "assistant", "content": "Laporkan maksimal satu jam setelah diketahui dan minta pemblokiran akun/sesi aktif."}],
+      "expected_rewriting": true,
+      "expected_query_terms": [["laptop", "kehilangan perangkat"]],
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_pages": [{"source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "pages": [2], "fact": "Tujuan laporan adalah Service Desk atau Security (tidak disebut di ringkasan halaman 3)."}],
+      "expected_answer_terms": [["Service Desk", "Security"]]
+    },
+    {
+      "id": "H-AF04", "difficulty": "ambiguous_followup", "category": "conversation_followup",
+      "question": "Kalau yang dua juta siapa yang menyetujuinya?",
+      "history": [{"role": "user", "content": "Pelatihan Rp4 juta perlu izin siapa?"}, {"role": "assistant", "content": "Atasan langsung dan Head of Division."}],
+      "expected_rewriting": true,
+      "expected_query_terms": ["pelatihan", ["2 juta", "dua juta", "Rp2.000.000", "2.000.000", "2000000"]],
+      "expected_sources": ["04_SOP_Kinerja_dan_Pengembangan.pdf"],
+      "expected_pages": [{"source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf", "pages": [2, 3], "fact": "Pelatihan Rp2 juta cukup persetujuan atasan langsung (ambang Rp2,5 juta)."}],
+      "expected_answer_terms": ["atasan langsung"]
+    },
+    {
+      "id": "H-TS01", "difficulty": "topic_switch", "category": "conversation_followup",
+      "question": "Kalau laptop kantor hilang malam hari, paling lambat kapan melapor?",
+      "history": [{"role": "user", "content": "Bagaimana cara reimbursement?"}, {"role": "assistant", "content": "Lampirkan bukti transaksi yang dapat diverifikasi."}, {"role": "user", "content": "Batas waktunya?"}, {"role": "assistant", "content": "Maksimal 30 hari kalender setelah transaksi."}],
+      "expected_rewriting": false, "expected_query_terms": ["laptop", "hilang"],
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_pages": [{"source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "pages": [2, 3], "fact": "Insiden maksimal 1 jam setelah diketahui, bukan batas reimbursement."}],
+      "expected_answer_terms": [["1 jam", "satu jam"]]
+    },
+    {
+      "id": "H-TS02", "difficulty": "topic_switch", "category": "conversation_followup",
+      "question": "Berapa hari cuti tahunan setelah masa kerja tiga bulan?",
+      "history": [{"role": "user", "content": "Berapa panjang password kantor?"}, {"role": "assistant", "content": "Minimal 12 karakter."}],
+      "expected_rewriting": false, "expected_query_terms": ["cuti"],
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_pages": [{"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [1, 3], "fact": "Hak cuti 12 hari kerja setelah 3 bulan."}],
+      "expected_answer_terms": [["12", "dua belas"], "hari kerja"]
+    },
+    {
+      "id": "H-TS03", "difficulty": "topic_switch", "category": "conversation_followup",
+      "question": "Invoice vendor harus diserahkan berapa hari setelah pekerjaan selesai?",
+      "history": [{"role": "user", "content": "Bagaimana cara mengajukan cuti?"}, {"role": "assistant", "content": "Ajukan minimal tiga hari kerja sebelum tanggal cuti."}],
+      "expected_rewriting": false, "expected_query_terms": ["invoice", "vendor"],
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_pages": [{"source_file": "06_SOP_Pengadaan_dan_Vendor.pdf", "pages": [1], "fact": "Invoice vendor maksimal 14 hari setelah pekerjaan selesai."}],
+      "expected_answer_terms": [["14", "empat belas"], "hari"]
+    },
+    {
+      "id": "H-TS04", "difficulty": "topic_switch", "category": "conversation_followup",
+      "question": "Untuk pelatihan seharga Rp4 juta, siapa yang harus menyetujui?",
+      "history": [{"role": "user", "content": "Siapa yang menyetujui reimbursement Rp2 juta?"}, {"role": "assistant", "content": "Atasan langsung dan Head of Division."}],
+      "expected_rewriting": false, "expected_query_terms": ["pelatihan"],
+      "expected_sources": ["04_SOP_Kinerja_dan_Pengembangan.pdf"],
+      "expected_pages": [{"source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf", "pages": [2, 3], "fact": "Pelatihan di atas Rp2,5 juta: atasan langsung + Head of Division."}],
+      "expected_answer_terms": ["atasan langsung", "Head of Division"]
+    },
+    {
+      "id": "H-MT01", "difficulty": "multi_topic_hard", "category": "multi_topic",
+      "question": "Bandingkan deadline reimbursement dengan pengajuan perjalanan dinas internasional: masing-masing berapa hari dan dihitung dari kapan?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [
+        {"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [1, 3], "fact": "Reimbursement maksimal 30 hari kalender setelah transaksi."},
+        {"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [2, 3], "fact": "Perjalanan internasional minimal 10 hari kerja sebelum keberangkatan."}
+      ],
+      "expected_answer_terms": [["30", "tiga puluh"], "hari kalender", "transaksi", ["10", "sepuluh"], "hari kerja", ["sebelum", "sebelumnya"]],
+      "forbidden_answer_patterns": ["(?:paling lambat|maksimal) (?:7|tujuh) hari kerja setelah (?:tanggal )?transaksi"],
+      "rubric_note": "Batas pengajuan reimbursement bukan 7 hari kerja setelah transaksi; 7 hari kerja adalah pembayaran setelah pengajuan dinyatakan valid. Assert tambahan ini membedakan klaim pembayaran dari tenggat pengajuan, tanpa mengubah fakta gold."
+    },
+    {
+      "id": "H-MT02", "difficulty": "multi_topic_hard", "category": "multi_topic",
+      "question": "Jelaskan jatah cuti tahunan sekaligus batas waktu melapor kalau laptop kantor hilang.",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf", "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_pages": [
+        {"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [1, 3], "fact": "Cuti tahunan 12 hari kerja."},
+        {"source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "pages": [2, 3], "fact": "Pelaporan kehilangan maksimal 1 jam setelah diketahui."}
+      ],
+      "expected_answer_terms": [["12", "dua belas"], "hari kerja", ["1 jam", "satu jam"]]
+    },
+    {
+      "id": "H-MT03", "difficulty": "multi_topic_hard", "category": "multi_topic",
+      "question": "Duit talangan habis ketemu klien bisa diganti sampai kapan, dan jatah libur setahun gue berapa?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_pages": [
+        {"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [1, 3], "fact": "Penggantian biaya bisnis maksimal 30 hari kalender setelah transaksi."},
+        {"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [1, 3], "fact": "Cuti tahunan 12 hari kerja."}
+      ],
+      "expected_answer_terms": [["30", "tiga puluh"], "hari kalender", ["12", "dua belas"], "hari kerja"]
+    },
+    {
+      "id": "H-MT04", "difficulty": "multi_topic_hard", "category": "multi_topic",
+      "question": "Gue mau kerja dari rumah dan ikut training; masing-masing mesti minta izin paling telat kapan?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf", "04_SOP_Kinerja_dan_Pengembangan.pdf"],
+      "expected_pages": [
+        {"source_file": "01_SOP_Cuti_dan_Kehadiran.pdf", "pages": [2, 3], "fact": "Permintaan WFH paling lambat pukul 15.00 hari kerja sebelumnya."},
+        {"source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf", "pages": [2, 3], "fact": "Pengajuan pelatihan minimal 10 hari kerja sebelum pelaksanaan."}
+      ],
+      "expected_answer_terms": [["15.00", "pukul 15"], "hari kerja sebelumnya", ["10", "sepuluh"], "hari kerja"]
+    },
+    {
+      "id": "H-NF01", "difficulty": "plausible_not_found", "category": "not_found",
+      "question": "Berapa rupiah tunjangan internet bulanan untuk WFH?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "H-NF02", "difficulty": "plausible_not_found", "category": "not_found",
+      "question": "Apakah karyawan menerima bonus proyek tiap kuartal, dan berapa nominalnya?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "H-NF03", "difficulty": "plausible_not_found", "category": "not_found",
+      "question": "Berapa plafon cicilan mobil dinas pribadi untuk karyawan?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "H-NF04", "difficulty": "plausible_not_found", "category": "not_found",
+      "question": "Berapa nilai pertanggungan asuransi laptop kantor yang hilang?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "H-ND01", "difficulty": "near_distractor", "category": "single_topic",
+      "question": "Invoice vendor wajib diserahkan berapa hari setelah pekerjaan selesai? Yang saya tanyakan tagihan pemasok, bukan klaim karyawan.",
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_pages": [{"source_file": "06_SOP_Pengadaan_dan_Vendor.pdf", "pages": [1], "fact": "Batas invoice vendor 14 hari, bukan reimbursement 30 hari."}],
+      "expected_answer_terms": [["14", "empat belas"], "hari"]
+    },
+    {
+      "id": "H-ND02", "difficulty": "near_distractor", "category": "single_topic",
+      "question": "Untuk reimbursement, berapa lama Finance memverifikasi kelengkapan sejak pengajuan diterima? Saya bukan menanyakan waktu pembayaran.",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_pages": [{"source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "pages": [2], "fact": "Verifikasi kelengkapan maksimal 3 hari kerja setelah diterima; pembayaran 7 hari adalah fakta berbeda."}],
+      "expected_answer_terms": [["3", "tiga"], "hari kerja"]
+    },
+    {
+      "id": "H-ND03", "difficulty": "near_distractor", "category": "single_topic",
+      "question": "Pengadaan barang senilai Rp7 juta perlu persetujuan siapa?",
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_pages": [{"source_file": "06_SOP_Pengadaan_dan_Vendor.pdf", "pages": [1], "fact": "Pembelian di atas Rp5 juta: Finance Manager, bukan aturan reimbursement/pelatihan."}],
+      "expected_answer_terms": ["Finance Manager"]
+    },
+    {
+      "id": "H-ND04", "difficulty": "near_distractor", "category": "single_topic",
+      "question": "Hadiah vendor Rp750 ribu harus dilaporkan kepada siapa?",
+      "expected_sources": ["05_SOP_Komunikasi_dan_Etika_Kerja.pdf"],
+      "expected_pages": [{"source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf", "pages": [2, 3], "fact": "Hadiah vendor di atas Rp500 ribu wajib dilaporkan kepada HR, bukan Finance Manager."}],
+      "expected_answer_terms": [["HR", "Human Resources"]]
+    }
+  ]
+}

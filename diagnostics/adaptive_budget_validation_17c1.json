@@ -1,0 +1,24 @@
+{
+  "stage": "17C-1",
+  "status": "complete",
+  "automated_tests": {
+    "python": 321,
+    "frontend": 42,
+    "transport": 5,
+    "total": 368,
+    "failed": 0
+  },
+  "official_runs": 1,
+  "official_cases": 55,
+  "baseline_passed": 35,
+  "new_passed": 34,
+  "improved": [],
+  "regressed": [
+    "MT02"
+  ],
+  "generation_or_revision_length_hits": 0,
+  "timeout_count": 0,
+  "all_integrity_checks_passed": true,
+  "report_links_valid": true,
+  "no_post_result_runtime_tuning": true
+}

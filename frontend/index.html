@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#204c3e">
+  <title>Ruang Dokumen — Chat Lokal</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23204c3e'/%3E%3Ctext x='20' y='28' text-anchor='middle' font-size='28' fill='%23fffdf7' font-family='Georgia'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/conversations.js" defer></script>
+  <script src="/static/explainability.js" defer></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/documents.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#question">Langsung ke pertanyaan</a>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <div>
+          <p class="brand-name">Ruang Dokumen</p>
+          <p class="brand-description">Chat dengan dokumen lokal</p>
+        </div>
+      </div>
+      <span class="local-badge" title="Teknologi yang digunakan, bukan indikator status layanan"><span aria-hidden="true"></span>Qwen · Local</span>
+    </header>
+
+    <main class="app-workspace" aria-label="Chat dan referensi dokumen">
+      <aside class="knowledge-area" aria-label="Knowledge base dan administrasi dokumen">
+      <details id="knowledge-panel" class="knowledge-panel" open>
+        <summary class="knowledge-toggle"><span>Referensi dokumen</span><span class="panel-toggle-hint" aria-hidden="true">PDF ↕</span></summary>
+      <section class="document-panel" aria-labelledby="document-title">
+        <div class="document-heading">
+          <h2 id="document-title">Perpustakaan Anda.</h2>
+          <span id="pdf-limit" class="document-note">PDF lokal</span>
+        </div>
+        <p class="library-description">Dokumen yang menjadi dasar setiap jawaban.</p>
+        <details id="document-library" class="document-library" open>
+          <summary>Dokumen tersedia <span id="document-count"></span></summary>
+          <p id="document-list-status" class="document-list-status" role="status"></p>
+          <ul id="document-list" class="document-list"></ul>
+        </details>
+        <details id="document-admin" class="document-admin">
+          <summary>Akses admin dokumen</summary>
+          <p class="document-note">Untuk menambah, mengganti, atau menghapus PDF. Ini akses admin dokumen, bukan login pengguna.</p>
+          <form id="document-admin-form" class="document-admin-form" autocomplete="off">
+            <label for="document-admin-token" class="sr-only">Token admin dokumen</label>
+            <input id="document-admin-token" type="password" autocomplete="off" spellcheck="false" placeholder="Masukkan token admin" aria-describedby="document-admin-status">
+            <button id="document-admin-apply" class="document-action" type="submit">Gunakan token</button>
+            <button id="document-admin-forget" class="document-action" type="button" disabled>Lupakan token</button>
+          </form>
+          <p id="document-admin-status" class="document-note" role="status" aria-live="polite">Belum ada token admin di tab ini.</p>
+        </details>
+        <div class="upload-section">
+        <p class="section-label">TAMBAH REFERENSI</p>
+        <form id="upload-form" class="upload-form">
+          <label for="pdf-file" class="sr-only">Pilih dokumen PDF baru</label>
+          <input id="pdf-file" name="file" type="file" accept=".pdf,application/pdf" aria-describedby="pdf-selection upload-status">
+          <button id="upload-button" class="upload-button" type="submit">Upload PDF</button>
+        </form>
+        <p id="pdf-selection" class="pdf-selection" role="status" aria-live="polite">Pilih PDF untuk ditambahkan.</p>
+        <input id="replace-file" type="file" accept=".pdf,application/pdf" aria-label="Pilih PDF pengganti" hidden>
+        <p id="upload-status" class="upload-status" role="status" aria-live="polite">PDF akan siap ditanyakan setelah proses upload selesai.</p>
+        </div>
+        <dialog id="document-dialog" class="document-dialog" aria-labelledby="document-dialog-title" aria-describedby="document-dialog-description">
+          <h2 id="document-dialog-title"></h2>
+          <p id="document-dialog-description"></p>
+          <div class="document-dialog-actions">
+            <button id="document-dialog-cancel" type="button" class="document-action" autofocus>Batal</button>
+            <button id="document-dialog-confirm" type="button" class="document-action">Hapus</button>
+          </div>
+        </dialog>
+      </section>
+      </details>
+      </aside>
+      <section class="chat-panel" aria-label="Chat dokumen">
+      <div class="panel-heading">
+        <span>RUANG PERCAKAPAN</span>
+        <div class="panel-secondary">
+          <span class="heading-note">Jawaban dengan rujukan dokumen</span>
+          <span id="rag-demo-badge" class="rag-demo-badge" hidden>Demo RAG</span>
+          <button id="rag-process-open" class="rag-process-open" type="button" hidden disabled>Lihat proses RAG</button>
+        </div>
+      </div>
+      <nav class="conversation-navigation" aria-label="Kelola percakapan">
+        <div class="conversation-controls">
+          <button id="new-conversation" class="new-conversation" type="button">+ Percakapan baru</button>
+          <label for="conversation-select" class="sr-only">Percakapan aktif</label>
+          <select id="conversation-select" aria-describedby="conversation-storage-status"></select>
+          <button id="rename-conversation" class="document-action" type="button" aria-label="Ganti nama percakapan aktif">Ganti nama</button>
+          <button id="delete-conversation" class="document-action document-action--delete" type="button" aria-label="Hapus percakapan aktif">Hapus</button>
+        </div>
+        <p id="conversation-storage-status" class="conversation-storage-status" role="status" aria-live="polite"></p>
+      </nav>
+      <div id="conversation" class="conversation">
+        <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+          <span class="welcome-symbol" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><path d="M8 4h11l6 6v18H8V4Z" stroke="currentColor" stroke-width="1.5"/><path d="M19 4v7h6M12 17h9M12 22h6" stroke="currentColor" stroke-width="1.5"/></svg>
+          </span>
+          <p class="eyebrow">DARI DOKUMEN, MENJADI PEMAHAMAN</p>
+          <h1 id="welcome-title">Dokumen Anda,<br>jawaban yang jelas.</h1>
+          <p class="welcome-description">Tanyakan hal yang ingin Anda pahami dari referensi yang tersedia. Baca jawabannya, lalu telusuri sumber PDF-nya.</p>
+          <div class="suggestions" aria-label="Contoh pertanyaan">
+            <button type="button" class="suggestion" data-question="Berapa jatah cuti tahunan?">
+              <span>Hak cuti tahunan</span><span aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="suggestion" data-question="Jelaskan prosedur reimbursement.">
+              <span>Prosedur reimbursement</span><span aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="suggestion" data-question="Apa aturan remote work?">
+              <span>Aturan remote work</span><span aria-hidden="true">↗</span>
+            </button>
+            <button type="button" class="suggestion" data-question="Bandingkan reimbursement dan corporate card.">
+              <span>Reimbursement & corporate card</span><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </section>
+        <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions" aria-label="Percakapan"></div>
+      </div>
+
+      <div class="composer-area">
+        <form id="chat-form" class="composer" novalidate>
+          <label for="question" class="sr-only">Pertanyaan Anda</label>
+          <textarea id="question" name="question" rows="1" maxlength="4000" placeholder="Tanyakan tentang dokumen…" aria-describedby="input-error composer-hint" required></textarea>
+          <button id="send-button" class="send-button" type="submit">
+            <span id="send-label">Kirim</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+        <p id="input-error" class="input-error" role="alert" hidden></p>
+        <p id="composer-hint" class="composer-hint">Enter untuk mengirim <span aria-hidden="true">·</span> Shift + Enter untuk baris baru</p>
+      </div>
+      </section>
+      <dialog id="conversation-dialog" class="document-dialog" aria-labelledby="conversation-dialog-title" aria-describedby="conversation-dialog-description">
+        <form id="conversation-dialog-form" novalidate>
+          <h2 id="conversation-dialog-title"></h2>
+          <p id="conversation-dialog-description"></p>
+          <div id="conversation-rename-fields">
+            <label for="conversation-title-input">Nama percakapan</label>
+            <input id="conversation-title-input" type="text" maxlength="80" autocomplete="off" aria-describedby="conversation-title-error">
+            <p id="conversation-title-error" class="input-error" role="alert" hidden></p>
+          </div>
+          <div class="document-dialog-actions">
+            <button id="conversation-dialog-cancel" class="document-action" type="button">Batal</button>
+            <button id="conversation-dialog-confirm" class="document-action" type="submit">Simpan nama</button>
+          </div>
+        </form>
+      </dialog>
+      <dialog id="rag-process-dialog" class="rag-process-dialog" aria-labelledby="rag-process-title" aria-describedby="rag-process-intro">
+        <header class="rag-dialog-header">
+          <div><p class="eyebrow">DEMO RAG</p><h2 id="rag-process-title">Di balik jawaban.</h2></div>
+          <button id="rag-process-close" class="document-action" type="button">Tutup</button>
+        </header>
+        <div class="rag-dialog-scroll">
+          <p id="rag-process-intro" class="rag-intro">Proses request terakhir pada runtime ini. Detail ditampilkan hanya jika request ID cocok dengan jawaban terakhir dalam percakapan yang dipilih.</p>
+          <p id="rag-process-status" class="rag-panel-status" role="status" aria-live="polite"></p>
+          <div id="rag-process-body"></div>
+          <details id="rag-runtime-details" class="rag-runtime-details">
+            <summary>Runtime · pemeriksaan terpisah</summary>
+            <p class="rag-caption">Snapshot sistem saat pertama diperiksa di tab ini, bukan trace jawaban. Tidak diperbarui otomatis.</p>
+            <div id="rag-runtime-body"></div>
+          </details>
+        </div>
+      </dialog>
+    </main>
+    <footer class="app-footer">Jawaban mengacu pada dokumen. Konteks memakai 3 turn terjawab terakhir dalam percakapan aktif.</footer>
+  </div>
+</body>
+</html>

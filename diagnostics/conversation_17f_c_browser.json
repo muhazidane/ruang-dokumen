@@ -1,0 +1,404 @@
+{
+  "desktop": {
+    "aHistory": [
+      {
+        "role": "user",
+        "content": "Bagaimana cara reimbursement?"
+      },
+      {
+        "role": "assistant",
+        "content": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran."
+      }
+    ],
+    "bHistory": [],
+    "empty": {
+      "welcome": true,
+      "messages": 0
+    },
+    "restored": {
+      "noRequest": true,
+      "question": "Bagaimana cara reimbursement?",
+      "citation": "/documents/file/02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf#page=1"
+    },
+    "rejected": true,
+    "safeTitle": {
+      "text": "<script>window.qaInjected=true</script>",
+      "injected": false,
+      "scriptNodes": 0
+    },
+    "renamed": "Reimbursement kantor",
+    "confirmFirst": {
+      "open": true,
+      "focus": "conversation-dialog-cancel",
+      "count": 2
+    },
+    "cancel": {
+      "count": 2,
+      "focus": "delete-conversation"
+    },
+    "deletion": {
+      "count": 1,
+      "active": "00a1c7ce-0175-4f22-9eeb-ee746e727d10",
+      "selected": "Reimbursement kantor"
+    },
+    "ids": {
+      "a": "00a1c7ce-0175-4f22-9eeb-ee746e727d10",
+      "c": "efeb99ab-855f-49f6-95d4-797aacb3ab56"
+    },
+    "state": {
+      "version": 1,
+      "activeConversationId": "00a1c7ce-0175-4f22-9eeb-ee746e727d10",
+      "conversations": [
+        {
+          "id": "efeb99ab-855f-49f6-95d4-797aacb3ab56",
+          "title": "Berapa hari cuti tahunan?",
+          "createdAt": "2026-10-21T16:57:55.545Z",
+          "updatedAt": "2026-10-21T16:57:55.566Z",
+          "messages": [
+            {
+              "id": "c2914022-38d8-41e7-9c0a-c5eb3dd961bb",
+              "role": "user",
+              "content": "Berapa hari cuti tahunan?"
+            },
+            {
+              "id": "b952b018-2ac3-4bc6-a032-62d188f21f2c",
+              "role": "assistant",
+              "replyTo": "c2914022-38d8-41e7-9c0a-c5eb3dd961bb",
+              "content": "Cuti tahunan diberikan sebanyak 12 hari kerja per tahun.",
+              "sources": [
+                {
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                  "page_number": 1,
+                  "chunk_number": 2,
+                  "excerpt": "Cuti tahunan diberikan sebanyak 12 hari kerja per tahun."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "00a1c7ce-0175-4f22-9eeb-ee746e727d10",
+          "title": "Reimbursement kantor",
+          "createdAt": "2026-10-21T16:57:07.024Z",
+          "updatedAt": "2026-10-21T16:57:55.520Z",
+          "messages": [
+            {
+              "id": "705a4dfc-81c3-4334-8ce3-c756356252b6",
+              "role": "user",
+              "content": "Bagaimana cara reimbursement?"
+            },
+            {
+              "id": "5e461fce-553d-4e08-8201-3865bffa443f",
+              "role": "assistant",
+              "replyTo": "705a4dfc-81c3-4334-8ce3-c756356252b6",
+              "content": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran.",
+              "sources": [
+                {
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "page_number": 1,
+                  "chunk_number": 2,
+                  "excerpt": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran."
+                }
+              ]
+            },
+            {
+              "id": "f68a9ebc-1be5-43f3-a825-b172695679d5",
+              "role": "user",
+              "content": "Kalau batas waktunya?"
+            },
+            {
+              "id": "eabb8ec6-cf77-4003-a975-7b93f2bc473b",
+              "role": "assistant",
+              "replyTo": "f68a9ebc-1be5-43f3-a825-b172695679d5",
+              "content": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran.",
+              "sources": [
+                {
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "page_number": 1,
+                  "chunk_number": 2,
+                  "excerpt": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "requests": [
+      {
+        "question": "Bagaimana cara reimbursement?",
+        "history": []
+      },
+      {
+        "question": "Kalau batas waktunya?",
+        "history": [
+          {
+            "role": "user",
+            "content": "Bagaimana cara reimbursement?"
+          },
+          {
+            "role": "assistant",
+            "content": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran."
+          }
+        ]
+      },
+      {
+        "question": "Berapa hari cuti tahunan?",
+        "history": []
+      },
+      {
+        "question": "Berapa hari cuti tahunan?",
+        "history": []
+      }
+    ]
+  },
+  "responsive": [
+    {
+      "viewport": [
+        1280,
+        720
+      ],
+      "bodyWidth": 1280,
+      "pageHeight": 720,
+      "composer": {
+        "x": 350.8000183105469,
+        "y": 569.6000366210938,
+        "width": 868.4000244140625,
+        "height": 61.60000228881836,
+        "bottom": 631.2000389099121
+      },
+      "navigation": {
+        "x": 322.8000183105469,
+        "y": 134.60000610351562,
+        "width": 924.4000244140625,
+        "height": 83.30000305175781,
+        "bottom": 217.90000915527344
+      },
+      "selector": {
+        "x": 474.3625183105469,
+        "y": 147.60000610351562,
+        "width": 598.7999877929688,
+        "height": 36,
+        "bottom": 183.60000610351562
+      },
+      "knowledgeOpen": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "bodyWidth": 1366,
+      "pageHeight": 768,
+      "composer": {
+        "x": 350.8000183105469,
+        "y": 617.6000366210938,
+        "width": 954.7999877929688,
+        "height": 61.60000228881836,
+        "bottom": 679.2000389099121
+      },
+      "navigation": {
+        "x": 322.8000183105469,
+        "y": 134.60000610351562,
+        "width": 1010.7999877929688,
+        "height": 83.30000305175781,
+        "bottom": 217.90000915527344
+      },
+      "selector": {
+        "x": 474.3625183105469,
+        "y": 147.60000610351562,
+        "width": 685.2000122070312,
+        "height": 36,
+        "bottom": 183.60000610351562
+      },
+      "knowledgeOpen": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "bodyWidth": 1440,
+      "pageHeight": 900,
+      "composer": {
+        "x": 358.8000183105469,
+        "y": 743.6000366210938,
+        "width": 1012.4000244140625,
+        "height": 61.60000228881836,
+        "bottom": 805.2000389099121
+      },
+      "navigation": {
+        "x": 330.8000183105469,
+        "y": 146.60000610351562,
+        "width": 1068.4000244140625,
+        "height": 83.30000305175781,
+        "bottom": 229.90000915527344
+      },
+      "selector": {
+        "x": 482.3625183105469,
+        "y": 159.60000610351562,
+        "width": 742.7999877929688,
+        "height": 36,
+        "bottom": 195.60000610351562
+      },
+      "knowledgeOpen": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "bodyWidth": 768,
+      "pageHeight": 1024,
+      "composer": {
+        "x": 44.79999923706055,
+        "y": 871.6000366210938,
+        "width": 678.4000244140625,
+        "height": 61.60000228881836,
+        "bottom": 933.2000389099121
+      },
+      "navigation": {
+        "x": 16.80000114440918,
+        "y": 182.60000610351562,
+        "width": 734.4000244140625,
+        "height": 83.30000305175781,
+        "bottom": 265.90000915527344
+      },
+      "selector": {
+        "x": 168.3625030517578,
+        "y": 195.60000610351562,
+        "width": 408.8000183105469,
+        "height": 36,
+        "bottom": 231.60000610351562
+      },
+      "knowledgeOpen": false
+    },
+    {
+      "viewport": [
+        900,
+        900
+      ],
+      "bodyWidth": 900,
+      "pageHeight": 900,
+      "composer": {
+        "x": 44.79999923706055,
+        "y": 747.6000366210938,
+        "width": 810.4000244140625,
+        "height": 61.60000228881836,
+        "bottom": 809.2000389099121
+      },
+      "navigation": {
+        "x": 16.80000114440918,
+        "y": 182.60000610351562,
+        "width": 866.4000244140625,
+        "height": 83.30000305175781,
+        "bottom": 265.90000915527344
+      },
+      "selector": {
+        "x": 168.3625030517578,
+        "y": 195.60000610351562,
+        "width": 540.7999877929688,
+        "height": 36,
+        "bottom": 231.60000610351562
+      },
+      "knowledgeOpen": false
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "bodyWidth": 375,
+      "pageHeight": 812,
+      "composer": {
+        "x": 22.80000114440918,
+        "y": 660.6000366210938,
+        "width": 329.6000061035156,
+        "height": 61.60000228881836,
+        "bottom": 722.2000389099121
+      },
+      "navigation": {
+        "x": 10.800000190734863,
+        "y": 155,
+        "width": 353.6000061035156,
+        "height": 122.20000457763672,
+        "bottom": 277.2000045776367
+      },
+      "selector": {
+        "x": 26.80000114440918,
+        "y": 166,
+        "width": 321.6000061035156,
+        "height": 36.400001525878906,
+        "bottom": 202.4000015258789
+      },
+      "knowledgeOpen": false
+    }
+  ],
+  "mobileDialog": {
+    "title": "Cuti & kehadiran karyawan",
+    "dialog": {
+      "x": 19,
+      "y": 289.45001220703125,
+      "width": 337.20001220703125,
+      "height": 233.10000610351562,
+      "bottom": 522.5500183105469
+    },
+    "focus": "conversation-dialog-cancel",
+    "viewport": [
+      375,
+      812
+    ],
+    "documentWidth": 375
+  },
+  "mobilePanel": {
+    "pageHeight": 812,
+    "viewport": 812,
+    "documents": {
+      "y": 108.20000457763672,
+      "height": 243.60000610351562,
+      "bottom": 351.80001068115234
+    },
+    "chat": {
+      "y": 352.6000061035156,
+      "height": 406.6000061035156,
+      "bottom": 759.2000122070312
+    },
+    "conversation": {
+      "y": 520.7999877929688,
+      "height": 126,
+      "bottom": 646.7999877929688
+    },
+    "composer": {
+      "y": 660.6000366210938,
+      "height": 61.60000228881836,
+      "bottom": 722.2000389099121
+    },
+    "footer": {
+      "y": 772,
+      "height": 30,
+      "bottom": 802
+    }
+  },
+  "corrupt": {
+    "status": "Riwayat browser tidak dapat dibaca. Data lama tidak ditimpa; percakapan sesi ini hanya tersimpan di tab ini.",
+    "warning": "true",
+    "storageNotOverwritten": true,
+    "hasAnswer": true,
+    "sendEnabled": true
+  },
+  "quota": {
+    "warning": "Penyimpanan browser tidak tersedia. Percakapan baru/perubahan hanya tersimpan selama tab ini terbuka.",
+    "lastSavedStatePreserved": true,
+    "answerRendered": true,
+    "controlsEnabled": true
+  },
+  "abandon": {
+    "loading": false,
+    "sendEnabled": true,
+    "newChatEnabled": true,
+    "lastMessage": "Pertanyaan yang ditinggalkan saat reload",
+    "storedTemporaryState": false
+  },
+  "fixtureOnly": true,
+  "noInference": true
+}

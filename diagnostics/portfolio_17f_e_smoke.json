@@ -1,0 +1,31 @@
+{
+  "mode": "OFFLINE_MOCK_ONLY",
+  "python_smoke": {
+    "checks": 8,
+    "failures": 0,
+    "errors": 0
+  },
+  "javascript_syntax": [
+    {
+      "file": "frontend/app.js",
+      "exit_code": 0
+    },
+    {
+      "file": "frontend/conversations.js",
+      "exit_code": 0
+    },
+    {
+      "file": "frontend/documents.js",
+      "exit_code": 0
+    },
+    {
+      "file": "frontend/explainability.js",
+      "exit_code": 0
+    }
+  ],
+  "frontend_existing_fixture_exit": 0,
+  "live_ai_calls": 0,
+  "benchmarks": 0,
+  "active_chroma_opened": false,
+  "note": "Existing 554 regression receipt remains separate; no new model quality measurement."
+}

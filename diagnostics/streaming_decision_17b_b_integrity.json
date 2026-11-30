@@ -1,0 +1,31 @@
+{
+  "stage": "17B-B",
+  "checked_at": "2026-10-21T07:04:23.625Z",
+  "preexisting_files_checked": 227,
+  "changed_files": [],
+  "unexpected_files": [],
+  "active_database_files_checked": 5,
+  "pdf_files_checked": 10,
+  "active_pdf_hashes_match_historical_manifest": true,
+  "checks": {
+    "all_preexisting_files_unchanged": true,
+    "backend_and_frontend_unchanged": true,
+    "tests_unchanged": true,
+    "historical_artifacts_unchanged": true,
+    "active_database_bytes_unchanged": true,
+    "backups_unchanged": true,
+    "prompts_models_and_pipeline_unchanged": true
+  },
+  "current_stage_outputs": [
+    "diagnostics/streaming_decision_17b_b_preflight.json",
+    "diagnostics/streaming_decision_17b_b_stats.json",
+    "diagnostics/streaming_decision_17b_b_integrity.json",
+    "STREAMING_DECISION_AUDIT_17B_B.md"
+  ],
+  "model_calls_in_audit": 0,
+  "benchmarks_run": 0,
+  "database_client_opened": false,
+  "tests_run_in_this_diagnostic": false,
+  "report_sha256": "96a34381ba12f0a42665403f7ba7836c407c57572417689b5e119e24e99d5749",
+  "stats_sha256": "fc7ceeb1e105d8c79cdd3e20d8e243f75fbb0d542d87dbf1640ce5fd9a6ff371"
+}

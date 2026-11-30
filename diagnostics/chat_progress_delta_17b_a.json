@@ -1,0 +1,12 @@
+{
+  "files": {
+    "frontend\\app.js": {
+      "before": "ce8301093cb14b59b696d0d344752857ad1238f5753ce5bf4597da7c01ea6969",
+      "after": "c8a4f177f6948633aa561e5722e2337f613a4ad392cc95cac636be46e23edd18"
+    },
+    "frontend\\style.css": {
+      "before": "e35f619355c36fe33cd9b8abf7909497bf474f20ee9cb9730963b09e149a5e45",
+      "after": "3fa62ad8f501c155559bdf3d62e6023149cd5af7cbfba29cdf6658099b36d321"
+    }
+  }
+}

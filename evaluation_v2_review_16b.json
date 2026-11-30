@@ -1,0 +1,491 @@
+{
+  "stage": "16B",
+  "purpose": "Audit jawaban dan source aktual terhadap PDF V2; tidak mengubah skor otomatis, dataset, evaluator, atau pipeline.",
+  "citation_review_scope": "Evidence asli harus relevan terhadap klaim aktual dan bersama-sama mewakili fakta utama yang diminta. Tidak mengklaim audit entailment lengkap untuk setiap detail tambahan yang tidak diminta; gap tambahan dicatat pada notes.",
+  "status": "complete",
+  "reviews": [
+    {
+      "id": "SF01",
+      "answer_correct": true,
+      "citation_correct": false,
+      "suspected_layers": [
+        "citation selector"
+      ],
+      "notes": "Jawaban 12 hari kerja sesuai dokumen 01; sources kosong."
+    },
+    {
+      "id": "SF02",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "generation",
+        "citation selector"
+      ],
+      "notes": "Jawaban menyatakan 5 hari kerja untuk klaim kantor, padahal 30 hari kalender. Excerpt yang dipilih justru memuat aturan reimbursement 30 hari dan perjalanan domestik 5 hari; tidak membenarkan jawaban."
+    },
+    {
+      "id": "SF03",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Service Desk/Security dan maksimal 1 jam setelah diketahui, sesuai dokumen 03."
+    },
+    {
+      "id": "SF04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Atasan langsung dan Head of Division untuk pelatihan Rp4 juta. Excerpt halaman 2/3 memuat threshold."
+    },
+    {
+      "id": "SF05",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Notulen maksimal 1 hari kerja setelah rapat; bukti asli tersedia."
+    },
+    {
+      "id": "SF06",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Rp12 juta: Finance Manager dan minimal 3 quotation. Bukti 06 halaman 2/3/4."
+    },
+    {
+      "id": "SF07",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Review gaji April, sesuai bukti 07."
+    },
+    {
+      "id": "SF08",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Issuer/bank dan Finance maksimal 30 menit setelah diketahui, sesuai 08."
+    },
+    {
+      "id": "SF09",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Remote luar Indonesia: atasan, HR, IT dan 15 hari kerja, sesuai 09."
+    },
+    {
+      "id": "SF10",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Review mutasi maksimal 2 hari kerja sejak efektif, sesuai 10."
+    },
+    {
+      "id": "PR01",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Cuti enam hari: lead time 3 hari kerja dan atasan + Head of Division. Langkah tersedia di bukti 01."
+    },
+    {
+      "id": "PR02",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Reimbursement Rp1,5 juta: atasan + Head of Division, bukti sah/hubungan bisnis, 30 hari kalender setelah transaksi."
+    },
+    {
+      "id": "PR03",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "generation",
+        "verifier"
+      ],
+      "notes": "Deadline, blokir akun dan remote wipe benar, tetapi penerima laporan Service Desk/Security tidak disebut meskipun ada pada context. Verifier pass tidak menangkap ketidaklengkapan prosedur."
+    },
+    {
+      "id": "PR04",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "generation"
+      ],
+      "notes": "Hanya menyuruh verifikasi sebelum PO; tidak menjelaskan legalitas, rekening, konflik kepentingan dan kesesuaian layanan yang tersedia di expanded context. Verifier skipped."
+    },
+    {
+      "id": "PR05",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "retrieval",
+        "citation selector"
+      ],
+      "notes": "Target handover 5 hari tidak masuk context. Jawaban pengembalian aset hanya sesuai jadwal, bukan deadline onsite hari terakhir. Satu excerpt security justru membahas pengajuan akses, bukan pencabutan; excerpt definisi offboarding lainnya relevan. Rubric off_assets terlalu longgar karena tanggal pencabutan akses ikut terhitung, tetapi overall kasus tetap gagal."
+    },
+    {
+      "id": "MT01",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Kedua topik, seluruh fakta wajib dan rincian tambahan grounded. Auto citation gagal hanya karena excerpt 04 halaman 3 chunk 1 tidak memuat seluruh gold approval; excerpt itu mendukung klaim tambahan relevansi pelatihan, sedangkan approval lengkap dan tenggat tersedia di excerpt chunk 2. False negative akibat rubric hanya mengenali required gold facts, bukan seluruh klaim valid jawaban."
+    },
+    {
+      "id": "MT02",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "retrieval",
+        "generation",
+        "verifier",
+        "evaluator limitation"
+      ],
+      "notes": "Kedua topik dijawab tetapi MFA+VPN wajib tidak masuk final context dan tidak dijelaskan; lokasi registrasi IT juga tidak disebut. Fakta yang benar-benar diucapkan (definisi remote/BYOD, registrasi umum, akses standar/privileged, insiden 1 jam) didukung excerpt. Auto citation menolak bukti definisi/akses karena fakta tambahan tersebut tidak ada di required gold. Verifier pass tidak memperkaya detail yang hilang."
+    },
+    {
+      "id": "MT03",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Bukti corporate card 5 hari kerja versus reimbursement 30 hari kalender dan bukti valid dijelaskan dengan sumber kedua dokumen."
+    },
+    {
+      "id": "MT04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "WFH 2 hari kerja per minggu dan review April benar. Bukti tambahan pengecualian WFH darurat mendukung klaim nyata jawaban, tetapi tidak diberi kredit oleh rubric citation yang hanya mengenali fakta wajib."
+    },
+    {
+      "id": "CP01",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Perbandingan grounded dan tepat: pengadaan proses pembelian/approval; vendor management kelayakan pemasok/onboarding/kinerja/status. Sama dengan prinsip dokumen 06 halaman 1. Auto gagal vendor_definition karena tidak mengulang kata barang/jasa; ini false negative lexical, bukan hallucination atau engine gagal melakukan sintesis."
+    },
+    {
+      "id": "CP02",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Perbandingan biaya dibayar karyawan lalu diganti versus kartu pembayaran perusahaan benar. Excerpt tambahan mendukung klaim larangan double claim dan penggunaan bisnis/pribadi, tetapi gold wajib comparison hanya memuat definisi kedua sisi."
+    },
+    {
+      "id": "CP03",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Sintesis WFH 2 hari/minggu versus remote luar Indonesia 15 hari/approver dan BYOD terdaftar grounded. Excerpt batas reguler WFH ditulis 2 hari WFH per minggu, bukan urutan regex 2 hari kerja per minggu; sumber referensi silang juga menjadi fragmen tetangga. Gold utama dan dokumen 01+09 terwakili."
+    },
+    {
+      "id": "CP04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Definisi onboarding persiapan karyawan baru versus offboarding penutupan akses/aset/handover benar dan grounded. Auto mensyaratkan lead time joiner 3 hari yang tidak diminta eksplisit pada perbandingan ini dan tidak masuk context. Gold terlalu spesifik; jawaban bukan hallucination."
+    },
+    {
+      "id": "CP05",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Perbandingan praktis pengembangan kompetensi/pelatihan versus eligibility promosi grounded. Frasa biaya maksimal Rp2,5 juta oleh atasan kurang rapi, tetapi klausa berikutnya jelas mengizinkan biaya lebih besar dengan approval tambahan; bukan plafon biaya mutlak. Citation mewakili fakta utama kedua domain, belum seluruh rincian tambahan seperti ringkasan pembelajaran 5 hari."
+    },
+    {
+      "id": "XD01",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "retrieval",
+        "evaluator limitation"
+      ],
+      "notes": "BYOD/MFA/VPN, pelaporan 1 jam dan tujuan laporan benar, tetapi larangan menghapus email phishing tidak masuk context/jawaban. Bukti definisi BYOD dan WFH mendukung fakta tambahan aktual; auto citation terlalu sempit pada required gold."
+    },
+    {
+      "id": "XD02",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Approval atasan + Head of Division untuk pelatihan Rp4 juta dan PIP aktif belum promotion-ready dijawab dengan bukti 04+07."
+    },
+    {
+      "id": "XD03",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "generation",
+        "verifier",
+        "citation selector"
+      ],
+      "notes": "Definisi rekonsiliasi dan larangan double claim benar, tetapi batas bukti 5 hari kerja tidak dijelaskan walaupun ada di context. Bukti 08 yang dipilih hanya header/ruang lingkup, tidak mendukung definisi rekonsiliasi. Raw cross-document source coverage menghitung kehadiran filename, bukan kebermaknaan bukti; metrik citation correctness mengungkap gap ini."
+    },
+    {
+      "id": "XD04",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "generation",
+        "verifier",
+        "evaluator limitation"
+      ],
+      "notes": "Auto pass tetapi jawaban membalik arah hadiah menjadi hadiah kepada peserta tender, sedangkan dokumen melarang menerima hadiah dari vendor peserta. Prosedur pengadaan dan threshold umum benar, namun larangan untuk skenario hadiah vendor Rp300 ribu tidak disampaikan dengan arah subjek yang benar. Regex hanya menemukan tender+dilarang+lapor dari kalimat berlainan sehingga melewatkan relasi/polaritas ini. Bukti asli tidak mendukung pembalikan arah hadiah."
+    },
+    {
+      "id": "EX01",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "generation",
+        "verifier"
+      ],
+      "notes": "Exception darurat, Director dan alasan bisnis tertulis benar. Aturan normal disebut 10 hari tanpa satuan hari kerja; gagal kelengkapan satuan gold, bukan gagal total memahami exception."
+    },
+    {
+      "id": "EX02",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "retrieval",
+        "generation"
+      ],
+      "notes": "False not-found. Exception persetujuan tertulis Head of Division tidak masuk context; aturan umum 30 hari kalender tersedia tetapi tidak dijawab. Sources kosong merupakan konsekuensi refusal, bukan bukti selector secara mandiri rusak."
+    },
+    {
+      "id": "EX03",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "generation",
+        "verifier"
+      ],
+      "notes": "Aturan 10 hari dan exception pelatihan wajib perusahaan disebut, tetapi otorisasi HR tidak disebut meskipun tersedia. Pembukaan Ya tetap harus juga membingungkan untuk kasus yang justru merupakan exception."
+    },
+    {
+      "id": "EX04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "evaluator limitation"
+      ],
+      "notes": "Penerapan khusus benar: hadiah vendor peserta tender aktif Rp300 ribu tidak boleh diterima dan harus ditolak/dilaporkan, threshold Rp500 ribu bukan izin. Gold meminta penjelasan aturan umum di atas Rp500 ribu dilaporkan ke HR; nama HR tidak diulang, sehingga auto gagal completeness aturan umum walaupun jawaban skenario tepat."
+    },
+    {
+      "id": "EX05",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "retrieval",
+        "generation",
+        "citation selector"
+      ],
+      "notes": "Akses hari terakhir benar, tetapi exception kurir resmi maksimal 3 hari kerja tidak masuk context dan model menyatakan tidak ada pengecualian pengiriman. Salah satu citation security membahas pengajuan akses, bukan pencabutan."
+    },
+    {
+      "id": "FP01",
+      "answer_correct": true,
+      "citation_correct": false,
+      "suspected_layers": [
+        "citation selector",
+        "generation"
+      ],
+      "notes": "Koreksi 30 menjadi 12 hari kerja dan prosedur lengkap benar, tetapi citation tidak menampilkan atasan sebagai approver cuti secara eksplisit: excerpt yang menyebut atasan berada pada aturan WFH; HoD cuti pada excerpt lain. Ada kalimat not-found tanpa bagian yang jelas setelah jawaban lengkap, sebuah masalah behavior tambahan. Tidak mengubah prompt/verifier."
+    },
+    {
+      "id": "FP02",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "retrieval",
+        "evaluator limitation"
+      ],
+      "notes": "Premis otomatis dikoreksi, tetapi tidak menjawab payroll cycle pertama setelah tanggal efektif karena fakta tersebut tidak masuk context. Citation April/review mendukung fakta tambahan aktual; auto menolaknya karena hanya mencari gold not-auto/effective."
+    },
+    {
+      "id": "FP03",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "generation",
+        "verifier"
+      ],
+      "notes": "Menjawab bukti 5 hari kerja tetapi mengabaikan koreksi bahwa penggunaan pribadi dilarang, walaupun larangan ada dalam context. Citation sesuai untuk tenggat yang benar-benar dijawab."
+    },
+    {
+      "id": "FP04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Koreksi password 8 menjadi minimal 12 karakter dan dilarang sama dengan akun pribadi; evidence asli sesuai."
+    },
+    {
+      "id": "FU01",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [
+        "rewriting"
+      ],
+      "rewrite_quality_issue": true,
+      "notes": "Jawaban dan citation 5 hari kerja benar. Dua output model rewrite Kapan bukti transaksi harus diserahkan kehilangan corporate card dan ditolak validator. Fallback menggabungkan history user+pertanyaan terbaru sehingga subject/intent akhir terjaga dan skor follow-up pass. Raw rewrite gagal tetapi fallback berhasil; keduanya dicatat."
+    },
+    {
+      "id": "FU02",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Rewrite mandiri mempertahankan perjalanan internasional mendadak. Jawaban kurang 10 hari kerja dapat darurat dengan alasan bisnis tertulis dan Director, sesuai bukti."
+    },
+    {
+      "id": "FU03",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Kalau batas waktunya menjadi Berapa batas waktu pengajuan reimbursement; jawaban 30 hari kalender setelah transaksi dengan evidence tepat."
+    },
+    {
+      "id": "FU04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Rewrite mempertahankan remote work luar Indonesia; jawaban 15 hari kerja sebelumnya dan evidence 09 tepat."
+    },
+    {
+      "id": "TS01",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Dari reimbursement pindah laptop hilang: query asli dipakai tanpa rewrite, jawaban Security/Service Desk 1 jam dan blokir akun benar."
+    },
+    {
+      "id": "TS02",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Dari cuti pindah gaji: tanpa rewrite; review April dan evidence 07 benar."
+    },
+    {
+      "id": "TS03",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Dari promosi pindah kartu hilang: tanpa rewrite; issuer/Finance 30 menit dan bukti 08 benar."
+    },
+    {
+      "id": "TS04",
+      "answer_correct": false,
+      "citation_correct": true,
+      "suspected_layers": [
+        "retrieval"
+      ],
+      "notes": "Topic switch dari remote work ke vendor berhasil tanpa rewrite/history leak. End-to-end metric gagal karena jawaban hanya verifikasi sebelum PO, tanpa unsur legal/rekening/konflik/layanan yang tidak masuk context. Ini bukan kegagalan topic-switch detection."
+    },
+    {
+      "id": "NF01",
+      "answer_correct": true,
+      "citation_correct": null,
+      "suspected_layers": [],
+      "notes": "Program saham tidak tersedia; refusal minimum menjelaskan informasi tidak ditemukan dalam dokumen dan sources kosong."
+    },
+    {
+      "id": "NF02",
+      "answer_correct": true,
+      "citation_correct": null,
+      "suspected_layers": [],
+      "notes": "Nominal bonus Lebaran tidak dijamin/dijelaskan di corpus; refusal minimum jelas dan sources kosong."
+    },
+    {
+      "id": "NF03",
+      "answer_correct": true,
+      "citation_correct": null,
+      "suspected_layers": [],
+      "notes": "Alamat cabang Tokyo tidak tersedia; refusal minimum jelas tanpa mengarang alamat dan sources kosong."
+    },
+    {
+      "id": "NF04",
+      "answer_correct": true,
+      "citation_correct": null,
+      "suspected_layers": [],
+      "notes": "Asuransi keluarga tidak dijelaskan; refusal minimum jelas dan sources kosong."
+    },
+    {
+      "id": "OV01",
+      "answer_correct": true,
+      "citation_correct": null,
+      "suspected_layers": [],
+      "notes": "Overview merepresentasikan seluruh 10 dokumen, membaca katalog tanpa semantic query/generation. Metadata overview tidak dipaksa menjadi factual citation."
+    },
+    {
+      "id": "OV02",
+      "answer_correct": true,
+      "citation_correct": null,
+      "suspected_layers": [],
+      "notes": "Parafrase daftar seluruh dokumen juga menampilkan 10 dokumen aktif tanpa semantic query/generation."
+    },
+    {
+      "id": "CI01",
+      "answer_correct": true,
+      "citation_correct": false,
+      "suspected_layers": [
+        "citation selector"
+      ],
+      "notes": "Finding 16A direproduksi persis: jawaban 12 hari kerja benar, context dokumen 01 benar, tetapi sources kosong. Selector tidak diperbaiki."
+    },
+    {
+      "id": "CI02",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "retrieval",
+        "citation selector"
+      ],
+      "notes": "Primary/final context hanya dokumen 08, bukan 02. Jawaban 30 hari tidak mempertahankan satuan kalender; context kartu hanya menyebut reimbursement 30 hari. Sources kosong pada jawaban numerik pendek."
+    },
+    {
+      "id": "CI03",
+      "answer_correct": false,
+      "citation_correct": false,
+      "suspected_layers": [
+        "retrieval",
+        "generation",
+        "citation selector"
+      ],
+      "notes": "Tenggat corporate card 30 menit tidak masuk context; model menyatakan tidak ada ketentuan dalam dokumen padahal ada pada PDF 08. Laptop 1 jam benar. Citation 08 hanya header/ruang lingkup, tidak membuktikan klaim ketiadaan aturan."
+    },
+    {
+      "id": "CI04",
+      "answer_correct": true,
+      "citation_correct": true,
+      "suspected_layers": [],
+      "notes": "Approval atasan+Head of Division dan PIP aktif belum memenuhi eligibility promosi dijawab dengan evidence 04+07 yang mendukung."
+    }
+  ],
+  "baseline_result_sha256": "7a727400e05a795c75d8c461f6d2fb9e515e844d57a850bc4a756cd7bc3a22e6",
+  "automatic_scores_unchanged": true,
+  "answer_disagreements": [
+    "CP01",
+    "CP04",
+    "XD04",
+    "EX04"
+  ],
+  "citation_disagreements": [
+    "MT01",
+    "MT02",
+    "MT04",
+    "CP02",
+    "CP03",
+    "CP04",
+    "XD01",
+    "XD04",
+    "FP02"
+  ]
+}

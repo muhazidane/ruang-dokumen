@@ -1,0 +1,13 @@
+{
+  "reason": "Authorized safe HTTP dependency failures and loading recovery; RAG pipeline unchanged",
+  "files": {
+    "api.py": {
+      "before": "6a10202b61e0b2885b82d811b855a4e6ad8518b727b6391ef8b8f8c23776e9c2",
+      "after": "c20d818f30357befbdbeb167356c3067aa6d33d504fc23711b934b172071a107"
+    },
+    "frontend\\app.js": {
+      "before": "dceb61825c2a6fd32b5b205063567aa8e42bd9148707fb95b4c71e5dc46fea99",
+      "after": "ce8301093cb14b59b696d0d344752857ad1238f5753ce5bf4597da7c01ea6969"
+    }
+  }
+}

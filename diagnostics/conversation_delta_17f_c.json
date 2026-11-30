@@ -1,0 +1,22 @@
+{
+  "stage": "17F-C",
+  "scope": "browser-local conversations only; backend/RAG unchanged",
+  "files": {
+    "frontend\\index.html": {
+      "before": "bc998380c8632ed524e769389773f948cbd75e16fb173e47bd8e9dd06589459a",
+      "after": "291f0113290c257148227b12894cce028538eceea9eec608f82610228cf8d19a"
+    },
+    "frontend\\style.css": {
+      "before": "f37d84f8449a6706616230d108da5d082fca08c622740c53173620e791c997ae",
+      "after": "e279faf408e4106eb7a35fde05a841c36b5f88a03ccf330a2c8d847102649a73"
+    },
+    "frontend\\app.js": {
+      "before": "44a6de75472ade1aba495d650e3ddd2921c9af3565d6bd6d60743daac83bf505",
+      "after": "ed7c60f36421d2aba06a7cc659fa412b29a68f740846d5d81c73a0861423f68a"
+    },
+    "frontend\\conversations.js": {
+      "before": null,
+      "after": "25f9cbf207d00438d29e706cef3dec75dc1f9231e7d387d5629afe70825821c2"
+    }
+  }
+}

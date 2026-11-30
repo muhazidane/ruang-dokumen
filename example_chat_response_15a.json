@@ -1,0 +1,12 @@
+{
+  "answer": "Maksimal 30 hari kalender setelah transaksi.",
+  "sources": [
+    {
+      "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+      "page_number": 3,
+      "chunk_number": 1,
+      "excerpt": "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG\nHalaman 3\n4. Ringkasan Ketentuan\nTopik\nKetentuan Ringkas\nBatas reimbursement\nMaksimal 30 hari kalender setelah transaksi.\nBukti transaksi\nWajib dilampirkan dan harus dapat diverifikasi.\nTransaksi > Rp1 juta\nButuh atasan langsung + Head of",
+      "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1"
+    }
+  ]
+}

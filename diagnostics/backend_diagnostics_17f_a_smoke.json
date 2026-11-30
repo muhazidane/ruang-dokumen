@@ -1,0 +1,88 @@
+{
+  "mode": "MOCKED_IN_PROCESS_HTTP",
+  "live_ai_calls": 0,
+  "active_db_opened": false,
+  "note": "Token counts/answers are synthetic fixtures; timings are not model latency or a quality benchmark.",
+  "chat_status": 200,
+  "trace": {
+    "request_id": "418dda4632cb48acb9d922bb2817a8d2",
+    "status": "completed",
+    "query_chars": 25,
+    "rewrite": {
+      "used": false,
+      "attempts": 0,
+      "fallback_used": false
+    },
+    "route": {
+      "query_type": "single_topic",
+      "topics": [
+        "cuti"
+      ],
+      "topic_count": 1,
+      "subquery_count": 1
+    },
+    "retrieval": {
+      "primary_chunks": 1
+    },
+    "context": {
+      "chunks": 1,
+      "source_count": 1
+    },
+    "generation": {
+      "status": "completed",
+      "model": "qwen3:4b-instruct",
+      "budget": 384,
+      "eval_count": 12,
+      "prompt_eval_count": 123,
+      "done_reason": "stop"
+    },
+    "verification": {
+      "status": "skipped",
+      "required": false,
+      "revision_used": false
+    },
+    "revision": {
+      "status": "not_run"
+    },
+    "evidence": {
+      "status": "selected",
+      "candidates": 1,
+      "selected": 1,
+      "fallback_used": false
+    },
+    "model_calls": [
+      {
+        "phase": "generation",
+        "model": "qwen3:4b-instruct",
+        "budget": 384,
+        "eval_count": 12,
+        "prompt_eval_count": 123,
+        "done_reason": "stop"
+      },
+      {
+        "phase": "evidence",
+        "model": "qwen3:4b-instruct",
+        "budget": 256,
+        "eval_count": 12,
+        "prompt_eval_count": 123,
+        "done_reason": "stop"
+      }
+    ],
+    "timing_ms": {
+      "storage": 0.053,
+      "query_preparation": 0.014,
+      "routing": 2.75,
+      "retrieval": 0.032,
+      "context": 0.093,
+      "context_preparation": 0.004,
+      "generation": 0.514,
+      "quality_control": 0.018,
+      "evidence_request": 0.289,
+      "evidence": 0.88,
+      "finalization": 0.067,
+      "total": 11.709
+    },
+    "errors": [],
+    "http_status": 200
+  }
+}

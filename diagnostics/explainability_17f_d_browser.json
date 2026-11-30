@@ -1,0 +1,255 @@
+{
+  "fixtureOnly": true,
+  "liveInference": false,
+  "initial": {
+    "before": {
+      "diagnosticRequests": 0,
+      "entryVisible": true,
+      "entryEnabled": true
+    },
+    "status": "Request ID cocok dengan jawaban terakhir pada percakapan yang dipilih.",
+    "stages": [
+      "RewriteDilewati",
+      "RoutingSelesai",
+      "RetrievalSelesai",
+      "ContextSelesai",
+      "GenerationSelesai",
+      "VerificationPass",
+      "EvidenceSelesai",
+      "AnswerRespons selesai"
+    ],
+    "requestCount": [
+      {
+        "url": "/chat",
+        "method": "POST"
+      },
+      {
+        "url": "/diagnostics/runtime",
+        "method": "GET"
+      },
+      {
+        "url": "/diagnostics/last-chat",
+        "method": "GET"
+      }
+    ],
+    "storageContainsTrace": false,
+    "runtimeCollapsed": true
+  },
+  "runtime": {
+    "runtime": "\n            Runtime · pemeriksaan terpisah\n            Snapshot sistem saat pertama diperiksa di tab ini, bukan trace jawaban. Tidak diperbarui otomatis.\n            Model generationqwen3:4b-instructModel embeddingqwen3-embedding:0.6bOllama terjangkauYaModel wajib terkonfirmasiYaChroma teraksesYaDokumen aktif10Vector records80Dimensi embedding1024Chat bersamaan maksimum1Budget SIMPLE384Budget MEDIUM768Budget COMPLEX1024\n          ",
+    "headerVisible": true
+  },
+  "conversations": {
+    "a": "6fea18e5-3129-48ee-8faa-be4aab75f0ac",
+    "b": "99b7b5c2-f99c-4188-af9c-39c1f92f9a8d",
+    "bMatch": true,
+    "mismatch": {
+      "status": "Detail proses untuk jawaban ini tidak tersedia. Trace terakhir pada runtime ini milik request lain.",
+      "renderedTraceSections": 0,
+      "bTraceShown": false
+    },
+    "focusAfterClose": "rag-process-open",
+    "diagnosticRequests": [
+      {
+        "url": "/diagnostics/runtime",
+        "method": "GET"
+      },
+      {
+        "url": "/diagnostics/last-chat",
+        "method": "GET"
+      },
+      {
+        "url": "/diagnostics/last-chat",
+        "method": "GET"
+      },
+      {
+        "url": "/diagnostics/last-chat",
+        "method": "GET"
+      }
+    ],
+    "state": {
+      "version": 1,
+      "activeConversationId": "6fea18e5-3129-48ee-8faa-be4aab75f0ac",
+      "conversations": [
+        {
+          "id": "99b7b5c2-f99c-4188-af9c-39c1f92f9a8d",
+          "title": "Bagaimana cara reimbursement?",
+          "createdAt": "2026-10-22T01:05:08.774Z",
+          "updatedAt": "2026-10-22T01:05:08.794Z",
+          "messages": [
+            {
+              "id": "9cb99d88-b554-4f60-afeb-94e00a4b80f8",
+              "role": "user",
+              "content": "Bagaimana cara reimbursement?"
+            },
+            {
+              "id": "d9cd0c77-5532-4f11-9b75-59db5ef30a68",
+              "role": "assistant",
+              "replyTo": "9cb99d88-b554-4f60-afeb-94e00a4b80f8",
+              "content": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran.",
+              "sources": [
+                {
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "page_number": 1,
+                  "chunk_number": 2,
+                  "excerpt": "Pengajuan reimbursement dilakukan maksimal 30 hari kalender setelah tanggal pengeluaran."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6fea18e5-3129-48ee-8faa-be4aab75f0ac",
+          "title": "Berapa hari cuti tahunan?",
+          "createdAt": "2026-10-22T01:03:31.349Z",
+          "updatedAt": "2026-10-22T01:04:03.311Z",
+          "messages": [
+            {
+              "id": "d120a86f-e72f-41f9-86ec-cb83858525d9",
+              "role": "user",
+              "content": "Berapa hari cuti tahunan?"
+            },
+            {
+              "id": "80d81e55-a364-45d0-9b7b-ff114ddb69c6",
+              "role": "assistant",
+              "replyTo": "d120a86f-e72f-41f9-86ec-cb83858525d9",
+              "content": "Cuti tahunan diberikan sebanyak 12 hari kerja per tahun.",
+              "sources": [
+                {
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                  "page_number": 1,
+                  "chunk_number": 2,
+                  "excerpt": "Cuti tahunan diberikan sebanyak 12 hari kerja per tahun."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "variants": [
+    {
+      "variant": "revise",
+      "stages": [
+        "RewriteDilewati",
+        "RoutingSelesai",
+        "RetrievalSelesai",
+        "ContextSelesai",
+        "GenerationSelesai",
+        "VerificationMeminta revisi",
+        "RevisionSelesai",
+        "EvidenceSelesai",
+        "AnswerRespons selesai"
+      ],
+      "text": "Request terakhir yang cocokTrace ini berasal dari backend, bukan rekonstruksi dari isi percakapan.Request ID00000000000000000000000000000003Total backend14,6 sStatus responsSelesaiAlur RAGStatus menunjukkan apa yang tercatat, termasuk tahap yang dilewati.RewriteDilewatiRoutingSelesaiRetrievalSelesaiContextSelesaiGenerationSelesaiVerificationMeminta revisiRevisionSelesaiEvidenceSelesaiAnswerRespons selesaiRoutingRewrite membuat pertanyaan mandiri bila context percakapan diperlukan.Query typesingle_topicTopikcutiSubquery1Rewrite digunakanTidakRetrieval & contextRetrieval mencari bagian relevan; expansion dapat menambahkan bagian pada halaman yang sama.Primary chunks3Context chunks tercatat7Dokumen dalam context1Filename, halaman, chunk ID, dan distance tidak disimpan pada trace backend ini. Sumber jawaban tetap tersedia pada citation.GenerationBudget adalah batas maksimum, bukan token yang digunakan. Actual berasal dari eval_count backend.Modelqwen3:4b-instructConfigured budget384Actual output awal (token)83Done reasonstopDurasi generation awal6,32 sVerificationVerifier memeriksa draft sebelum jawaban akhir; fallback bukan otomatis kegagalan chat.VerdictreviseRevision digunakanYaStatus revisioncompletedActual output revision (token)69Done reason revisionstopEvidenceEvidence selector memilih sumber untuk mendukung citation.Status selectorselectedCandidates7Selected2Fallback digunakanTidakDurasi pipelineDurasi menunjukkan waktu yang tercatat backend. Sebagian tahap bersarang/inklusif; jangan dijumlahkan. Ini bukan waktu decoding model saja.Storage2 msPersiapan query (inklusif)1 msRouting0,4 msRetrieval180 msContext40 msPersiapan context2 msGeneration awal6,32 sQuality control (inklusif)5,94 sVerification2,84 sRevision3,1 sEvidence (inklusif)1,76 sRequest selector (bagian evidence)1,71 sFinalisasi0,5 msTotal backend (terpisah)14,6 s"
+    },
+    {
+      "variant": "fallback",
+      "stages": [
+        "RewriteDilewati",
+        "RoutingSelesai",
+        "RetrievalSelesai",
+        "ContextSelesai",
+        "GenerationSelesai",
+        "VerificationFallback · hasil tidak valid",
+        "EvidenceFallback",
+        "AnswerRespons selesai"
+      ],
+      "text": "Request terakhir yang cocokTrace ini berasal dari backend, bukan rekonstruksi dari isi percakapan.Request ID00000000000000000000000000000004Total backend11,42 sStatus responsSelesaiAlur RAGStatus menunjukkan apa yang tercatat, termasuk tahap yang dilewati.RewriteDilewatiRoutingSelesaiRetrievalSelesaiContextSelesaiGenerationSelesaiVerificationFallback · hasil tidak validEvidenceFallbackAnswerRespons selesaiRoutingRewrite membuat pertanyaan mandiri bila context percakapan diperlukan.Query typesingle_topicTopikcutiSubquery1Rewrite digunakanTidakRetrieval & contextRetrieval mencari bagian relevan; expansion dapat menambahkan bagian pada halaman yang sama.Primary chunks3Context chunks tercatat7Dokumen dalam context1Filename, halaman, chunk ID, dan distance tidak disimpan pada trace backend ini. Sumber jawaban tetap tersedia pada citation.GenerationBudget adalah batas maksimum, bukan token yang digunakan. Actual berasal dari eval_count backend.Modelqwen3:4b-instructConfigured budget384Actual output (token)83Done reasonstopDurasi generation awal6,32 sVerificationVerifier memeriksa draft sebelum jawaban akhir; fallback bukan otomatis kegagalan chat.VerdictinvalidRevision digunakanTidakEvidenceEvidence selector memilih sumber untuk mendukung citation.Status selectorfallbackCandidates7Selected2Fallback digunakanYaEvidence selector menggunakan fallback. Citation mengikuti hasil pipeline existing.Durasi pipelineDurasi menunjukkan waktu yang tercatat backend. Sebagian tahap bersarang/inklusif; jangan dijumlahkan. Ini bukan waktu decoding model saja.Storage2 msPersiapan query (inklusif)1 msRouting0,4 msRetrieval180 msContext40 msPersiapan context2 msGeneration awal6,32 sQuality control (inklusif)0,2 msEvidence (inklusif)1,76 sRequest selector (bagian evidence)1,71 sFinalisasi0,5 msTotal backend (terpisah)11,42 s"
+    },
+    {
+      "variant": "skipped",
+      "stages": [
+        "RewriteDilewati",
+        "RoutingSelesai",
+        "RetrievalSelesai",
+        "ContextSelesai",
+        "GenerationSelesai",
+        "VerificationDilewati",
+        "EvidenceSelesai",
+        "AnswerRespons selesai"
+      ],
+      "text": "Request terakhir yang cocokTrace ini berasal dari backend, bukan rekonstruksi dari isi percakapan.Request ID00000000000000000000000000000005Total backend11,42 sStatus responsSelesaiAlur RAGStatus menunjukkan apa yang tercatat, termasuk tahap yang dilewati.RewriteDilewatiRoutingSelesaiRetrievalSelesaiContextSelesaiGenerationSelesaiVerificationDilewatiEvidenceSelesaiAnswerRespons selesaiRoutingRewrite membuat pertanyaan mandiri bila context percakapan diperlukan.Query typesingle_topicTopikcutiSubquery1Rewrite digunakanTidakRetrieval & contextRetrieval mencari bagian relevan; expansion dapat menambahkan bagian pada halaman yang sama.Primary chunks3Context chunks tercatat7Dokumen dalam context1Filename, halaman, chunk ID, dan distance tidak disimpan pada trace backend ini. Sumber jawaban tetap tersedia pada citation.GenerationBudget adalah batas maksimum, bukan token yang digunakan. Actual berasal dari eval_count backend.Modelqwen3:4b-instructConfigured budget384Actual output (token)83Done reasonstopDurasi generation awal6,32 sVerificationVerifier memeriksa draft sebelum jawaban akhir; fallback bukan otomatis kegagalan chat.VerdictskippedRevision digunakanTidakEvidenceEvidence selector memilih sumber untuk mendukung citation.Status selectorselectedCandidates7Selected2Fallback digunakanTidakDurasi pipelineDurasi menunjukkan waktu yang tercatat backend. Sebagian tahap bersarang/inklusif; jangan dijumlahkan. Ini bukan waktu decoding model saja.Storage2 msPersiapan query (inklusif)1 msRouting0,4 msRetrieval180 msContext40 msPersiapan context2 msGeneration awal6,32 sQuality control (inklusif)0,2 msEvidence (inklusif)1,76 sRequest selector (bagian evidence)1,71 sFinalisasi0,5 msTotal backend (terpisah)11,42 s"
+    }
+  ],
+  "reload": {
+    "messages": 8,
+    "citations": 4,
+    "entryDisabled": true,
+    "badgeHidden": true,
+    "panelClosed": true,
+    "traceInStorage": false
+  },
+  "mobile": {
+    "viewport": [
+      375,
+      812
+    ],
+    "documentWidth": 375,
+    "dialog": {
+      "x": 22,
+      "y": 16,
+      "width": 337.20001220703125,
+      "height": 780,
+      "bottom": 796
+    },
+    "timingWidth": 295.6000061035156,
+    "dialogScrollWidth": 336,
+    "closeVisible": true
+  },
+  "close": {
+    "closed": true,
+    "focus": "rag-process-open",
+    "composerBottom": 722.2000389099121,
+    "viewport": 812,
+    "sendEnabled": true
+  },
+  "failures": [
+    {
+      "mode": "empty",
+      "status": "Belum ada trace request terakhir pada runtime ini.",
+      "traceSections": 0,
+      "secretLeak": false,
+      "chatEnabled": true
+    },
+    {
+      "mode": "malformed",
+      "status": "Detail proses sedang tidak tersedia atau respons tidak dapat dibaca. Chat tetap dapat digunakan.",
+      "traceSections": 0,
+      "secretLeak": false,
+      "chatEnabled": true
+    },
+    {
+      "mode": "503",
+      "status": "Detail proses sedang tidak tersedia atau respons tidak dapat dibaca. Chat tetap dapat digunakan.",
+      "traceSections": 0,
+      "secretLeak": false,
+      "chatEnabled": true
+    },
+    {
+      "mode": "ok",
+      "status": "Request ID cocok dengan jawaban terakhir pada percakapan yang dipilih.",
+      "traceSections": 8,
+      "secretLeak": false,
+      "chatEnabled": true
+    }
+  ],
+  "disabled": {
+    "entryHidden": true,
+    "status": "Mode demo RAG tidak aktif.",
+    "traceSections": 0,
+    "chatEnabled": true
+  },
+  "runtimeFailure": {
+    "traceMatched": true,
+    "runtimeMessage": "Informasi runtime sedang tidak tersedia. Trace jawaban tetap diperiksa secara terpisah.",
+    "traceSections": 8,
+    "chatEnabled": true
+  },
+  "disabledClose": {
+    "entryHidden": true,
+    "focused": "question",
+    "chatUsable": true
+  }
+}

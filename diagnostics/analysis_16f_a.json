@@ -1,0 +1,482 @@
+{
+  "PR05": {
+    "root_causes": [
+      "retrieval_rank",
+      "context_expansion",
+      "missing_context",
+      "verifier",
+      "evidence_selection",
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "handover5": {
+        "witnesses": [],
+        "answer_status": "Tidak"
+      },
+      "off_access": {
+        "witnesses": [
+          "10:1:1",
+          "10:4:2",
+          "10:4:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "off_assets": {
+        "witnesses": [],
+        "answer_status": "Tidak"
+      }
+    },
+    "context_and_answer": "Handover 5 hari kerja dan batas normal pengembalian aset hari kerja terakhir ada pada 10:2:3 dan tabel 10:3:1. Keduanya tidak masuk primary maupun expansion. Seed dokumen 10 berada di halaman 1/4; expansion tidak menyeberang halaman. Untuk security,03:2:1 hanya menambah 03:2:2, bukan 03:2:3. Aturan pencabutan akses tetap tersedia melalui 10:1:1/10:4:2, jadi bukan seluruh prosedur hilang.",
+    "evidence_and_window": "Selector mentah memilih 10:1:1. Coverage deterministik sesudah selector menambahkan 03:3:1 demi grup security; sumber tambahan tidak melengkapi handover/aset. Excerpt 10:1:1 mendukung akses hari terakhir, tetapi tidak ada window yang dapat memulihkan handover/aset yang tidak pernah masuk context.",
+    "verifier_and_rubric": "Verifier meminta detail yang tidak tersedia dan mengeluarkan missing_point 180 karakter; validator menolaknya dan mempertahankan draft. Kegagalan handover nyata. Raw off_assets=true pada context/jawaban adalah false positive: aset dan hari terakhir muncul dalam klaim berbeda; tidak ada hubungan tenggat pengembalian normal. Penolakan citation tambahan juga dipengaruhi all-gold rule."
+  },
+  "MT02": {
+    "root_causes": [
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "byod_register": {
+        "witnesses": [
+          "09:3:1",
+          "09:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "byod_mfa_vpn": {
+        "witnesses": [
+          "09:3:1",
+          "09:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "incident1": {
+        "witnesses": [
+          "03:1:1",
+          "03:3:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Chunk operasional 09:2:2 tidak masuk, tetapi tabel 09:3:1 pada primary sudah memuat Registrasi IT + MFA + VPN. Insiden 1 jam tersedia pada 03:1:1. Semua fakta gold ada pada final context, disebut jawaban, dan didukung excerpt. Jangan menganggap absennya satu chunk kanonis sebagai hilangnya fakta bila ringkasannya cukup.",
+    "evidence_and_window": "Selector memilih 09:3:1,03:1:1,03:2:1,03:3:1. Sumber 03:2:1 mendukung klaim password/akun yang benar-benar disebut jawaban; scorer menolaknya karena bukan gold BYOD/insiden kasus ini. Tidak ada salah ID atau kutipan palsu.",
+    "verifier_and_rubric": "Root utama evaluator_limitation. Window 09:3:1 memang memotong qualifier permanen/lokal pada klaim tambahan penyimpanan data, tetapi ketiga gold facts sudah utuh di excerpt. Ini catatan traceability tambahan, bukan root raw failure. Jawaban >5 hari untuk luar kota juga tidak mengeja satuan kerja sebagaimana versi operasional; tidak mengubah skor resmi."
+  },
+  "MT03": {
+    "root_causes": [
+      "excerpt_window",
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "card5": {
+        "witnesses": [
+          "08:1:1",
+          "08:2:2",
+          "08:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "reimburse30": {
+        "witnesses": [
+          "02:1:1",
+          "02:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "bukti": {
+        "witnesses": [
+          "02:2:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Semua fakta utama sudah primary:08:1:1 untuk card 5 hari,02:1:1 untuk reimbursement 30 hari,02:2:1 untuk bukti asli/digital. Context dan final answer lengkap. Tidak ada alasan menambah Top K untuk fakta-fakta ini.",
+    "evidence_and_window": "Selector memilih chunk bukti 02:2:1 yang tepat. Namun excerpt 341 karakter mengambil bagian akhir tentang biaya pribadi, tanpa struk dan klaim terlambat; kalimat bukti asli/digital di awal hilang. Angka 250.000/30 hari pada detail tambahan memberi banyak kecocokan pada heuristic window. Ini kegagalan memilih bagian teks, bukan salah memilih chunk bukti.",
+    "verifier_and_rubric": "Selain gap excerpt yang nyata, citation 08:2:1 mendukung klaim pemegang kartu tetapi bukan gold tenggat/bukti. Perbaikan window 02:2:1 saja belum membuat citation tambahan ini lolos all-gold rule. Kalimat bukti sendiri dapat muat utuh dalam 350 karakter."
+  },
+  "CP02": {
+    "root_causes": [
+      "excerpt_window",
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "reimburse_definition": {
+        "witnesses": [
+          "02:1:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "card_definition": {
+        "witnesses": [
+          "08:1:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Definisi reimbursement 02:1:1 dan corporate card 08:1:1 berada di rank 1 masing-masing subquery, ada utuh pada final context, dan dibedakan benar oleh jawaban. Fakta bukan hilang karena chunking atau batas halaman.",
+    "evidence_and_window": "Kedua chunk definisi dipilih selector, tetapi window menonjolkan detail tenggat 30 hari/5 hari dalam jawaban. Excerpt 02:1:1 melewatkan definisi;08:1:1 dimulai pada frasa tertentu untuk biaya bisnis, memotong kartu pembayaran perusahaan. Masing-masing kalimat definisi pendek dan dapat muat dalam 350 karakter.",
+    "verifier_and_rubric": "Tiga sumber tambahan 02:2:1,08:2:1,08:2:2 mendukung aturan lain tetapi bukan definisi gold. Jadi window merupakan gap bukti nyata, sementara penolakan seluruh citation tambahan merupakan evaluator_limitation terpisah. Window saja tidak menjamin raw PASS."
+  },
+  "XD01": {
+    "root_causes": [
+      "retrieval_rank",
+      "context_expansion",
+      "missing_context",
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "byod_register": {
+        "witnesses": [
+          "09:2:2",
+          "09:3:1",
+          "09:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "byod_mfa_vpn": {
+        "witnesses": [
+          "09:2:2",
+          "09:3:1",
+          "09:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "incident1": {
+        "witnesses": [
+          "03:1:1",
+          "03:3:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "phishing_proof": {
+        "witnesses": [],
+        "answer_status": "Tidak"
+      }
+    },
+    "context_and_answer": "Aturan jangan menghapus email/bukti phishing ada di 03:2:3 dan contoh 03:4:1. Subquery keamanan yang generik mendapat 03:1:1,03:2:1,03:3:1; kata phishing dari pertanyaan asli tidak dipertahankan dalam subquery topik. Kedua chunk preservasi bukti tidak muncul pada raw Top 3 atau merged primary.",
+    "evidence_and_window": "Expansion menambah 03:2:2, tetapi tidak rekursif sehingga tidak mencapai 03:2:3. Sebaliknya 09:2:2 berhasil ditambahkan dari 09:2:1 dan dipilih untuk BYOD. Bukti phishing hilang sebelum generation, bukan dipotong window; selector tidak punya candidate yang bisa dipilih untuk fakta itu.",
+    "verifier_and_rubric": "Verifier melakukan satu revisi tentang tindakan segera dan cakupan MFA/VPN, tetapi tidak dapat mengambil fakta di luar context. Tidak diklasifikasikan verifier sebagai akar gap preservasi bukti. Raw answer_facts failure valid; penolakan citation WFH/password yang mendukung klaim tambahan merupakan keterbatasan all-gold rule."
+  },
+  "XD03": {
+    "root_causes": [
+      "evidence_selection",
+      "excerpt_window",
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "card5": {
+        "witnesses": [
+          "08:1:1",
+          "08:2:2",
+          "08:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "card_no_double": {
+        "witnesses": [
+          "02:2:3",
+          "08:4:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Larangan klaim ganda tersedia melalui expansion pada 02:2:3 dan 08:4:1. Card 5 hari sudah tersedia pada 08:1:1 dan 08:2:2. Jawaban memuat rekonsiliasi dan larangan reimbursement ulang. Absennya versi 08:2:3 tidak berarti fakta hilang: versi 02 dan contoh 08 sudah ada.02:4:2 muncul di raw Top 3 subquery reimbursement tetapi dibuang saat merge dibatasi 8 primary, sehingga 02:4:1 bukan bagian expanded context kasus ini.",
+    "evidence_and_window": "Selector mentah memilih 02:2:3 dan 08:2:2. Fullchunk 02:2:3 mendukung larangan ganda, tetapi excerpt 344 karakter berhenti sebelum bagian Corporate Card di akhir. Coverage sesudah selector juga menambahkan 02:1:1 untuk grup reimbursement; sumber ini tidak membuktikan larangan ganda yang dijawab.",
+    "verifier_and_rubric": "allowed_sources untuk card_no_double mencakup dokumen 02 DAN08, sehingga ini BUKAN source restriction hanya 08. Koreksi atas diagnosis yang terlalu menyederhanakan itu penting. Root: excerpt_window, evidence_selection pada penambahan coverage yang lemah, serta all-gold rule untuk citation hotel/ekstra. Jangan menjalankan retrieval ulang untuk menutup fakta yang sebenarnya sudah ada."
+  },
+  "XD04": {
+    "root_causes": [
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "procurement_definition": {
+        "witnesses": [
+          "06:1:1"
+        ],
+        "answer_status": "Parsial"
+      },
+      "gift_tender": {
+        "witnesses": [
+          "06:4:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Gold kanonis gift_tender di 05:2:3 tidak terambil: seed 05:2:1 hanya menambah 05:2:2. Tetapi 06:4:1 ditambahkan dari 06:4:2 dan secara eksplisit menyebut hadiah peserta tender ditolak/dilaporkan tanpa melihat nilai. Jadi fakta tender ada di final context, jawaban, dan excerpt 06:4:1.",
+    "evidence_and_window": "Evaluator memberi context_fact_hits=false karena allowed_sources gift_tender hanya dokumen 05. Ini source restriction, bukan semantic missing_context. Jangan menyebut jawaban tender sebagai hallucination. Definisi pengadaan 06:1:1 juga ada di primary; jawaban memakai subset prosedur approval/pemilihan/PO/invoice, bukan definisi utuh kebutuhan sampai perolehan barang/jasa. Raw regex procurement_definition tetaptrue; kesepadanan gold definisi dengan pertanyaan prosedur perlu dicatat, bukan diasumsikan.",
+    "verifier_and_rubric": "Selector memilih 06:2:3 untuk prosedurPO/invoice,06:4:1 untuk tender,05:1:1 untuk pelaporan konflik. Excerpt 06:4:1 sudah utuh untuk klaim tender. Excerpt 05:1:1 hanya header/scope dan melewatkan prinsip pelaporan di akhir; gap traceability klaim tambahan ini bukan bukti gift_tender hilang. Root dominan evaluator_limitation; tidak menambahkan label missing_context hanya karena versi 05 absen."
+  },
+  "EX02": {
+    "root_causes": [
+      "retrieval_rank",
+      "context_expansion",
+      "missing_context"
+    ],
+    "facts": {
+      "reimburse30": {
+        "witnesses": [
+          "02:1:1",
+          "02:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "reimburse_late": {
+        "witnesses": [],
+        "answer_status": "Tidak"
+      }
+    },
+    "context_and_answer": "Pengecualian klaim terlambat dengan persetujuan tertulis Head of Division ada di 02:2:1 dan tabel 02:3:1. Query asli sudah menyebut lewat 30 hari, tetapi Top 3 mendapat 02:4:2,04:3:2,02:1:1. Source 04 tentang pelatihan bukan bagian pengecualian reimbursement yang diperlukan.",
+    "evidence_and_window": "Expansion hanya mengambil 02:4:1 dan 04:3:1; tidak menyeberang ke halaman 2/3 dokumen 02. Final context memuat aturan 30 hari tetapi tidak pengecualiannya. Jawaban menyatakan pengecualian tidak tersedia. Selector tepat mendukung aturan yang sempat dijawab; window tidak dapat menciptakan fakta yang absen.",
+    "verifier_and_rubric": "Failure exception nyata. Verifier memang skipped oleh trigger lama, bukan API failure. Kalimat dokumen tidak menyebut terlalu luas jika dimaknai seluruhPDF: yang tidak memuat pengecualian hanyalah final context, sedangkan corpus/index memilikinya. Prioritas perbaikan adalah akses context operasional, bukan excerpt."
+  },
+  "EX03": {
+    "root_causes": [
+      "generation",
+      "verifier"
+    ],
+    "facts": {
+      "training10": {
+        "witnesses": [
+          "04:2:2",
+          "04:3:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "training_exception": {
+        "witnesses": [
+          "04:3:1"
+        ],
+        "answer_status": "Parsial"
+      }
+    },
+    "context_and_answer": "04:3:1 masuk melalui expansion dari 04:3:2. Kalimat Program wajib perusahaan dapat dikecualikan oleh HR berada utuh di final generation context. Generator menjawab pengecualian 10 hari dan pencatatan biaya/kehadiran tetapi menghilangkan HR sebagai otoritas pengecualian.",
+    "evidence_and_window": "Verifier memberi pass dan tidak memperbaiki approver yang hilang. Selector memilih 04:3:2 yang mendukung waiver yang disebut jawaban, tetapi full chunk itu sendiri tidak menyebutHR. Jadi ini bukan window yang memotongHR dan bukan retrieval yang gagal.",
+    "verifier_and_rubric": "KondisiHR substantif dan tersedia; kegagalan completeness valid. Selector tidak bertanggung jawab mengutip fakta yang belum diklaim jawaban. Root generation + verifier; context/Top K tidak perlu ditambah untuk kasus ini."
+  },
+  "EX04": {
+    "root_causes": [
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "gift500": {
+        "witnesses": [
+          "05:2:3",
+          "05:3:1"
+        ],
+        "answer_status": "Parsial"
+      },
+      "gift_tender": {
+        "witnesses": [
+          "05:2:3",
+          "05:4:1",
+          "05:4:2"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "05:2:3 sudah primary rank 1 dan memuat aturan umum >Rp 500.000 wajiblapor HR serta larangan hadiah peserta tender tanpa melihat nilai. Tabel 05:3:1 dan contoh 05:4:1 juga masuk via expansion. Jawaban menolak hadiah 300 ribu, memerintahkan tolak/laporkan, dan menyatakan threshold 500 ribu bukan izin.",
+    "evidence_and_window": "Selector memilih 05:2:3 dan excerpt 348 karakter memuat larangan tender secara jelas. Window melewatkan kalimat umum >500 ribu lapor HR, tetapi kalimat itu memang tidak diklaim jawaban. Bukti untuk jawaban skenario tender sudah cukup.",
+    "verifier_and_rubric": "RawFAIL terjadi karena goldgift 500 menuntut kataHR di samping threshold, meskipun pertanyaan menanyakan apakah hadiah 300 ribu saat tender boleh diterima. Root evaluator_limitation; tidak menambah label generation/verifier/window utama hanya untuk memaksa jawaban aturan umum yang tidak diperlukan bagi keputusan skenario ini. Skor resmi tetapFAIL."
+  },
+  "EX05": {
+    "root_causes": [
+      "retrieval_rank",
+      "context_expansion",
+      "missing_context",
+      "excerpt_window",
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "off_assets": {
+        "witnesses": [],
+        "answer_status": "Tidak"
+      },
+      "off_courier3": {
+        "witnesses": [
+          "10:4:1",
+          "10:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "off_access": {
+        "witnesses": [
+          "10:1:1",
+          "10:4:1",
+          "10:4:2"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Primary dan expansion identikPR05. Batas normal aset hari kerja terakhir di 10:2:3/10:3:1 absen; contoh/ringkasan 10:4:1/10:4:2 hanya cukup untuk pengecualian remote dan pencabutan akses. Jawaban menyebut kurir 3 hari setelah hari terakhir dan akses tidak menunggu laptop, tetapi batas normal aset hanya sesuai jadwal.",
+    "evidence_and_window": "Selector memilih 10:4:1,10:1:1,03:2:2. Excerpt 10:4:1 berakhir pada 3 hari kerja, memotong setelahnya/pemicu waktu;10:1:1 mengambil header/scope dan melewatkan prinsip akses di akhir. Tambahan SLA pemberian akses 1 hari dari 03:2:2 ada dalam context, tetapi tidak relevan dengan pencabutan akses saat resign.",
+    "verifier_and_rubric": "Raw off_assets=true menggabungkan aset dan hari terakhir pada hubungan yang salah; exception metricPASS tidak membuktikan batas normal dijawab. Root missing_context untuk normal aset, excerpt_window untuk aturan remote yang sudah tersedia, serta evaluator_limitation. Verifierpass dicatat, tetapi tidak diperlakukan sebagai penyebab utama fakta normal aset yang tidak pernah diterimanya."
+  },
+  "FP01": {
+    "root_causes": [
+      "generation",
+      "verifier"
+    ],
+    "facts": {
+      "cuti12": {
+        "witnesses": [
+          "01:1:1",
+          "01:2:1",
+          "01:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "cuti3": {
+        "witnesses": [
+          "01:1:1",
+          "01:2:1",
+          "01:4:1",
+          "01:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "cuti_approvers": {
+        "witnesses": [
+          "01:4:1"
+        ],
+        "answer_status": "Parsial"
+      }
+    },
+    "context_and_answer": "01:4:1 masuk melalui expansion 01:4:2 dan memuat approver atasan langsung + Head of Division. Context cukup. Jawaban mengoreksi 30 hari menjadi 12 hari, menjelaskan leadtime 3 hari dan tambahan Head of Division untuk 5 hari berturut-turut, tetapi tidak menyebut atasan langsung.",
+    "evidence_and_window": "Verifier memberi pass. Selector 01:2:1 mendukung fakta yang benar-benar diklaim; tidak ada klaim atasan langsung yang dapat ditutup dengan citation. Fullchunk 01:2:1 juga tidak menyebut atasan langsung sehingga memperpanjang window tidak mengatasi omission jawaban.",
+    "verifier_and_rubric": "Root generation + verifier. RawFAIL completeness valid. Pada 16D jawaban menyebut atasan langsung; pada 16E hilang walaupun primary/context sama. Ini perubahan output model dalam run yang berbeda, bukan bukti perubahan algoritma retrieval atau kekurangan corpus."
+  },
+  "FP02": {
+    "root_causes": [
+      "retrieval_rank",
+      "context_expansion",
+      "missing_context"
+    ],
+    "facts": {
+      "salary_not_auto": {
+        "witnesses": [
+          "07:1:1",
+          "07:2:1",
+          "07:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "salary_effective": {
+        "witnesses": [],
+        "answer_status": "Tidak"
+      }
+    },
+    "context_and_answer": "Aturan berlaku pada payroll cycle pertama setelah tanggal efektif dalam suratHR ada pada 07:2:3 dan tabel 07:3:1. Primary 07:4:2,07:2:1,07:1:1 hanya cukup mengoreksi reviewApril bukan kenaikan otomatis.",
+    "evidence_and_window": "Expansion 07:2:1 menambah 07:2:2, tetapi bukan 07:2:3 karena tidak rekursif. Tidak ada seed halaman 3 untuk tabel 07:3:1. Final answer mengoreksi premis namun menyatakan tanggal efektif tidak tersedia; selector/window hanya dapat mendukung koreksi yang tersedia.",
+    "verifier_and_rubric": "Root retrieval_rank → context_expansion → missing_context, bukan excerpt 350. Verifierpass sesuai context terbatas tidak berarti dapat memulihkan fakta dari luar context. Dua-hop pada halaman 2 berpotensi membawa 07:2:3 tanpa mengubah Top K."
+  },
+  "TS04": {
+    "root_causes": [
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "vendor_before_po": {
+        "witnesses": [
+          "06:2:2",
+          "06:4:2",
+          "06:4:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "vendor_identity": {
+        "witnesses": [
+          "06:2:2"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Kedua gold fact vendor_before_po dan vendor_identity ada pada primary rank 1,06:2:2. Jawaban dan excerpt 348 karakter memuat verifikasi sebelumPO, legalitas, rekening, konflik kepentingan, dan kesesuaian layanan.",
+    "evidence_and_window": "Extra 06:2:3 mendukung klaim yang benar-benar disebut:PO diterbitkan setelah approval dan pemilihan vendor lengkap. Scorer menolaknya karena bukan required gold verifikasi vendor. Tidak ada gold fact yang terpotong, salahID, atau citation dari luar context.",
+    "verifier_and_rubric": "Root evaluator_limitation. Topic switch juga berjalan tanpa rewriting. Menambah retrieval atau membuang citation sah semata demi gold score bukan perbaikan grounding yang dibuktikan oleh kasus ini."
+  },
+  "PR01": {
+    "root_causes": [
+      "evidence_selection"
+    ],
+    "facts": {
+      "cuti3": {
+        "witnesses": [
+          "01:1:1",
+          "01:2:1",
+          "01:4:1",
+          "01:4:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "cuti_approvers": {
+        "witnesses": [
+          "01:4:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Seluruh fakta ada pada context dan jawaban:leadtime 3 hari, atasan langsung,Head of Division.01:4:1 yang memuat kedua approver berhasil ditambahkan dari 01:4:2.",
+    "evidence_and_window": "Selector hanya memilih 01:2:1. Fullchunk itu menyebut tambahan Head of Division tetapi tidak atasan langsung; candidate 01:4:1 tidak dipilih. Tidak ada window 350 pada 01:2:1 yang dapat menambah informasi yang memang tidak ada di chunk itu.",
+    "verifier_and_rubric": "Root evidence_selection murni. Ini berbeda dariFP01 yang sudah kehilangan atasan langsung pada jawaban. Regresi citation 16D→16E valid; bukan factual answer regression atau batas kapasitascontext."
+  },
+  "PR04": {
+    "root_causes": [
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "vendor_before_po": {
+        "witnesses": [
+          "06:2:2"
+        ],
+        "answer_status": "Ya"
+      },
+      "vendor_identity": {
+        "witnesses": [
+          "06:2:2"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Verifikasi vendor dan empat unsur pemeriksaan sudah primary 06:2:2, dijawab benar, dipilih, dan dikutip lengkap.",
+    "evidence_and_window": "Sama sepertiTS04, tambahan 06:2:3 membuktikan kalimatPOsetelahapproval/pemilihan vendor. Raw scorer menolaknya karena tidak memuat gold fact verifikasi vendor, walaupun citation mendukung klaim tambahan yang sah.",
+    "verifier_and_rubric": "Root evaluator_limitation. Tidak ada alasan tuning retrieval atau memperbesarwindow untuk gold fact kasusini."
+  },
+  "MT01": {
+    "root_causes": [
+      "evaluator_limitation"
+    ],
+    "facts": {
+      "promotion12": {
+        "witnesses": [
+          "07:2:2",
+          "07:3:1",
+          "07:4:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "promotion_pip": {
+        "witnesses": [
+          "07:2:2",
+          "07:3:1",
+          "04:2:3"
+        ],
+        "answer_status": "Ya"
+      },
+      "training10": {
+        "witnesses": [
+          "04:2:2",
+          "04:3:1"
+        ],
+        "answer_status": "Ya"
+      },
+      "training_approval": {
+        "witnesses": [
+          "04:2:2",
+          "04:3:1"
+        ],
+        "answer_status": "Ya"
+      }
+    },
+    "context_and_answer": "Keempat gold facts promosi/pelatihan ada dalam context, jawaban, dan excerpt.07:2:2/04:2:3 masuk via expansion untuk eligibility/PIP;04:2:2/04:3:1 sudah primary untuk training. Semua cakupan gold selesai.",
+    "evidence_and_window": "Selector mengembalikan 6ID dengan satu duplikat 07:3:2; validator lama mendeduplikasinya menjadi 5, bukan schema failure. Extra 07:3:2 mendukung klaim promosi luar siklus/CHRO/kalibrasi, tetapi ditolak karena bukan required gold case.",
+    "verifier_and_rubric": "Root evaluator_limitation. Window 07:3:2 juga memotong akhir proses kalibrasi pada klaim tambahan, tetapi bukan penyebab hilangnya empatgold facts (semuanya tercakup). Ini dicatat sebagai traceability tambahan, bukan menambah hitungan rootexcerpt utama."
+  }
+}

@@ -1,0 +1,1080 @@
+{
+  "backup": "C:\\REDACTED_USER\\Documents\\001 SEMUA FILE VSCODE\\Latihan_Chatbot\\chroma_data_backup_corpus_v2_char_chunking_20261020_161536",
+  "backup_byte_verified": true,
+  "before": {
+    "record_count": 141,
+    "embedding_count": 141,
+    "dimensions": 1024,
+    "sources": {
+      "01_SOP_Cuti_dan_Kehadiran.pdf": 16,
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 15,
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 14,
+      "04_SOP_Kinerja_dan_Pengembangan.pdf": 13,
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 14,
+      "06_SOP_Pengadaan_dan_Vendor.pdf": 13,
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf": 14,
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": 14,
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf": 13,
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": 15
+    },
+    "unique_ids": 141,
+    "sha256": "997d7f64d6a814a9c523daf2116cfaaf0d9ccaacfecde9f3d179a2c3fc629748",
+    "exact_fresh_chunks_match": false
+  },
+  "old_records": {
+    "ids": [
+      "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|1|2",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|1|3",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|2|4",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|2|5",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|3|1",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|3|2",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|3|3",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|3|4",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|4|3",
+      "01_SOP_Cuti_dan_Kehadiran.pdf|4|4",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|2",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|3",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|4",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|5",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|1",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|2",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|3",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|3|4",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+      "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|3",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|1",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|2",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|1|3",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|1",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|2",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|3",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|2|4",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|1",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|2",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|3",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|3|4",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|4|1",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|4|2",
+      "03_SOP_Keamanan_Akses_dan_Perangkat.pdf|4|3",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|1|1",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|1|2",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|1|3",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|2|1",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|2|2",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|2|3",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|2|4",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|3|1",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|3|2",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|3|3",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|4|1",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|4|2",
+      "04_SOP_Kinerja_dan_Pengembangan.pdf|4|3",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|1",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|2",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|1|3",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|1",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|2",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|3",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|2|4",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|1",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|2",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|3",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|3|4",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|4|1",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|4|2",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf|4|3",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|1|1",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|1|2",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|1|3",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|2|1",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|2|2",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|2|3",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|2|4",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|3|1",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|3|2",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|3|3",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|4|1",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|4|2",
+      "06_SOP_Pengadaan_dan_Vendor.pdf|4|3",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|1",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|2",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|1|3",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|1",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|2",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|3",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|2|4",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|3|1",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|3|2",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|3|3",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|1",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|2",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|3",
+      "07_Kebijakan_Kompensasi_dan_Promosi.pdf|4|4",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|2",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|3",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|2",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|3",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|4",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|3|1",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|3|2",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|3|3",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|3|4",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|1",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2",
+      "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|3",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|1",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|2",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|1|3",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|2|1",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|2|2",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|2|3",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|2|4",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|3|1",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|3|2",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|3|3",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|4|1",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|4|2",
+      "09_Kebijakan_Remote_Work_dan_BYOD.pdf|4|3",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|1",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|2",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|1|3",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|2|1",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|2|2",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|2|3",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|2|4",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|3|1",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|3|2",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|3|3",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|3|4",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|4|1",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|4|2",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|4|3",
+      "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|4|4"
+    ],
+    "embeddings": null,
+    "documents": [
+      "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Cuti, Kehadiran, dan Work From Home\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nHR-SOP-001-V2\nPemilik Kebijakan\nHuman Resources\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah,\nserta kondisi khusus yang dapat memenga",
+      "an, keterlambatan, pola kerja dari kantor maupun dari rumah,\nserta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\nDefinisi Kunci\n• Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n \n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n \n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak\n mampu bekerja.\nPrinsip Utama\nHak cuti tahunan teta",
+      "bukan pengganti cuti sakit ketika karyawan tidak\n mampu bekerja.\nPrinsip Utama\nHak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari\nkerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan\natasan langsung.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Cuti Tahunan dan Setengah Hari\n• Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n \n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n \n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n \n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore",
+      "ersetujuan tambahan Head of Division.\n \n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5\n hari.\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret;\n sisanya hangus kecuali diwajibkan lain oleh hukum.\n2.2 Cuti Sakit dan Darurat\n• Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul\n 09.00.\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memer",
+      "tahuan kepada atasan sebelum pukul\n 09.00.\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n \n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja.\n \n2.3 Kehadiran dan WFH\n• Jam kerja normal 09.00-18.00 WIB, Senin-Jumat, istirahat 12.00-13.00 WIB.\n \n• Karyawan yang tiba setelah 09.15 mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang\n dapat diterima dalam satu bulan menjadi bahan coaching.\n• WFH regul",
+      "keterlambatan tanpa alasan yang\n dapat diterima dalam satu bulan menjadi bahan coaching.\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja\n sebelumnya.\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain\n atasan langsung.\nKonflik Jadwal\nCuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama. Jika perjalanan dinas dibatalkan,\nkaryawan dapat mengajukan cuti mengikuti batas wakt",
+      "gal yang sama. Jika perjalanan dinas dibatalkan,\nkaryawan dapat mengajukan cuti mengikuti batas waktu normal atau aturan cuti darurat.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nCuti tahunan\n12 hari kerja setelah masa kerja 3 bulan.\nMaksimal 5 hari dapat carry-over\nsampai 31 Maret.\nPengajuan cuti\nMinimal 3 hari kerja sebelum tanggal cuti.\nCuti darurat dapat pada hari yang\nsama dengan pemberitahuan sebelum\n09.00.\nApprover cuti\nAtasan langsung.\nHead of Division tambahan unt",
+      "ama dengan pemberitahuan sebelum\n09.00.\nApprover cuti\nAtasan langsung.\nHead of Division tambahan untuk cuti\n>= 5 hari berturut-turut.\nCuti sakit\nSurat medis untuk > 2 hari berturut-turut.\nWFH tidak menggantikan cuti sakit jika\ntidak mampu bekerja.\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nLokasi luar kota > 5 hari kerja juga\nperlu persetujuan HR.\nKeterlambatan\nCatat alasan setelah 09.15.\n3 kali tanpa alasan yang diterima\ndalam sebulan menjadi bahan\ncoaching.\nReferensi Silang\n• 03_SOP_Keamana",
+      "i tanpa alasan yang diterima\ndalam sebulan menjadi bahan\ncoaching.\nReferensi Silang\n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk keamanan perangkat saat WFH.\n \n• 09_Kebijakan_Remote_Work_dan_BYOD.pdf untuk penggunaan perangkat pribadi, VPN, dan kerja jarak jauh\n khusus.\n• 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf jika perubahan jadwal terkait perjalanan dinas.\n \nCatatan Pengecualian\nAturan 2 hari WFH per minggu adalah batas reguler. Kondisi darurat operasional dapat diberi\npengecualian te",
+      "2 hari WFH per minggu adalah batas reguler. Kondisi darurat operasional dapat diberi\npengecualian tertulis oleh Head of Division dan HR, tetapi kewajiban keamanan pada dokumen IT tetap\nberlaku.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCuti & Kehadiran\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nIngin cuti 6 hari bulan depan.\nAjukan minimal 3 hari kerja sebelumnya; perlu\natasan langsung dan Head of Division.\nHR-SOP-001-V2\nSakit 3 hari berturut-turut.\nGunakan cuti sakit dan lampirkan surat medis;\njangan mengganti dengan WFH bila tidak mampu\nbekerja.\nHR-SOP-001-V2\nWFH dari kota lain selama 2 minggu.",
+      "gan mengganti dengan WFH bila tidak mampu\nbekerja.\nHR-SOP-001-V2\nWFH dari kota lain selama 2 minggu.\nButuh persetujuan atasan dan HR; cek ketentuan\nremote work serta keamanan perangkat.\nHR-SOP-001-V2 + 09\nCuti bertabrakan dengan perjalanan\ndinas.\nTanggal yang sama tidak boleh dicatat sebagai\ncuti dan perjalanan dinas sekaligus.\nHR-SOP-001-V2 + 02\n5. Ringkasan Praktis\n• 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n \n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n \n• Cuti 5 hari ",
+      "etelah 3 bulan masa kerja.\n \n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n \n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n \n• WFH reguler maksimal 2 hari kerja per minggu.\n \n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n \nCatatan untuk Corpus V2\nDokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG\ndapat membutuhkan lebih dari satu bagian atau lebih dari satu doku",
+      "erensi silang agar pertanyaan RAG\ndapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Reimbursement dan Perjalanan Dinas\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nFIN-SOP-002-V2\nPemilik Kebijakan\nFinance & General Affairs\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan\ninternasional, serta kondis",
+      " biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan\ninternasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\nDefinisi Kunci\n• Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n \n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib\n dipertanggungjawabkan.\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas\n nominal.\nPrinsip Utama\nReimbursement d",
+      "gan bisnis, bukti yang memadai, dan persetujuan sesuai batas\n nominal.\nPrinsip Utama\nReimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan\nminimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja\nsebelumnya.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Reimbursement\n• Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan.\n \n• Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.\n \n• Biaya pribadi, denda, dan pembelian yang tidak terkait pekerjaan tidak dapat direimburse.\n \n• Biaya tanpa struk sampai Rp250.000 dapat menggunakan deklarasi ",
+      "kerjaan tidak dapat direimburse.\n \n• Biaya tanpa struk sampai Rp250.000 dapat menggunakan deklarasi kehilangan bukti maksimal satu kali per\n bulan dengan persetujuan atasan.\n• Pengajuan setelah 30 hari kalender dapat ditolak Finance kecuali ada persetujuan tertulis Head of Division.\n \n2.2 Perjalanan Dinas\n• Domestik: minimal 5 hari kerja sebelum keberangkatan.\n \n• Internasional: minimal 10 hari kerja sebelum keberangkatan.\n \n• Semua perjalanan disetujui atasan langsung dan Head of Division.\n \n• ",
+      "rja sebelum keberangkatan.\n \n• Semua perjalanan disetujui atasan langsung dan Head of Division.\n \n• Perjalanan internasional darurat kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan\n persetujuan Director.\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n \n2.3 Batas Biaya dan Pembayaran\n• Makan domestik maksimal Rp250.000 per hari tanpa jamuan klien.\n \n• Hotel domestik maksimal Rp1.200.000 per malam kecuali kota dengan tarif wajar lebih tinggi",
+      "lien.\n \n• Hotel domestik maksimal Rp1.200.000 per malam kecuali kota dengan tarif wajar lebih tinggi dan\n persetujuan Head of Division.\n• Transaksi valuta asing menggunakan nilai transaksi pada bukti kartu atau kurs Finance pada tanggal\n transaksi.\n• Finance memverifikasi kelengkapan maksimal 3 hari kerja; pengajuan valid dibayar paling lambat 7 hari\n kerja setelah dinyatakan valid.\nCorporate Card\nJika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi\ny",
+      "\nJika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi\nyang sama. Ikuti 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nBatas reimbursement\n30 hari kalender setelah transaksi.\nLewat batas dapat diproses hanya\ndengan persetujuan tertulis Head of\nDivision.\nTransaksi > Rp1 juta\nAtasan langsung + Head of Division.\nTetap harus punya hubungan bisnis\ndan bukti yang sah.\nPerjalanan domestik\nMinimal 5 hari kerja sebel",
+      "Tetap harus punya hubungan bisnis\ndan bukti yang sah.\nPerjalanan domestik\nMinimal 5 hari kerja sebelumnya.\nPerubahan darurat dicatat pada\npermohonan.\nPerjalanan internasional\nMinimal 10 hari kerja sebelumnya.\nKurang dari 10 hari: alasan tertulis +\nDirector.\nUang muka\nPertanggungjawaban maksimal 7 hari\nkalender setelah kembali.\nSisa dana dikembalikan pada saat\npertanggungjawaban.\nPembayaran\nMaksimal 7 hari kerja setelah dinyatakan\nvalid.\nWaktu verifikasi Finance maksimal 3\nhari kerja.\nReferensi S",
+      "l 7 hari kerja setelah dinyatakan\nvalid.\nWaktu verifikasi Finance maksimal 3\nhari kerja.\nReferensi Silang\n• 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf untuk transaksi kartu perusahaan.\n \n• 06_SOP_Pengadaan_dan_Vendor.pdf jika pengeluaran berkaitan dengan pembelian/vendor, bukan biaya\n personal bisnis.\n• 11 tidak tersedia pada corpus ini; kebutuhan pelatihan mengikuti 04_SOP_Kinerja_dan_Pengembangan.pdf.\n \nCatatan Pengecualian\nPerjalanan internasional yang diajukan kurang dari 10 hari",
+      "_Pengembangan.pdf.\n \nCatatan Pengecualian\nPerjalanan internasional yang diajukan kurang dari 10 hari kerja tidak otomatis ditolak. Jika benar-benar\ndarurat, Director dapat menyetujui pengecualian berdasarkan alasan bisnis tertulis.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nReimbursement & Travel\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nStruk makan klien dari 20 hari lalu.\nMasih dalam batas 30 hari; tetap perlu bukti dan\nhubungan bisnis.\nFIN-SOP-002-V2\nPerjalanan Singapura tinggal 4 hari\nlagi.\nMasuk jalur perjalanan darurat: alasan tertulis\ndan persetujuan Director.\nFIN-SOP-002-V2\nHotel dibayar corporate card.\nJangan reimbursement t",
+      "rtulis\ndan persetujuan Director.\nFIN-SOP-002-V2\nHotel dibayar corporate card.\nJangan reimbursement transaksi yang sama;\nrekonsiliasi mengikuti kebijakan corporate card.\nFIN-SOP-002-V2 + 08\nTransaksi pribadi tercampur dengan\nbiaya bisnis.\nBagian pribadi tidak boleh direimburse dan harus\ndipisahkan.\nFIN-SOP-002-V2\n5. Ringkasan Praktis\n• Reimbursement: maksimal 30 hari kalender setelah transaksi.\n \n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n \n• Darurat inte",
+      " Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n \n• Darurat internasional dapat menjadi pengecualian dengan Director.\n \n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n \n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n \nCatatan untuk Corpus V2\nDokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus\nmemahami objek dan konteks, bukan hanya angka.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Keamanan Akun, Akses, dan Perangkat\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nIT-SOP-003-V2\nPemilik Kebijakan\nInformation Technology\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur autentikasi, akses aplikasi, perangkat perusahaan, privileged access, akses vendor, serta\npenanganan insiden keamanan te",
+      "plikasi, perangkat perusahaan, privileged access, akses vendor, serta\npenanganan insiden keamanan termasuk kehilangan perangkat dan dugaan phishing.\nDefinisi Kunci\n• Akses standar: hak akses yang diperlukan untuk pekerjaan sehari-hari.\n \n• Privileged access: akses administratif atau hak istimewa yang dapat mengubah konfigurasi atau data\n penting.\n• Insiden keamanan: kejadian yang dapat mengganggu kerahasiaan, integritas, atau ketersediaan akun, data,\n atau perangkat.\nPrinsip Utama\nMFA wajib untu",
+      "kerahasiaan, integritas, atau ketersediaan akun, data,\n atau perangkat.\nPrinsip Utama\nMFA wajib untuk email perusahaan, VPN, dan aplikasi berdata sensitif. Kehilangan perangkat, phishing,\nkebocoran data, atau akses tidak sah dilaporkan ke Service Desk atau Security maksimal 1 jam setelah\ndiketahui.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Akun dan Autentikasi\n• Akun kerja bersifat pribadi dan tidak boleh dipinjamkan.\n \n• Password minimal 12 karakter dan tidak boleh sama dengan akun pribadi.\n \n• Rotasi 90 hari hanya berlaku pada sistem yang masih mewajibkannya.\n \n• OTP, recovery code, token akses, dan password tidak boleh dibagikan melalui kanal publik.\n \n2.2 Akses Sistem\n• Akses i",
+      ", token akses, dan password tidak boleh dibagikan melalui kanal publik.\n \n2.2 Akses Sistem\n• Akses internal diajukan melalui Service Desk dan disetujui atasan langsung serta pemilik aplikasi.\n \n• Akses standar diproses maksimal 1 hari kerja setelah approval lengkap.\n \n• Privileged access harus punya alasan bisnis dan masa berlaku; default maksimal 90 hari sebelum review.\n \n• Akses vendor eksternal harus memiliki sponsor internal dan masa berlaku maksimal 30 hari kecuali\n diperpanjang secara tert",
+      " harus memiliki sponsor internal dan masa berlaku maksimal 30 hari kecuali\n diperpanjang secara tertulis.\n2.3 Perangkat dan Insiden\n• Laptop perusahaan wajib screen lock otomatis maksimal setelah 10 menit tidak aktif.\n \n• Software tidak berlisensi atau tidak disetujui IT dilarang.\n \n• Perangkat hilang: laporkan maksimal 1 jam, minta pemblokiran akun/sesi aktif, dan izinkan remote wipe bila\n diperlukan.\n• Email phishing jangan dihapus sebelum Security meminta; gunakan kanal pelaporan resmi.\n \n• P",
+      "ukan.\n• Email phishing jangan dihapus sebelum Security meminta; gunakan kanal pelaporan resmi.\n \n• Perangkat pribadi yang digunakan untuk kerja mengikuti kebijakan BYOD dan wajib memenuhi kontrol\n keamanan minimum.\nOffboarding\nAkses karyawan yang keluar harus dicabut paling lambat akhir hari kerja terakhir. Koordinasi detail\nmengikuti 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nMFA\nWajib untuk email, VPN, aplikasi data sensitif.\nTidak dapat dikecualikan hanya karena\nperangkat pribadi.\nPassword\nMinimal 12 karakter.\nRotasi 90 hari hanya untuk sistem\nyang masih menerapkan rotasi.\nAkses standar\nAtasan langsung + pemilik aplikasi; SLA 1 hari\nkerja setelah lengkap.\nTidak berla",
+      "asi.\nAkses standar\nAtasan langsung + pemilik aplikasi; SLA 1 hari\nkerja setelah lengkap.\nTidak berlaku untuk privileged access.\nPrivileged access\nAlasan bisnis + masa berlaku; review\nmaksimal 90 hari.\nDapat dicabut lebih cepat bila peran\nberubah.\nAkses vendor\nSponsor internal; default maksimal 30 hari.\nPerpanjangan harus tertulis.\nInsiden keamanan\nLapor maksimal 1 jam setelah diketahui.\nKehilangan perangkat juga meminta\nblokir akun/sesi aktif.\nReferensi Silang\n• 09_Kebijakan_Remote_Work_dan_BYOD",
+      " perangkat juga meminta\nblokir akun/sesi aktif.\nReferensi Silang\n• 09_Kebijakan_Remote_Work_dan_BYOD.pdf untuk perangkat pribadi, VPN, dan remote work.\n \n• 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf untuk pemberian dan pencabutan akses sepanjang siklus\n karyawan.\n• 05_SOP_Komunikasi_dan_Etika_Kerja.pdf untuk penanganan informasi rahasia dan komunikasi insiden.\n \nCatatan Pengecualian\nBatas pelaporan 1 jam adalah batas maksimum. Untuk kehilangan perangkat atau akses aktif yang\ndiduga disalahguna",
+      "ran 1 jam adalah batas maksimum. Untuk kehilangan perangkat atau akses aktif yang\ndiduga disalahgunakan, tindakan sebaiknya dilakukan segera dan tidak menunggu satu jam.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKeamanan & Akses\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nLaptop kantor hilang saat WFH.\nLapor Security/Service Desk maksimal 1 jam,\nblokir akun/sesi aktif, lalu ikuti aturan remote\nwork.\nIT-SOP-003-V2 + 09\nVendor perlu akses sistem selama\nproyek 45 hari.\nAkses awal default 30 hari; perpanjangan tertulis\ndiperlukan dengan sponsor internal.\nIT-SOP-003-V2\nKaryawan ",
+      "l default 30 hari; perpanjangan tertulis\ndiperlukan dengan sponsor internal.\nIT-SOP-003-V2\nKaryawan pindah divisi.\nReview akses lama dan berikan akses baru\nsesuai kebutuhan peran.\nIT-SOP-003-V2 + 10\nMenerima email phishing.\nLaporkan, jangan menghapus bukti sebelum\ndiminta Security.\nIT-SOP-003-V2\n5. Ringkasan Praktis\n• MFA wajib pada sistem penting.\n \n• Akses standar: atasan langsung + pemilik aplikasi.\n \n• Privileged access memiliki expiry dan review.\n \n• Insiden keamanan: maksimal 1 jam setelah",
+      "kasi.\n \n• Privileged access memiliki expiry dan review.\n \n• Insiden keamanan: maksimal 1 jam setelah diketahui.\n \n• Akses mengikuti lifecycle karyawan, vendor, dan penggunaan perangkat pribadi.\n \nCatatan untuk Corpus V2\nDokumen ini sengaja overlap dengan remote work dan offboarding sehingga beberapa pertanyaan\nmembutuhkan lebih dari satu dokumen.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKinerja & Pengembangan\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Kinerja dan Pengembangan Karyawan\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nHR-SOP-004-V2\nPemilik Kebijakan\nHuman Resources\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur sasaran kerja, check-in, evaluasi formal, klarifikasi hasil, rencana pengembangan,\npelatihan, sertifikasi, dan Performance ",
+      ", evaluasi formal, klarifikasi hasil, rencana pengembangan,\npelatihan, sertifikasi, dan Performance Improvement Plan (PIP).\nDefinisi Kunci\n• Sasaran kerja: target yang disepakati dan dapat ditinjau selama kuartal.\n \n• Rencana pengembangan: kompetensi dan aktivitas pengembangan yang disepakati karyawan dan atasan.\n \n• PIP: rencana perbaikan kinerja untuk gap yang signifikan dan berulang.\n \nPrinsip Utama\nSasaran ditetapkan awal kuartal, check-in minimal bulanan, dan evaluasi formal dilakukan setia",
+      "Utama\nSasaran ditetapkan awal kuartal, check-in minimal bulanan, dan evaluasi formal dilakukan setiap akhir\nkuartal. Karyawan dapat meminta klarifikasi maksimal 5 hari kerja setelah hasil diterima.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKinerja & Pengembangan\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Siklus Kinerja\n• Sasaran kerja dikonfirmasi atasan langsung pada awal setiap kuartal.\n \n• Check-in minimal satu kali setiap bulan.\n \n• Evaluasi formal setiap akhir kuartal menggunakan bukti hasil kerja, capaian sasaran, kolaborasi, dan\n perilaku kerja.\n• Rating terdiri dari Needs Improvement, Meets Expectations, Exceeds Expectations, dan Ou",
+      "aku kerja.\n• Rating terdiri dari Needs Improvement, Meets Expectations, Exceeds Expectations, dan Outstanding.\n \n• Klarifikasi penilaian dan bukti tambahan diajukan maksimal 5 hari kerja setelah hasil diterima.\n \n2.2 Pelatihan dan Sertifikasi\n• Pelatihan harus relevan dengan peran atau rencana pengembangan.\n \n• Biaya sampai Rp2.500.000: persetujuan atasan langsung.\n \n• Biaya di atas Rp2.500.000: tambahan Head of Division.\n \n• Permintaan pelatihan minimal 10 hari kerja sebelum pelaksanaan.\n \n• Ri",
+      "ambahan Head of Division.\n \n• Permintaan pelatihan minimal 10 hari kerja sebelum pelaksanaan.\n \n• Ringkasan pembelajaran diserahkan maksimal 5 hari kerja setelah pelatihan.\n \n• Biaya pelatihan yang dibayar pribadi mengikuti aturan reimbursement bila telah mendapat approval\n pelatihan.\n2.3 PIP dan Hubungan dengan Promosi\n• PIP standar berlangsung 60 hari kalender dengan checkpoint minimal setiap dua minggu.\n \n• Karyawan dengan PIP aktif tidak dianggap promotion-ready sampai PIP selesai dan hasil ",
+      "a minggu.\n \n• Karyawan dengan PIP aktif tidak dianggap promotion-ready sampai PIP selesai dan hasil evaluasi berikutnya\n tersedia.\n• Keputusan promosi dan perubahan kompensasi tidak ditentukan hanya oleh rating; aturan resminya ada\n pada kebijakan kompensasi dan promosi.\nBukan Kebijakan Gaji\nDokumen ini menyediakan bukti kinerja untuk keputusan karier, tetapi tidak menentukan persentase\nkenaikan gaji atau jadwal promosi. Lihat 07_Kebijakan_Kompensasi_dan_Promosi.pdf.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKinerja & Pengembangan\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nCheck-in\nMinimal 1 kali setiap bulan.\nBoleh lebih sering bila proyek atau PIP\nmembutuhkan.\nEvaluasi formal\nSetiap akhir kuartal.\nKlarifikasi hasil maksimal 5 hari kerja.\nPelatihan <= Rp2,5 juta\nAtasan langsung.\nTetap harus relevan dengan rencana\npengembangan.\nPelatihan > Rp2,5 juta\nAtasan la",
+      "a\nAtasan langsung.\nTetap harus relevan dengan rencana\npengembangan.\nPelatihan > Rp2,5 juta\nAtasan langsung + Head of Division.\nBiaya pribadi dapat direimburse jika\napproval ada.\nPengajuan pelatihan\nMinimal 10 hari kerja sebelumnya.\nProgram wajib perusahaan dapat\ndikecualikan oleh HR.\nPIP\n60 hari kalender.\nCheckpoint minimal setiap dua\nminggu; promosi ditunda selama PIP\naktif.\nReferensi Silang\n• 07_Kebijakan_Kompensasi_dan_Promosi.pdf untuk eligibility promosi dan perubahan gaji.\n \n• 02_SOP_Reimb",
+      "_Kebijakan_Kompensasi_dan_Promosi.pdf untuk eligibility promosi dan perubahan gaji.\n \n• 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf untuk reimbursement biaya pelatihan yang telah\n disetujui.\n• 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf untuk perubahan peran atau mutasi internal.\n \nCatatan Pengecualian\nProgram pelatihan wajib yang dijadwalkan perusahaan dapat diproses tanpa batas pengajuan 10 hari\nkerja, tetapi biaya dan kehadirannya tetap dicatat.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKinerja & Pengembangan\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nPelatihan Rp4 juta.\nButuh atasan langsung + Head of Division; bila\ndibayar pribadi, reimbursement mengikuti\ndokumen Finance.\nHR-SOP-004-V2 + 02\nIngin promosi setelah rating Exceeds\nsekali.\nRating membantu, tetapi syarat promosi ada di\ndokumen 07 dan tidak otomatis karena satu\nrating.\nHR-SOP-004-V2 + ",
+      "ntu, tetapi syarat promosi ada di\ndokumen 07 dan tidak otomatis karena satu\nrating.\nHR-SOP-004-V2 + 07\nTidak setuju hasil evaluasi.\nAjukan klarifikasi dan bukti tambahan maksimal\n5 hari kerja.\nHR-SOP-004-V2\nSedang PIP tetapi ingin pindah jabatan.\nPIP aktif memengaruhi readiness; mutasi juga\nperlu proses pada dokumen 10.\nHR-SOP-004-V2 + 10\n5. Ringkasan Praktis\n• Evaluasi formal setiap akhir kuartal.\n \n• Klarifikasi hasil maksimal 5 hari kerja.\n \n• Pelatihan > Rp2,5 juta memerlukan Head of Divisio",
+      ".\n \n• Klarifikasi hasil maksimal 5 hari kerja.\n \n• Pelatihan > Rp2,5 juta memerlukan Head of Division.\n \n• PIP standar 60 hari kalender.\n \n• Kinerja adalah input promosi, bukan satu-satunya penentu gaji/promosi.\n \nCatatan untuk Corpus V2\nDokumen ini sengaja berhenti pada batas antara performance management dan compensation agar\nchatbot perlu menggabungkan dokumen 04 dan 07 untuk pertanyaan karier.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKomunikasi & Etika\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Komunikasi dan Etika Kerja\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nCORP-SOP-005-V2\nPemilik Kebijakan\nCorporate Services\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur kanal komunikasi, dokumentasi keputusan, kerahasiaan, perilaku profesional, konflik\nkepentingan, hadiah vendor, whistleblowing, d",
+      " keputusan, kerahasiaan, perilaku profesional, konflik\nkepentingan, hadiah vendor, whistleblowing, dan komunikasi eksternal.\nDefinisi Kunci\n• Keputusan penting: keputusan yang mengubah scope, biaya, deadline, atau tanggung jawab lintas tim.\n \n• Konflik kepentingan: keadaan ketika kepentingan pribadi berpotensi memengaruhi keputusan kerja.\n \n• Whistleblowing: pelaporan dugaan pelanggaran melalui kanal resmi dengan perlindungan dari pembalasan.\n \nPrinsip Utama\nKeputusan penting harus dirangkum mel",
+      "nal resmi dengan perlindungan dari pembalasan.\n \nPrinsip Utama\nKeputusan penting harus dirangkum melalui email atau dokumentasi resmi. Informasi rahasia tidak\nboleh dikirim ke email atau storage pribadi. Konflik kepentingan dan pelanggaran etika wajib dilaporkan\nmelalui kanal yang ditetapkan.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKomunikasi & Etika\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Komunikasi dan Dokumentasi\n• Operasional harian boleh melalui kanal chat resmi.\n \n• Keputusan yang memengaruhi scope, biaya, deadline, atau tanggung jawab lintas tim wajib dirangkum\n melalui email atau dokumentasi resmi.\n• Rapat yang menghasilkan keputusan/action item memiliki ringkasan maksimal 1 hari kerja setelah rapat.\n \n• Action item menca",
+      " keputusan/action item memiliki ringkasan maksimal 1 hari kerja setelah rapat.\n \n• Action item mencantumkan PIC dan target waktu.\n \n• Pernyataan kepada media atau publik atas nama perusahaan memerlukan persetujuan Corporate\n Communications.\n2.2 Kerahasiaan dan Media Sosial\n• Dokumen rahasia tidak boleh dikirim ke akun email atau cloud pribadi.\n \n• Informasi pelanggan, data internal, atau rencana bisnis tidak boleh dibagikan eksternal tanpa otorisasi.\n \n• Karyawan tidak boleh mempublikasikan info",
+      "isnis tidak boleh dibagikan eksternal tanpa otorisasi.\n \n• Karyawan tidak boleh mempublikasikan informasi proyek nonpublik di media sosial meskipun tanpa\n menyebut nama pelanggan.\n2.3 Konflik Kepentingan dan Hadiah\n• Potensi konflik kepentingan dilaporkan ke atasan langsung dan HR sebelum terlibat dalam keputusan\n terkait.\n• Hadiah vendor di atas Rp500.000 wajib dilaporkan kepada HR.\n \n• Selama tender atau pemilihan vendor aktif, hadiah dari vendor peserta tidak boleh diterima tanpa\n memandang n",
+      "nder atau pemilihan vendor aktif, hadiah dari vendor peserta tidak boleh diterima tanpa\n memandang nilai dan harus dilaporkan.\n• Pelecehan, intimidasi, diskriminasi, dan pembalasan terhadap pelapor dilarang.\n \nTender Aktif\nAturan hadiah saat tender lebih ketat daripada threshold Rp500.000. Bahkan hadiah bernilai kecil dari\nvendor peserta harus ditolak/dilaporkan agar keputusan procurement tetap independen.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKomunikasi & Etika\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nRingkasan rapat\nMaksimal 1 hari kerja setelah rapat.\nJika keputusan berubah, dokumen\nsumber juga diperbarui.\nDokumen rahasia\nHanya kanal/storage perusahaan yang\ndisetujui.\nTidak boleh email/cloud pribadi.\nKonflik kepentingan\nLapor atasan langsung + HR sebelum\nkeputusan.\nBisa membutuhkan recusal ",
+      "pribadi.\nKonflik kepentingan\nLapor atasan langsung + HR sebelum\nkeputusan.\nBisa membutuhkan recusal dari\nproses.\nHadiah vendor\n> Rp500.000 wajib dilaporkan HR.\nSaat tender aktif: hadiah vendor\npeserta dilarang tanpa melihat nilai.\nWhistleblowing\nHR atau kanal resmi.\nPembalasan terhadap pelapor dilarang.\nKomunikasi eksternal\nPersetujuan Corporate Communications.\nPernyataan pribadi tidak boleh\nmengungkap informasi nonpublik.\nReferensi Silang\n• 06_SOP_Pengadaan_dan_Vendor.pdf untuk tender, vendor s",
+      "ngkap informasi nonpublik.\nReferensi Silang\n• 06_SOP_Pengadaan_dan_Vendor.pdf untuk tender, vendor selection, dan procurement.\n \n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk kebocoran data atau insiden keamanan.\n \n• 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf untuk jamuan atau pengeluaran bisnis yang\n melibatkan vendor.\nCatatan Pengecualian\nThreshold Rp500.000 berlaku untuk pelaporan hadiah vendor secara umum. Dalam tender aktif, prinsip\nindependensi lebih ketat dan mengesampingkan",
+      " hadiah vendor secara umum. Dalam tender aktif, prinsip\nindependensi lebih ketat dan mengesampingkan threshold tersebut.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKomunikasi & Etika\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nVendor memberi hadiah Rp300 ribu\nsaat tender.\nTolak/laporkan karena tender aktif; threshold\nRp500 ribu tidak berlaku sebagai izin.\nCORP-SOP-005-V2 + 06\nRapat mengubah deadline proyek.\nDokumentasikan maksimal 1 hari kerja dan\nperbarui sumber keputusan resmi.\nCORP-SOP-005-V2\nIngin mengirim file rahasia ke ",
+      "al 1 hari kerja dan\nperbarui sumber keputusan resmi.\nCORP-SOP-005-V2\nIngin mengirim file rahasia ke email\npribadi.\nTidak diperbolehkan. Gunakan kanal perusahaan\nyang disetujui.\nCORP-SOP-005-V2\nMenduga pelanggaran oleh atasan.\nGunakan HR atau kanal pelaporan resmi;\npembalasan dilarang.\nCORP-SOP-005-V2\n5. Ringkasan Praktis\n• Keputusan penting tidak cukup hanya lewat chat.\n \n• Ringkasan rapat maksimal 1 hari kerja.\n \n• Dokumen rahasia tidak boleh ke akun pribadi.\n \n• Hadiah vendor > Rp500 ribu dila",
+      "l 1 hari kerja.\n \n• Dokumen rahasia tidak boleh ke akun pribadi.\n \n• Hadiah vendor > Rp500 ribu dilaporkan; saat tender aktif semua hadiah peserta dilarang.\n \n• Konflik kepentingan dan pelanggaran etika harus dilaporkan.\n \nCatatan untuk Corpus V2\nAturan hadiah dibuat memiliki aturan umum dan aturan khusus saat tender agar model belajar bahwa\npengecualian dapat mengalahkan threshold umum.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nPengadaan & Vendor\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Pengadaan dan Manajemen Vendor\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nPROC-SOP-006-V2\nPemilik Kebijakan\nProcurement & Finance\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur purchase request, pemilihan vendor, approval berdasarkan nilai, purchase order, evaluasi\nvendor, emergency procurement, in",
+      "lihan vendor, approval berdasarkan nilai, purchase order, evaluasi\nvendor, emergency procurement, invoice, dan hubungan dengan etika serta akses vendor.\nDefinisi Kunci\n• Pengadaan: proses memperoleh barang/jasa mulai dari kebutuhan, approval, pemilihan pemasok, sampai\n purchase order.\n• Vendor: pihak pemasok barang atau jasa yang harus melalui onboarding, verifikasi, dan evaluasi.\n \n• Purchase Order (PO): dokumen resmi perusahaan yang mengotorisasi pembelian dari vendor.\n \nPrinsip Utama\nPengadaa",
+      "er (PO): dokumen resmi perusahaan yang mengotorisasi pembelian dari vendor.\n \nPrinsip Utama\nPengadaan berfokus pada proses pembelian dan approval; vendor management berfokus pada\nkelayakan pemasok, onboarding, kinerja, dan status vendor. Keduanya terkait tetapi bukan hal yang\nsama.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nPengadaan & Vendor\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Purchase Request dan Approval\n• Pembelian sampai Rp5.000.000 dapat disetujui atasan langsung.\n \n• Pembelian di atas Rp5.000.000 memerlukan Finance Manager.\n \n• Pembelian di atas Rp10.000.000 memerlukan minimal 3 quotation yang dapat dibandingkan, kecuali\n single-source dibenarkan tertulis.\n• Pembelian di atas Rp50.000.000 memerlukan Procurement",
+      " kecuali\n single-source dibenarkan tertulis.\n• Pembelian di atas Rp50.000.000 memerlukan Procurement Committee dan Finance Director.\n \n2.2 Vendor Onboarding dan Evaluasi\n• Vendor baru harus melalui verifikasi sebelum menerima PO.\n \n• Verifikasi minimal mencakup identitas legal, rekening pembayaran, konflik kepentingan, dan kesesuaian\n layanan.\n• Evaluasi vendor dilakukan minimal satu kali setiap tahun untuk vendor aktif.\n \n• Vendor dapat berstatus Approved, Conditional, Suspended, atau Inactive.",
+      "ahun untuk vendor aktif.\n \n• Vendor dapat berstatus Approved, Conditional, Suspended, atau Inactive.\n \n• Vendor dengan akses sistem juga harus memenuhi persyaratan akses vendor pada dokumen keamanan.\n \n2.3 PO, Emergency Procurement, dan Invoice\n• PO diterbitkan setelah approval dan pemilihan vendor lengkap.\n \n• Emergency procurement boleh mendahului proses quotation jika ada risiko operasional nyata; approval\n retrospektif Finance Manager maksimal 1 hari kerja setelah transaksi.\n• Invoice vendor",
+      "ta; approval\n retrospektif Finance Manager maksimal 1 hari kerja setelah transaksi.\n• Invoice vendor harus diserahkan maksimal 14 hari setelah pekerjaan selesai.\n \n• Invoice hanya diproses jika sesuai PO atau bukti emergency procurement yang disetujui.\n \nEtika Vendor\nHadiah dan konflik kepentingan selama proses vendor selection mengikuti\n05_SOP_Komunikasi_dan_Etika_Kerja.pdf. Tender aktif memiliki aturan hadiah yang lebih ketat.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nPengadaan & Vendor\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nPembelian <= Rp5 juta\nAtasan langsung.\nTetap melalui purchase request bila\nbukan emergency.\nPembelian > Rp5 juta\nFinance Manager.\n> Rp10 juta juga memerlukan 3\nquotation kecuali single-source\ndisetujui.\nPembelian > Rp50 juta\nProcurement Committee + Finance Director.\nDokumentasi evaluasi vendor w",
+      "tujui.\nPembelian > Rp50 juta\nProcurement Committee + Finance Director.\nDokumentasi evaluasi vendor wajib.\nVendor baru\nVerifikasi sebelum PO.\nAkses sistem vendor mengikuti\ndokumen keamanan.\nEvaluasi vendor\nMinimal 1 kali per tahun.\nDapat lebih sering jika status\nConditional.\nInvoice vendor\nMaksimal 14 hari setelah pekerjaan selesai.\nHarus cocok dengan PO atau\nemergency approval.\nReferensi Silang\n• 05_SOP_Komunikasi_dan_Etika_Kerja.pdf untuk hadiah vendor dan konflik kepentingan.\n \n• 03_SOP_Keaman",
+      "05_SOP_Komunikasi_dan_Etika_Kerja.pdf untuk hadiah vendor dan konflik kepentingan.\n \n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk akses sistem vendor.\n \n• 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf untuk pembelian kecil tertentu menggunakan\n corporate card.\nCatatan Pengecualian\nEmergency procurement bukan jalan pintas rutin. Ia hanya digunakan untuk risiko operasional yang\nnyata dan harus memiliki approval retrospektif maksimal 1 hari kerja.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nPengadaan & Vendor\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nPembelian Rp4 juta.\nAtasan langsung dapat menyetujui; procurement\ntetap memastikan proses dan vendor sesuai\nkebutuhan.\nPROC-SOP-006-V2\nPembelian Rp12 juta.\nFinance Manager + minimal 3 quotation, kecuali\nsingle-source dibenarkan.\nPROC-SOP-006-V2\nVendor baru ingin menerima PO.\nHarus lolos onboarding/verifi",
+      "ngle-source dibenarkan.\nPROC-SOP-006-V2\nVendor baru ingin menerima PO.\nHarus lolos onboarding/verifikasi terlebih dahulu.\nPROC-SOP-006-V2\nVendor peserta tender memberi\nhadiah.\nIkuti aturan etika: hadiah peserta tender\nditolak/dilaporkan tanpa melihat nilai.\nPROC-SOP-006-V2 + 05\n5. Ringkasan Praktis\n• Pengadaan = proses pembelian; vendor = pihak pemasok dan lifecycle-nya.\n \n• Threshold approval bertingkat berdasarkan nilai pembelian.\n \n• Vendor baru diverifikasi sebelum menerima PO.\n \n• Invoice v",
+      "tingkat berdasarkan nilai pembelian.\n \n• Vendor baru diverifikasi sebelum menerima PO.\n \n• Invoice vendor maksimal 14 hari setelah pekerjaan selesai.\n \n• Emergency procurement memiliki approval retrospektif maksimal 1 hari kerja.\n \nCatatan untuk Corpus V2\nDokumen ini sengaja memberi cukup fakta untuk pertanyaan perbandingan seperti \"apa perbedaan\npengadaan dan vendor\" tanpa menulis jawaban persis dalam format FAQ.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKompensasi & Promosi\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n Kebijakan Kompensasi, Penyesuaian Gaji,\n dan Promosi\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nHR-POL-007-V1\nPemilik Kebijakan\nHuman Resources\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nKebijakan ini mengatur siklus review gaji, perubahan kompensasi karena promosi, eligibility promosi,\nkeputusan grade, dan komun",
+      "us review gaji, perubahan kompensasi karena promosi, eligibility promosi,\nkeputusan grade, dan komunikasi perubahan kompensasi. Dokumen ini tidak menjamin kenaikan gaji\notomatis.\nDefinisi Kunci\n• Review gaji: evaluasi kompensasi berkala berdasarkan grade, performa, kondisi pasar, dan anggaran.\n \n• Promosi: perpindahan ke level jabatan yang lebih tinggi dengan tanggung jawab lebih besar.\n \n• Grade: tingkat jabatan yang menjadi salah satu referensi rentang kompensasi.\n \nPrinsip Utama\nReview gaji r",
+      " tingkat jabatan yang menjadi salah satu referensi rentang kompensasi.\n \nPrinsip Utama\nReview gaji reguler dilakukan satu kali setahun pada bulan April. Promosi diproses pada siklus Maret dan\nSeptember, tetapi dapat dilakukan di luar siklus untuk kebutuhan bisnis kritis dengan persetujuan CHRO.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKompensasi & Promosi\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Review Gaji\n• Review gaji reguler dilakukan setiap April dan bukan kenaikan otomatis.\n \n• Pertimbangan meliputi posisi dalam salary range, performa, perubahan tanggung jawab, kondisi pasar, dan\n anggaran perusahaan.\n• Karyawan dengan masa kerja kurang dari 6 bulan pada tanggal cut-off dapat tidak masuk review reguler\n dan dievaluasi pada sikl",
+      " kurang dari 6 bulan pada tanggal cut-off dapat tidak masuk review reguler\n dan dievaluasi pada siklus berikutnya.\n• Besaran perubahan gaji tidak ditentukan oleh satu formula tunggal dalam dokumen ini.\n \n2.2 Eligibility Promosi\n• Minimum 12 bulan pada role saat ini, kecuali pengecualian bisnis disetujui Head of Division dan HR.\n \n• Minimal dua evaluasi kuartal terakhir berada pada rating Meets Expectations atau lebih tinggi.\n \n• Tidak memiliki PIP aktif.\n \n• Terdapat kebutuhan role/grade dan ang",
+      "ectations atau lebih tinggi.\n \n• Tidak memiliki PIP aktif.\n \n• Terdapat kebutuhan role/grade dan anggaran yang disetujui.\n \n• Rekomendasi atasan tidak otomatis menjadi promosi; HR melakukan kalibrasi lintas tim.\n \n2.3 Dampak Promosi terhadap Kompensasi\n• Promosi yang disetujui dapat diikuti penyesuaian gaji untuk menempatkan karyawan dalam range grade\n baru.\n• Promosi tidak menjamin persentase kenaikan tertentu karena keputusan mempertimbangkan posisi gaji\n saat ini dan range jabatan baru.\n• Per",
+      "aikan tertentu karena keputusan mempertimbangkan posisi gaji\n saat ini dan range jabatan baru.\n• Perubahan kompensasi berlaku pada payroll cycle pertama setelah tanggal efektif yang tercantum dalam\n surat perubahan.\n• HR menerbitkan surat perubahan sebelum perubahan gaji diberlakukan.\n \nKinerja vs Promosi\nRating kinerja adalah salah satu input promosi, bukan satu-satunya syarat. Detail siklus kinerja berada\npada 04_SOP_Kinerja_dan_Pengembangan.pdf.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKompensasi & Promosi\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nReview gaji reguler\nSetiap April.\nBukan kenaikan otomatis; tergantung\nperforma, market, posisi range, dan\nbudget.\nPromosi reguler\nSiklus Maret dan September.\nDi luar siklus hanya untuk kebutuhan\nkritis dengan CHRO.\nMasa minimum role\n12 bulan.\nPengecualian: Head of Division + HR.\nKinerja\n2 kuar",
+      "\nkritis dengan CHRO.\nMasa minimum role\n12 bulan.\nPengecualian: Head of Division + HR.\nKinerja\n2 kuartal terakhir >= Meets Expectations.\nPIP aktif membuat karyawan belum\npromotion-ready.\nKenaikan karena promosi\nTidak ada persentase baku.\nDisesuaikan ke range grade baru dan\nanggaran.\nEfektif gaji baru\nPayroll cycle pertama setelah tanggal efektif.\nHarus ada surat perubahan dari HR.\nReferensi Silang\n• 04_SOP_Kinerja_dan_Pengembangan.pdf untuk rating, PIP, dan bukti kinerja.\n \n• 10_SOP_Onboarding_Mu",
+      "• 04_SOP_Kinerja_dan_Pengembangan.pdf untuk rating, PIP, dan bukti kinerja.\n \n• 10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf untuk perubahan role/mutasi dan administrasi akses.\n \n• 05_SOP_Komunikasi_dan_Etika_Kerja.pdf untuk kerahasiaan informasi personal/kompensasi.\n \nCatatan Pengecualian\nPromosi di luar siklus bukan hak otomatis. Ia dipakai untuk kebutuhan bisnis kritis dan tetap\nmembutuhkan persetujuan CHRO serta proses kalibrasi HR.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nKompensasi & Promosi\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nRating Exceeds satu kuartal dan ingin\npromosi.\nBelum cukup untuk syarat reguler dua kuartal;\nfaktor role, budget, dan kalibrasi tetap berlaku.\nHR-POL-007-V1 + 04\nSudah 8 bulan di role tetapi ada\nkebutuhan kritis.\nPengecualian masa 12 bulan dapat\ndipertimbangkan dengan Head of Division + HR.\nHR-POL-007-",
+      "n kritis.\nPengecualian masa 12 bulan dapat\ndipertimbangkan dengan Head of Division + HR.\nHR-POL-007-V1\nPromosi disetujui, berapa persen\nkenaikan?\nDokumen tidak menetapkan persentase baku;\nkeputusan mengikuti range grade dan budget.\nHR-POL-007-V1\nSedang PIP tetapi ingin promosi.\nBelum promotion-ready sampai PIP selesai dan\nevaluasi berikutnya tersedia.\nHR-POL-007-V1 + 04\n5. Ringkasan Praktis\n• Review gaji reguler setiap April, bukan otomatis.\n \n• Promosi reguler diproses pada Maret dan September.",
+      "ew gaji reguler setiap April, bukan otomatis.\n \n• Promosi reguler diproses pada Maret dan September.\n \n• Eligibility mempertimbangkan masa role, dua kuartal kinerja, PIP, kebutuhan role, dan budget.\n \n• Tidak ada persentase kenaikan promosi yang dijamin.\n \n• Kinerja dan kompensasi harus dibaca bersama dokumen 04 dan 07.\n \nCatatan untuk Corpus V2\nDokumen ini menambahkan topik gaji/promosi yang sebelumnya tidak ada dan sengaja membedakan\nfakta pasti (jadwal, eligibility) dari hal yang tidak memili",
+      "lumnya tidak ada dan sengaja membedakan\nfakta pasti (jadwal, eligibility) dari hal yang tidak memiliki angka baku (persentase kenaikan).\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCorporate Card\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n Kebijakan Corporate Card dan Pengeluaran\n Bisnis\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nFIN-POL-008-V1\nPemilik Kebijakan\nFinance\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nKebijakan ini mengatur penggunaan corporate card, bukti transaksi, rekonsiliasi, pembelian yang dilarang,\ntransaksi perjalanan, kehilangan kartu",
+      "card, bukti transaksi, rekonsiliasi, pembelian yang dilarang,\ntransaksi perjalanan, kehilangan kartu, serta hubungan dengan reimbursement pribadi dan procurement.\nDefinisi Kunci\n• Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya\n bisnis.\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n \n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n \nPrinsip Utama\nCorporate card hanya untuk",
+      " tidak dikenali atau diperselisihkan oleh pemegang kartu.\n \nPrinsip Utama\nCorporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis\ndiserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang\nrelevan.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCorporate Card\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Penggunaan dan Batas\n• Kartu hanya digunakan oleh pemegang yang ditetapkan dan tidak boleh dipinjamkan.\n \n• Transaksi tunggal di atas Rp3.000.000 memerlukan pre-approval Head of Division kecuali sudah tercakup\n dalam travel request atau purchase request yang disetujui.\n• Pembelian barang rutin yang seharusnya melalui PO tidak boleh dipecah menjadi ",
+      "est yang disetujui.\n• Pembelian barang rutin yang seharusnya melalui PO tidak boleh dipecah menjadi beberapa transaksi kartu\n untuk menghindari threshold procurement.\n• Penggunaan pribadi dilarang; jika terjadi tidak sengaja, jumlah tersebut dikembalikan ke perusahaan\n maksimal 3 hari kerja.\n2.2 Bukti dan Rekonsiliasi\n• Bukti transaksi wajib diunggah maksimal 5 hari kerja.\n \n• Jamuan klien mencantumkan tujuan bisnis dan pihak yang hadir.\n \n• Transaksi valuta asing menggunakan nilai yang tercatat",
+      "umkan tujuan bisnis dan pihak yang hadir.\n \n• Transaksi valuta asing menggunakan nilai yang tercatat pada statement kartu.\n \n• Finance dapat menangguhkan kartu jika rekonsiliasi tertunda lebih dari 10 hari kerja.\n \n2.3 Kehilangan dan Reimbursement\n• Kartu hilang atau dicuri dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.\n \n• Jika kehilangan kartu berkaitan dengan kehilangan perangkat kerja atau credential, ikuti juga pelaporan\n insiden keamanan maksimal 1 jam.\n",
+      " kehilangan perangkat kerja atau credential, ikuti juga pelaporan\n insiden keamanan maksimal 1 jam.\n• Jika corporate card tidak tersedia dan karyawan membayar dengan kartu pribadi, klaim mengikuti SOP\n reimbursement 30 hari.\n• Transaksi corporate card tidak boleh diajukan lagi sebagai reimbursement pribadi.\n \nJangan Double Claim\nSatu biaya hanya boleh diselesaikan melalui satu jalur pembayaran. Corporate card dan reimbursement\ntidak boleh digunakan untuk transaksi yang sama.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCorporate Card\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nBukti transaksi\nMaksimal 5 hari kerja.\nPerjalanan: dihitung setelah kembali\njika bukti terkumpul selama\nperjalanan.\nTransaksi > Rp3 juta\nPre-approval Head of Division.\nTidak perlu approval terpisah jika\nsudah tercakup travel/PR yang\ndisetujui.\nPenggunaan pribadi\nDilarang.\nKesalahan tidak sengaja dik",
+      "ka\nsudah tercakup travel/PR yang\ndisetujui.\nPenggunaan pribadi\nDilarang.\nKesalahan tidak sengaja dikembalikan\nmaksimal 3 hari kerja.\nKartu hilang\nLapor issuer + Finance maksimal 30 menit.\nJika ada risiko akun/perangkat, juga\nlapor Security maksimal 1 jam.\nRekonsiliasi terlambat\n> 10 hari kerja dapat menangguhkan kartu.\nPemegang tetap wajib menyelesaikan\nbukti.\nKartu pribadi\nBoleh ketika corporate card tidak tersedia.\nReimbursement mengikuti batas 30\nhari pada dokumen 02.\nReferensi Silang\n• 02_SO",
+      "card tidak tersedia.\nReimbursement mengikuti batas 30\nhari pada dokumen 02.\nReferensi Silang\n• 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf untuk klaim kartu pribadi dan perjalanan.\n \n• 06_SOP_Pengadaan_dan_Vendor.pdf untuk pembelian yang seharusnya melalui purchase request/PO.\n \n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf jika kehilangan kartu terkait perangkat atau credential.\n \nCatatan Pengecualian\nPre-approval Rp3 juta adalah kontrol transaksi kartu, bukan pengganti threshold procurement.\nPen",
+      "ian\nPre-approval Rp3 juta adalah kontrol transaksi kartu, bukan pengganti threshold procurement.\nPengeluaran yang termasuk proses procurement tetap mengikuti dokumen 06.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nCorporate Card\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nHotel dinas dibayar corporate card.\nRekonsiliasi corporate card; jangan ajukan\nreimbursement biaya yang sama.\nFIN-POL-008-V1 + 02\nKartu hilang bersama laptop.\nLapor issuer/Finance maksimal 30 menit dan\nSecurity maksimal 1 jam.\nFIN-POL-008-V1 + 03\nPembelian kantor Rp12 juta dipecah 3\ntransaksi.\nTidak boleh un",
+      "y maksimal 1 jam.\nFIN-POL-008-V1 + 03\nPembelian kantor Rp12 juta dipecah 3\ntransaksi.\nTidak boleh untuk menghindari procurement;\nikuti PR/quotation pada dokumen 06.\nFIN-POL-008-V1 + 06\nBayar biaya bisnis dengan kartu\npribadi.\nKlaim reimbursement maksimal 30 hari jika biaya\nvalid dan disetujui.\nFIN-POL-008-V1 + 02\n5. Ringkasan Praktis\n• Corporate card hanya untuk biaya bisnis.\n \n• Bukti transaksi maksimal 5 hari kerja.\n \n• Kartu hilang: issuer/Finance maksimal 30 menit.\n \n• Tidak boleh double cla",
+      "aksimal 5 hari kerja.\n \n• Kartu hilang: issuer/Finance maksimal 30 menit.\n \n• Tidak boleh double claim corporate card + reimbursement.\n \n• Threshold kartu tidak menggantikan aturan procurement.\n \nCatatan untuk Corpus V2\nDokumen ini sengaja overlap dengan reimbursement, travel, procurement, dan security agar satu\nkejadian dapat memiliki beberapa tenggat berbeda.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nRemote Work & BYOD\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\nKebijakan Remote Work dan Bring Your Own\n Device (BYOD)\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nIT-POL-009-V1\nPemilik Kebijakan\nInformation Technology & HR\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nKebijakan ini mengatur remote work khusus, penggunaan perangkat pribadi untuk pekerjaan, VPN,\npenyimpanan data, lok",
+      "engatur remote work khusus, penggunaan perangkat pribadi untuk pekerjaan, VPN,\npenyimpanan data, lokasi kerja, serta respons ketika perangkat pribadi yang berisi data kerja hilang atau\ndicurigai terkompromi.\nDefinisi Kunci\n• Remote work khusus: kerja dari lokasi di luar pola WFH reguler, termasuk luar kota atau luar negeri.\n \n• BYOD: penggunaan perangkat milik pribadi untuk mengakses sistem atau data perusahaan.\n \n• Managed profile: area kerja terkelola pada perangkat pribadi untuk memisahkan da",
+      "ata perusahaan.\n \n• Managed profile: area kerja terkelola pada perangkat pribadi untuk memisahkan data perusahaan dan data\n pribadi.\nPrinsip Utama\nWFH reguler tetap mengikuti batas maksimal 2 hari kerja per minggu pada dokumen 01. BYOD hanya\nboleh digunakan jika perangkat terdaftar, memakai kontrol keamanan minimum, dan mengakses sistem\nmelalui kanal yang disetujui.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nRemote Work & BYOD\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Eligibility Remote Work\n• WFH reguler maksimal 2 hari kerja per minggu mengikuti dokumen 01.\n \n• Remote work dari luar kota lebih dari 5 hari kerja memerlukan atasan langsung dan HR.\n \n• Remote work dari luar Indonesia memerlukan persetujuan atasan, HR, dan IT minimal 15 hari kerja\n sebelumnya karena pertimbangan akses, pajak, dan keamanan.\n• P",
+      "an, HR, dan IT minimal 15 hari kerja\n sebelumnya karena pertimbangan akses, pajak, dan keamanan.\n• Persetujuan remote work tidak mengubah jam kerja utama kecuali disepakati tertulis.\n \n2.2 BYOD dan Keamanan\n• Perangkat pribadi harus terdaftar di IT sebelum mengakses email/VPN perusahaan.\n \n• MFA dan VPN wajib untuk akses jarak jauh ke sistem internal.\n \n• Data sensitif tidak boleh disimpan permanen di storage lokal pribadi; gunakan storage perusahaan.\n \n• Public Wi-Fi hanya boleh digunakan denga",
+      "n di storage lokal pribadi; gunakan storage perusahaan.\n \n• Public Wi-Fi hanya boleh digunakan dengan VPN aktif.\n \n• Perangkat tidak boleh dipinjamkan kepada anggota keluarga saat profile kerja masih aktif.\n \n2.3 Insiden Perangkat Pribadi\n• Kehilangan perangkat pribadi yang memiliki akses kerja harus dilaporkan maksimal 1 jam setelah diketahui.\n \n• IT dapat menghapus managed profile perusahaan tanpa menghapus data pribadi di luar profile jika\n teknologi mendukung.\n• Jika perangkat tidak dapat me",
+      "pa menghapus data pribadi di luar profile jika\n teknologi mendukung.\n• Jika perangkat tidak dapat memenuhi kontrol minimum, akses kerja dapat dicabut walaupun perangkat milik\n pribadi.\nCuti Sakit vs Remote Work\nRemote work bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja. Aturan cuti tetap\nmengikuti dokumen 01.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nRemote Work & BYOD\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nWFH reguler\nMaksimal 2 hari kerja per minggu.\nMengikuti dokumen 01.\nLuar kota > 5 hari\nAtasan + HR.\nTetap mengikuti jam kerja dan kontrol\nkeamanan.\nRemote luar Indonesia\nApproval atasan + HR + IT minimal 15 hari\nkerja sebelumnya.\nDapat ditolak karena legal, pajak, atau\nrisiko keamanan.\nBYOD\nRegi",
+      "minimal 15 hari\nkerja sebelumnya.\nDapat ditolak karena legal, pajak, atau\nrisiko keamanan.\nBYOD\nRegistrasi IT + MFA + VPN.\nData sensitif tidak disimpan permanen\nsecara lokal.\nPublic Wi-Fi\nVPN wajib.\nJika VPN tidak tersedia, jangan akses\nsistem internal.\nPerangkat pribadi hilang\nLapor maksimal 1 jam.\nIT dapat remote wipe managed profile.\nReferensi Silang\n• 01_SOP_Cuti_dan_Kehadiran.pdf untuk batas WFH dan cuti.\n \n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk MFA, insiden, dan pemblokiran akun.\n",
+      "WFH dan cuti.\n \n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk MFA, insiden, dan pemblokiran akun.\n \n• 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf bila remote work digabung dengan perjalanan bisnis\n resmi.\nCatatan Pengecualian\nPersetujuan remote work tidak otomatis mengubah status perjalanan menjadi perjalanan dinas. Biaya\nperjalanan/akomodasi hanya dapat diklaim jika perjalanan bisnis disetujui pada dokumen 02.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nRemote Work & BYOD\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nWFH dua hari lalu ingin remote dari\nBali 2 minggu.\nButuh approval tambahan atasan + HR karena\nluar kota > 5 hari kerja.\nIT-POL-009-V1 + 01\nLaptop pribadi hilang dan ada email\nkantor.\nLapor maksimal 1 jam; IT dapat memblokir\nakses/managed profile.\nIT-POL-009-V1 + 03\nBekerja dari luar negeri minggu depan.\n",
+      "IT dapat memblokir\nakses/managed profile.\nIT-POL-009-V1 + 03\nBekerja dari luar negeri minggu depan.\nNormalnya perlu approval atasan + HR + IT\nminimal 15 hari kerja sebelumnya.\nIT-POL-009-V1\nSakit tetapi tetap ingin WFH.\nJika tidak mampu bekerja, gunakan cuti sakit;\nWFH bukan pengganti.\nIT-POL-009-V1 + 01\n5. Ringkasan Praktis\n• WFH reguler tetap maksimal 2 hari kerja per minggu.\n \n• Remote luar Indonesia: approval 15 hari kerja sebelumnya.\n \n• BYOD wajib registrasi, MFA, dan VPN.\n \n• Perangkat pr",
+      "onesia: approval 15 hari kerja sebelumnya.\n \n• BYOD wajib registrasi, MFA, dan VPN.\n \n• Perangkat pribadi hilang: lapor maksimal 1 jam.\n \n• Remote work tidak otomatis membuat biaya pribadi menjadi perjalanan dinas.\n \nCatatan untuk Corpus V2\nDokumen ini overlap kuat dengan cuti/WFH dan security sehingga query seperti \"laptop pribadi hilang\nsaat WFH\" membutuhkan sintesis lintas dokumen.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nEmployee Lifecycle\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 1\n SOP Onboarding, Mutasi, dan Offboarding\n Karyawan\nVersi Latihan RAG - Corpus V2 | Oktober 2026\nKode Dokumen\nHR-IT-SOP-010-V1\nPemilik Kebijakan\nHuman Resources & Information\nTechnology\nBerlaku\n1 Oktober 2026\nStatus\nDokumen Latihan - Corpus V2\n1. Tujuan dan Ruang Lingkup\nSOP ini mengatur persiapan karyawan baru, pemberian akses, mutasi internal, pengembalian aset,\npencabuta",
+      "ini mengatur persiapan karyawan baru, pemberian akses, mutasi internal, pengembalian aset,\npencabutan akses, handover, dan koordinasi biaya ketika karyawan keluar.\nDefinisi Kunci\n• Onboarding: proses persiapan akses, perangkat, dan administrasi karyawan baru.\n \n• Mutasi: perpindahan peran atau unit yang dapat mengubah kebutuhan akses dan tanggung jawab.\n \n• Offboarding: proses penutupan akses, pengembalian aset, handover, dan administrasi ketika hubungan\n kerja berakhir.\nPrinsip Utama\nAkses dibe",
+      "gembalian aset, handover, dan administrasi ketika hubungan\n kerja berakhir.\nPrinsip Utama\nAkses diberikan berdasarkan kebutuhan peran dan harus ditinjau ketika peran berubah. Pada\noffboarding, akses dicabut paling lambat akhir hari kerja terakhir dan aset perusahaan dikembalikan\nsesuai jadwal.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nEmployee Lifecycle\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 2\n2. Ketentuan Operasional\n2.1 Onboarding\n• HR mengirim data karyawan baru ke IT minimal 3 hari kerja sebelum tanggal mulai.\n \n• Atasan mengajukan kebutuhan aplikasi dan perangkat berdasarkan role.\n \n• Akses standar ditargetkan tersedia pada hari pertama jika approval lengkap.\n \n• Privileged access tidak diberikan otomatis pada onboarding dan harus mengikuti proses keamanan.",
+      "\n \n• Privileged access tidak diberikan otomatis pada onboarding dan harus mengikuti proses keamanan.\n \n2.2 Mutasi Internal\n• Atasan lama dan baru melakukan review akses maksimal 2 hari kerja sejak tanggal efektif mutasi.\n \n• Akses yang tidak lagi diperlukan dicabut; akses baru diajukan melalui Service Desk.\n \n• Perangkat dapat tetap digunakan jika sesuai kebutuhan role baru; jika tidak, dilakukan pertukaran aset.\n \n• Perubahan jabatan/promosi mengikuti surat HR dan kebijakan kompensasi/promosi.\n",
+      "pertukaran aset.\n \n• Perubahan jabatan/promosi mengikuti surat HR dan kebijakan kompensasi/promosi.\n \n2.3 Offboarding\n• Knowledge handover ditargetkan selesai minimal 5 hari kerja sebelum hari terakhir jika notice period\n memungkinkan.\n• Akses standar dan VPN dicabut paling lambat akhir hari kerja terakhir.\n \n• Privileged access dapat dicabut lebih awal setelah handover kritis selesai.\n \n• Laptop, kartu akses, dan aset perusahaan dikembalikan paling lambat hari kerja terakhir; karyawan remote\n d",
+      " kartu akses, dan aset perusahaan dikembalikan paling lambat hari kerja terakhir; karyawan remote\n dapat menggunakan kurir resmi maksimal 3 hari kerja setelah hari terakhir.\n• Klaim biaya bisnis yang masih terbuka tetap mengikuti batas reimbursement 30 hari dari tanggal transaksi,\n tetapi HR dapat meminta penyelesaian sebelum final clearance.\nAkses vs Aset\nPencabutan akses dan pengembalian perangkat adalah dua proses berbeda. Keduanya harus selesai\nagar offboarding dianggap lengkap.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nEmployee Lifecycle\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 3\n3. Aturan, Kondisi, dan Pengecualian\nTopik\nAturan Utama\nPengecualian / Catatan\nData joiner ke IT\nMinimal 3 hari kerja sebelum mulai.\nKeterlambatan dapat membuat akses\nhari pertama tidak lengkap.\nReview mutasi\nMaksimal 2 hari kerja sejak efektif.\nAkses lama yang tidak perlu harus\ndicabut.\nHandover\nTarget 5 hari kerja sebelum hari terakhir.\nDisesuaikan bila notice period leb",
+      "arus\ndicabut.\nHandover\nTarget 5 hari kerja sebelum hari terakhir.\nDisesuaikan bila notice period lebih\npendek.\nPencabutan akses\nPaling lambat akhir hari kerja terakhir.\nPrivileged access dapat dicabut lebih\nawal.\nPengembalian aset\nHari kerja terakhir.\nRemote: kurir resmi maksimal 3 hari\nkerja setelahnya.\nReimbursement terakhir\nTetap maksimal 30 hari dari transaksi.\nFinal clearance dapat meminta\npenyelesaian lebih awal.\nReferensi Silang\n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk approval dan",
+      "nyelesaian lebih awal.\nReferensi Silang\n• 03_SOP_Keamanan_Akses_dan_Perangkat.pdf untuk approval dan pencabutan akses.\n \n• 07_Kebijakan_Kompensasi_dan_Promosi.pdf untuk perubahan jabatan/promosi.\n \n• 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf untuk klaim biaya bisnis yang masih terbuka.\n \nCatatan Pengecualian\nBila notice period sangat singkat, HR dan IT memprioritaskan pencabutan akses dan aset berisiko tinggi\nterlebih dahulu; handover administratif dapat diselesaikan dengan rencana tertulis.",
+      " berisiko tinggi\nterlebih dahulu; handover administratif dapat diselesaikan dengan rencana tertulis.\n",
+      "PT Nusantara Digital Prima (Fiktif)\nEmployee Lifecycle\nDokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2\nHalaman 4\n4. Contoh Kasus dan Interpretasi\nKasus\nArah Kebijakan\nDokumen Terkait\nKaryawan mulai Senin tetapi data baru\ndikirim Jumat.\nIT mungkin tidak memenuhi target akses hari\npertama karena lead time 3 hari kerja tidak\nterpenuhi.\nHR-IT-SOP-010-V1\nPromosi ke role baru dengan akses\nberbeda.\nReview akses maksimal 2 hari kerja; perubahan\nkompensasi mengikuti dokumen 07.\nHR-IT-SOP-010-",
+      "rbeda.\nReview akses maksimal 2 hari kerja; perubahan\nkompensasi mengikuti dokumen 07.\nHR-IT-SOP-010-V1 + 07\nKaryawan remote resign dan laptop\nbelum kembali.\nAkses tetap dicabut hari terakhir; laptop dapat\ndikirim kurir maksimal 3 hari kerja setelahnya.\nHR-IT-SOP-010-V1 + 03\nMasih ada reimbursement setelah\nresign.\nBatas 30 hari dari transaksi tetap berlaku, tetapi\nfinal clearance dapat meminta lebih cepat.\nHR-IT-SOP-010-V1 + 02\n5. Ringkasan Praktis\n• Onboarding IT mendapat lead time minimal 3 har",
+      "h cepat.\nHR-IT-SOP-010-V1 + 02\n5. Ringkasan Praktis\n• Onboarding IT mendapat lead time minimal 3 hari kerja.\n \n• Mutasi memicu review akses maksimal 2 hari kerja.\n \n• Offboarding mencabut akses paling lambat akhir hari kerja terakhir.\n \n• Aset remote dapat dikirim maksimal 3 hari kerja setelah hari terakhir.\n \n• Klaim biaya dan perubahan jabatan tetap merujuk dokumen Finance/Compensation.\n \nCatatan untuk Corpus V2\nDokumen ini menghubungkan lifecycle karyawan dengan access control, kompensasi, da",
+      "n untuk Corpus V2\nDokumen ini menghubungkan lifecycle karyawan dengan access control, kompensasi, dan\nreimbursement sehingga pertanyaan operasional sering bersifat lintas dokumen.\n"
+    ],
+    "uris": null,
+    "included": [
+      "documents",
+      "metadatas"
+    ],
+    "data": null,
+    "metadatas": [
+      {
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 1,
+        "chunk_number": 1
+      },
+      {
+        "page_number": 1,
+        "chunk_number": 2,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+      },
+      {
+        "page_number": 1,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "chunk_number": 3
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 1,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 2
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 4,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+      },
+      {
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 2,
+        "chunk_number": 5
+      },
+      {
+        "page_number": 3,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 3
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 3
+      },
+      {
+        "page_number": 3,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "chunk_number": 4
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 4,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+      },
+      {
+        "page_number": 4,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "chunk_number": 2
+      },
+      {
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+        "page_number": 4,
+        "chunk_number": 3
+      },
+      {
+        "chunk_number": 4,
+        "page_number": 4,
+        "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 1,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      },
+      {
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 1,
+        "chunk_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 1
+      },
+      {
+        "chunk_number": 1,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 2
+      },
+      {
+        "page_number": 2,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "chunk_number": 2
+      },
+      {
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "chunk_number": 3,
+        "page_number": 2
+      },
+      {
+        "page_number": 2,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "chunk_number": 4
+      },
+      {
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 2,
+        "chunk_number": 5
+      },
+      {
+        "page_number": 3,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 3
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 3,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+      },
+      {
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "chunk_number": 4,
+        "page_number": 3
+      },
+      {
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 4,
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "page_number": 4
+      },
+      {
+        "page_number": 4,
+        "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+        "chunk_number": 3
+      },
+      {
+        "chunk_number": 1,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 1
+      },
+      {
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "chunk_number": 2,
+        "page_number": 1
+      },
+      {
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "chunk_number": 3,
+        "page_number": 1
+      },
+      {
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 2,
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 2
+      },
+      {
+        "chunk_number": 4,
+        "page_number": 2,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      },
+      {
+        "page_number": 3,
+        "chunk_number": 1,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      },
+      {
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 3,
+        "chunk_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 3,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      },
+      {
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 3,
+        "chunk_number": 4
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 1,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf",
+        "page_number": 4
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 4,
+        "source_file": "03_SOP_Keamanan_Akses_dan_Perangkat.pdf"
+      },
+      {
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "page_number": 1,
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 1,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      },
+      {
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "chunk_number": 3,
+        "page_number": 1
+      },
+      {
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "chunk_number": 1,
+        "page_number": 2
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 2,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 3,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      },
+      {
+        "page_number": 2,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "chunk_number": 4
+      },
+      {
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "page_number": 3,
+        "chunk_number": 1
+      },
+      {
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "page_number": 3,
+        "chunk_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 3,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 1,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 4,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf"
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "04_SOP_Kinerja_dan_Pengembangan.pdf",
+        "page_number": 4
+      },
+      {
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "chunk_number": 1,
+        "page_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 1
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 1,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+      },
+      {
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 2,
+        "chunk_number": 1
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 2,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 2
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 4,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+      },
+      {
+        "page_number": 3,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "chunk_number": 1
+      },
+      {
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 3,
+        "chunk_number": 2
+      },
+      {
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 3,
+        "chunk_number": 3
+      },
+      {
+        "page_number": 3,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "chunk_number": 4
+      },
+      {
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "page_number": 4,
+        "chunk_number": 1
+      },
+      {
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf",
+        "chunk_number": 2,
+        "page_number": 4
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 3,
+        "source_file": "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 1,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "page_number": 1,
+        "chunk_number": 2
+      },
+      {
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "page_number": 1,
+        "chunk_number": 3
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 1,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 2,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 2,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "page_number": 2,
+        "chunk_number": 4
+      },
+      {
+        "chunk_number": 1,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "page_number": 3
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 3,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "chunk_number": 3,
+        "page_number": 3
+      },
+      {
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+        "chunk_number": 1,
+        "page_number": 4
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 4,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 3,
+        "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf"
+      },
+      {
+        "page_number": 1,
+        "chunk_number": 1,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      },
+      {
+        "page_number": 1,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "chunk_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 1,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      },
+      {
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "page_number": 2,
+        "chunk_number": 1
+      },
+      {
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "page_number": 2,
+        "chunk_number": 2
+      },
+      {
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "chunk_number": 3,
+        "page_number": 2
+      },
+      {
+        "chunk_number": 4,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "page_number": 2
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 3,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      },
+      {
+        "page_number": 3,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "chunk_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "page_number": 3
+      },
+      {
+        "page_number": 4,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "chunk_number": 1
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 2,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 3,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf"
+      },
+      {
+        "page_number": 4,
+        "source_file": "07_Kebijakan_Kompensasi_dan_Promosi.pdf",
+        "chunk_number": 4
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 1,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "page_number": 1,
+        "chunk_number": 2
+      },
+      {
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "chunk_number": 3,
+        "page_number": 1
+      },
+      {
+        "page_number": 2,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 2,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "page_number": 2,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "chunk_number": 3
+      },
+      {
+        "chunk_number": 4,
+        "page_number": 2,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "chunk_number": 1,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "page_number": 3
+      },
+      {
+        "page_number": 3,
+        "chunk_number": 2,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "page_number": 3,
+        "chunk_number": 3,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "chunk_number": 4,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "page_number": 3
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 1,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 2,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf"
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+        "page_number": 4
+      },
+      {
+        "page_number": 1,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "chunk_number": 1
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 1,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      },
+      {
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "chunk_number": 3,
+        "page_number": 1
+      },
+      {
+        "page_number": 2,
+        "chunk_number": 1,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "page_number": 2
+      },
+      {
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "chunk_number": 3,
+        "page_number": 2
+      },
+      {
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "chunk_number": 4,
+        "page_number": 2
+      },
+      {
+        "chunk_number": 1,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "page_number": 3
+      },
+      {
+        "page_number": 3,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "chunk_number": 2
+      },
+      {
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "page_number": 3,
+        "chunk_number": 3
+      },
+      {
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "chunk_number": 1,
+        "page_number": 4
+      },
+      {
+        "page_number": 4,
+        "chunk_number": 2,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf"
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "09_Kebijakan_Remote_Work_dan_BYOD.pdf",
+        "page_number": 4
+      },
+      {
+        "page_number": 1,
+        "chunk_number": 1,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "page_number": 1,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "chunk_number": 3,
+        "page_number": 1,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 2,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "chunk_number": 2,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 2
+      },
+      {
+        "chunk_number": 3,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 2
+      },
+      {
+        "chunk_number": 4,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 2
+      },
+      {
+        "page_number": 3,
+        "chunk_number": 1,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "page_number": 3,
+        "chunk_number": 2,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 3,
+        "chunk_number": 3
+      },
+      {
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 3,
+        "chunk_number": 4
+      },
+      {
+        "chunk_number": 1,
+        "page_number": 4,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf"
+      },
+      {
+        "page_number": 4,
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "chunk_number": 2
+      },
+      {
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "page_number": 4,
+        "chunk_number": 3
+      },
+      {
+        "source_file": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf",
+        "chunk_number": 4,
+        "page_number": 4
+      }
+    ]
+  },
+  "protected": {
+    "evaluation_cases.json": "ef7eab17138368a7aacb8f98aa52d320625580d0a746596d8d9fb7021fbb4a6f",
+    "evaluation_citation_result_15a.json": "a69ef5f4437a541b86b7a3745e9f6aa563b3cd6c804a38ae6a86522b59612754",
+    "evaluation_citation_result_15a_initial.json": "d78603106352c00abcd80cc9de615365f786cbae83ef151bffe567e4d1106a4b",
+    "evaluation_hard_cases.json": "22079d98e87a9768f1e3220ef2df73e95a2157927a53904b51f9c7db7844644f",
+    "evaluation_hard_result.json": "a6dc60a281ffd860b3f7bc520b1fb0575fbf3104308ad08f8be248452b1738fa",
+    "evaluation_hard_result_14c.json": "439c5ceecc34ad0ec4d392d884161758e4ffedfed35d3bf4aa218b3002140a55",
+    "evaluation_hard_result_14c_initial.json": "ef61bcec9eb53c9bb1f3e42a6fcc02a508bbe5c274d0c90d91d794b4726b5494",
+    "evaluation_hard_result_14d.json": "cddc1f5e0bf3f2428dbc2ba06004dda5d5adfc3a408c48cf5147a5d84de86831",
+    "evaluation_hard_result_14e.json": "c9ee659e308f72f468054297a43a004e0458211d59034b71437b8f215e7cf150",
+    "evaluation_hard_result_initial.json": "19f704fb182be285a352f03f32ff171c2cb809df512350b2e099ba78eac9e71b",
+    "evaluation_result.json": "248584c55fa5365b0c012d02d09dbb747c48483ba3871900195fbc1280f36298",
+    "evaluation_v2_cases.json": "ad0455a6a9c49b8fcd513a243891cb8aa5d620c68e0bafe0cdd8276a1c38a0a2",
+    "evaluation_v2_result_16b.json": "7a727400e05a795c75d8c461f6d2fb9e515e844d57a850bc4a756cd7bc3a22e6",
+    "evaluation_v2_review_16b.json": "b400c90aed171996e5db046b44c716d5a10b06bf025db8f2b5a99585cc832a2c",
+    "evaluate_14c.py": "43cccefecb238069135469ef3da4d33fb147c0f1af28943a14a9245d8af0a178",
+    "evaluate_14d.py": "a4b458d9b91258dedbafb60dacfa8d359cb5b61e0d35f44dd9ae9eb033215036",
+    "evaluate_14e.py": "1104381d5668d546e612f4b4fa818b647a610991beb0bc8c622e7e6b0c3ef2cf",
+    "evaluate_citations.py": "bc6fd9dc8767251953518893527b3076e09c9fd91a1da67993501832fa1c616c",
+    "evaluate_hard_rag.py": "4b718e05e0f52055e5d244276669dd0cce7b731b6b615197b1017b35d8c8bf1d",
+    "evaluate_rag.py": "b476583c740c3cc829dbd405047c8e915de08546947449992509f4a07b893ce5",
+    "evaluate_v2.py": "03b2cc8d8fd62572a88d072450b2582b41ceb3ddb294467a6ea3f78e6b8331e7"
+  },
+  "pipeline_before": {
+    "answer_verifier.py": "0fb02d6c549dc0db26403498e7b4a50da2eec48d9bc6fcf4d184d837aba1051d",
+    "api.py": "6a10202b61e0b2885b82d811b855a4e6ad8518b727b6391ef8b8f8c23776e9c2",
+    "chunker.py": "4c588516a05cfde336322986d8af66f3436ec685e2fdf22de215b24596c5742a",
+    "context_expansion.py": "46dd9aa34d5dbf3994bf1cab958d8d5072c8207f9ae7eb435364a2b726a0f553",
+    "document_files.py": "6c7c30aee6cb2cc03f9521bc2ea5fbfd248dd1f7139a05cfd836d2e089fede54",
+    "document_ingestion.py": "2fa54e484b5d2828648917a7382483d247999949942413a92bfbb37c341817a7",
+    "embedder.py": "7eef5fad9ad8e8684a100d56e54f793b72fe26f87e6dd300d50f01b6da6f475f",
+    "evidence_selector.py": "0b772daeece73e9b45701d293308b9c43fc9ff940c2ebf093e1070ef095dd843",
+    "generation_context.py": "c832ce1192b291b48e006b03c073c74a007a9ad60e2231d9aa4ee3c7375c3803",
+    "knowledge_catalog.py": "3181f0578d3e1c5c45ff61ff5362b155d545fee7f2f8b5a464fd7b28475edd86",
+    "main.py": "0f1e475343c3086dcff25ef17cf3566918826a3541fc8181a38ab3f3c1a0144e",
+    "pdf_reader.py": "d67ca120788884bfdec373712d4995cd6bf4bd8f177f16870758971bf4e4f15a",
+    "query_rewriter.py": "c1706d5ad6915cec5d51463feee9f8243543c809ed274e72533b76e579b86705",
+    "query_router.py": "f02eb9ed54b8e23593e07cf735a9e333c0129cf05740e8d5e24e38e567c2f093",
+    "rag_chat.py": "a2a910dbb9894768bcf9669f1203b50a0034a698378d2fc5d114a0d6fc01a933",
+    "retriever.py": "8f0fb216c37d6ba72840e43770a91346a4d98ac95f93ab2f094270ab7e2df14d",
+    "vector_store.py": "17ccf5278663a2b7073a9b1a7641925d1d7aa15406b9db02fc5d55738866b6e8"
+  },
+  "pdf_hashes": {
+    "01_SOP_Cuti_dan_Kehadiran.pdf": "96b3eb62cfd8fa1bce4e9397920e66eeab529482f64a1ddcda74c67449b7028f",
+    "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": "97242e3bb67c6fd226786012002c2feab5c7cc3efaaf84fe03b0270723d76c95",
+    "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": "1bfaab35a4f9b8fe46b0a94f1587dd69c5388fb1cb9bafeed783c0127223bfdb",
+    "04_SOP_Kinerja_dan_Pengembangan.pdf": "8cb18e52e8dea6a4b2b2c7fdd12a944c83ea4b711871fe5bdfefe3f018168a92",
+    "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": "cb0f52e6f2d319d2207a55ed6bcbdfc42a65111540deec4f70ad3b0cab3dd1c2",
+    "06_SOP_Pengadaan_dan_Vendor.pdf": "c0305834b1d8603b4e0f6486cbae4a95f9c2376b92ef29acee97ac11b2d35044",
+    "07_Kebijakan_Kompensasi_dan_Promosi.pdf": "dd62b74b95d60e38d33f36a243b4c0ee3291e0a5b217706ae33d436739829140",
+    "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf": "7bbb68940ff0023fbe0d67bd05231879b23ed8aae0ff7fec742dcfd63d6ee533",
+    "09_Kebijakan_Remote_Work_dan_BYOD.pdf": "c1fe506ea9614db5dfa5c0d4dd9805669e228f5389904826f7696fd7358fb882",
+    "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf": "8551d330408ee9d49d5b11adf1fac70a3f0e007c2bf628e4df88c933dc9e09ca"
+  }
+}

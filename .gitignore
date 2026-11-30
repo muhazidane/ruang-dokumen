@@ -1,0 +1,51 @@
+
+# Local credentials and development environments
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache and testing artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Mutable index and local database backups
+chroma_data/
+chroma_data_backup*/
+
+# Disposable local output
+.qa_*.log
+*.tmp
+*.temp
+Thumbs.db
+.DS_Store
+
+# ==========================================
+# GitHub Publication - Ruang Dokumen V1
+# ==========================================
+
+# Node.js dependencies
+node_modules/
+
+# Local IDE settings
+.vscode/
+
+# Temporary portfolio build artifacts
+/portfolio_ruang_dokumen/_build/
+
+# Raw diagnostic logs
+/diagnostics/**/*.log
+
+# Screenshot QA artifacts
+/screenshots_demo_2026-11-30/_qa/
+
+# Temporary Office files
+~$*.pptx
+~$*.docx

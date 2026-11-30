@@ -1,0 +1,27 @@
+{
+  "authorized_at": "2026-10-21",
+  "authorization": "User authorized transport-only repair and a fresh 55-case benchmark after tests, a new manifest and new preflight.",
+  "old_manifest_archive": "diagnostics\\16e_failed_transport_20261021\\corpus_full_luna_evaluation_manifest_16e.json",
+  "new_manifest": "corpus_full_luna_evaluation_manifest_16e.json",
+  "old_adapter_sha256": "a1f47a53a5105fe2605d788e99c2c32a38e4c931ac9a256020b127116f916bfb",
+  "new_adapter_sha256": "1b3620a782076905ede80ed7f857dc7908bca52ccb6b83c1fb2edb00b57f990e",
+  "new_manifest_sha256": "fe1f920dd03e1ec4c01cd720d20d245c5567e14498fbeb2e56937cbe959a14f6",
+  "changed_runtime_files": [
+    "llm_provider.py"
+  ],
+  "transport": {
+    "verifier": "input=[system message, user message]",
+    "evidence": "input=[system message, user message]"
+  },
+  "all_other_manifest_fields_identical": true,
+  "new_run_reuses_no_prior_cases_requests_or_preflight": true,
+  "integrity_before_run": {
+    "knowledge_base": true,
+    "pdfs": true,
+    "historical_artifacts": true,
+    "engine_frozen": true,
+    "backups": true,
+    "historical_reports": true,
+    "env_file_unchanged": true
+  }
+}

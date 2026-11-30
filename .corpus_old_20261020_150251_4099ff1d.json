@@ -1,0 +1,16 @@
+{
+  "record_count": 42,
+  "embedding_count": 42,
+  "dimensions": 1024,
+  "sources": {
+    "01_SOP_Cuti_dan_Kehadiran.pdf": 9,
+    "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf": 8,
+    "03_SOP_Keamanan_Akses_dan_Perangkat.pdf": 8,
+    "04_SOP_Kinerja_dan_Pengembangan.pdf": 7,
+    "05_SOP_Komunikasi_dan_Etika_Kerja.pdf": 8,
+    "06_SOP_Pengadaan_dan_Vendor.pdf": 2
+  },
+  "unique_ids": 42,
+  "sha256": "d305565bb62d07736bd24075dc5f1398b1e577faee10b085a5290f7900c537d2",
+  "exact_fresh_chunks_match": false
+}

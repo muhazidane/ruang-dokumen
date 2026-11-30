@@ -1,0 +1,1102 @@
+{
+  "stage": "16F-B",
+  "baseline": "16C",
+  "official_result": "evaluation_v2_result_16f_b_twohop.json",
+  "metrics": {
+    "total_pass_rate": {
+      "16c": {
+        "passed": 33,
+        "total": 55,
+        "rate": 0.6
+      },
+      "16f_b": {
+        "passed": 35,
+        "total": 55,
+        "rate": 0.6364
+      },
+      "delta_passed": 2
+    },
+    "retrieval_hit_at_1": {
+      "16c": {
+        "passed": 47,
+        "total": 49,
+        "rate": 0.9592
+      },
+      "16f_b": {
+        "passed": 47,
+        "total": 49,
+        "rate": 0.9592
+      },
+      "delta_passed": 0
+    },
+    "retrieval_hit_at_3": {
+      "16c": {
+        "passed": 49,
+        "total": 49,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 49,
+        "total": 49,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "answer_factual_correctness": {
+      "16c": {
+        "passed": 36,
+        "total": 49,
+        "rate": 0.7347
+      },
+      "16f_b": {
+        "passed": 37,
+        "total": 49,
+        "rate": 0.7551
+      },
+      "delta_passed": 1
+    },
+    "procedure_completeness": {
+      "16c": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2
+      },
+      "16f_b": {
+        "passed": 1,
+        "total": 5,
+        "rate": 0.2
+      },
+      "delta_passed": 0
+    },
+    "multi_topic_correctness": {
+      "16c": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "comparison_correctness": {
+      "16c": {
+        "passed": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 5,
+        "rate": 0.8
+      },
+      "delta_passed": 0
+    },
+    "cross_document_source_coverage": {
+      "16c": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "exception_rule_correctness": {
+      "16c": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4
+      },
+      "16f_b": {
+        "passed": 2,
+        "total": 5,
+        "rate": 0.4
+      },
+      "delta_passed": 0
+    },
+    "false_premise_correctness": {
+      "16c": {
+        "passed": 1,
+        "total": 4,
+        "rate": 0.25
+      },
+      "16f_b": {
+        "passed": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "delta_passed": 1
+    },
+    "conversation_followup_correctness": {
+      "16c": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "topic_switch_correctness": {
+      "16c": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "not_found_correctness": {
+      "16c": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "helpful_not_found_correctness": {
+      "16c": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "overview_correctness": {
+      "16c": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "16f_b": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "delta_passed": 0
+    },
+    "citation_availability": {
+      "16c": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      },
+      "16f_b": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      },
+      "delta_passed": 0
+    },
+    "citation_evidence_correctness": {
+      "16c": {
+        "passed": 34,
+        "total": 49,
+        "rate": 0.6939
+      },
+      "16f_b": {
+        "passed": 35,
+        "total": 49,
+        "rate": 0.7143
+      },
+      "delta_passed": 1
+    },
+    "citation_required_source_coverage": {
+      "16c": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      },
+      "16f_b": {
+        "passed": 45,
+        "total": 49,
+        "rate": 0.9184
+      },
+      "delta_passed": 0
+    }
+  },
+  "case_delta": {
+    "fail_to_pass": [
+      "MT02",
+      "FP02"
+    ],
+    "pass_to_fail": [],
+    "both_fail": [
+      "SF01",
+      "PR01",
+      "PR03",
+      "PR04",
+      "PR05",
+      "MT03",
+      "MT04",
+      "CP01",
+      "CP02",
+      "CP04",
+      "XD01",
+      "XD03",
+      "XD04",
+      "EX02",
+      "EX03",
+      "EX04",
+      "EX05",
+      "FP01",
+      "FP03",
+      "CI01"
+    ],
+    "both_pass": [
+      "SF02",
+      "SF03",
+      "SF04",
+      "SF05",
+      "SF06",
+      "SF07",
+      "SF08",
+      "SF09",
+      "SF10",
+      "PR02",
+      "MT01",
+      "CP03",
+      "CP05",
+      "XD02",
+      "EX01",
+      "FP04",
+      "FU01",
+      "FU02",
+      "FU03",
+      "FU04",
+      "TS01",
+      "TS02",
+      "TS03",
+      "TS04",
+      "NF01",
+      "NF02",
+      "NF03",
+      "NF04",
+      "OV01",
+      "OV02",
+      "CI02",
+      "CI03",
+      "CI04"
+    ]
+  },
+  "changed_cases": [
+    "SF01",
+    "SF03",
+    "SF05",
+    "SF06",
+    "SF07",
+    "SF08",
+    "SF09",
+    "PR01",
+    "PR02",
+    "PR03",
+    "PR05",
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT04",
+    "CP01",
+    "CP02",
+    "CP03",
+    "CP04",
+    "CP05",
+    "XD01",
+    "XD02",
+    "XD03",
+    "XD04",
+    "EX03",
+    "EX04",
+    "EX05",
+    "FP01",
+    "FP02",
+    "FP03",
+    "FP04",
+    "FU03",
+    "FU04",
+    "TS01",
+    "TS02",
+    "TS03",
+    "NF01",
+    "NF02",
+    "CI01",
+    "CI02",
+    "CI03",
+    "CI04"
+  ],
+  "unchanged_cases": [
+    "SF02",
+    "SF04",
+    "SF10",
+    "PR04",
+    "EX01",
+    "EX02",
+    "FU01",
+    "FU02",
+    "TS04",
+    "NF03",
+    "NF04",
+    "OV01",
+    "OV02"
+  ],
+  "required_fact_context_gains_raw": {
+    "XD01": [
+      "phishing_proof"
+    ],
+    "XD04": [
+      "gift_tender"
+    ],
+    "FP02": [
+      "salary_effective"
+    ]
+  },
+  "all_primary_identical_to_16c": true,
+  "context_addition_cases": [
+    "SF01",
+    "SF03",
+    "SF05",
+    "SF06",
+    "SF07",
+    "SF08",
+    "SF09",
+    "PR01",
+    "PR02",
+    "PR03",
+    "PR05",
+    "MT01",
+    "MT02",
+    "MT03",
+    "MT04",
+    "CP02",
+    "CP03",
+    "CP04",
+    "CP05",
+    "XD01",
+    "XD02",
+    "XD03",
+    "XD04",
+    "EX03",
+    "EX04",
+    "EX05",
+    "FP01",
+    "FP02",
+    "FP04",
+    "FU03",
+    "FU04",
+    "TS01",
+    "TS02",
+    "TS03",
+    "NF01",
+    "NF02",
+    "CI01",
+    "CI02",
+    "CI03",
+    "CI04"
+  ],
+  "same_input_output_variations": [
+    "CP01",
+    "FP03"
+  ],
+  "group_membership_changes": {
+    "XD03": [
+      {
+        "topic": "reimbursement",
+        "existing_chunks_newly_assigned": [
+          "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3"
+        ]
+      }
+    ]
+  },
+  "local_request_count_excluding_preflight": 133,
+  "models_observed": [
+    "qwen3:4b-instruct"
+  ],
+  "truncations": [
+    {
+      "id": "PR05",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "MT01",
+      "phase": "verifier",
+      "budget": 192,
+      "eval_count": 192
+    },
+    {
+      "id": "MT01",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "MT02",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "MT03",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "CP02",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "CP04",
+      "phase": "generation",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "CP05",
+      "phase": "verifier",
+      "budget": 192,
+      "eval_count": 192
+    },
+    {
+      "id": "CP05",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "XD01",
+      "phase": "verifier",
+      "budget": 192,
+      "eval_count": 192
+    },
+    {
+      "id": "XD01",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "XD02",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "XD03",
+      "phase": "verifier",
+      "budget": 192,
+      "eval_count": 192
+    },
+    {
+      "id": "XD03",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "XD04",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "EX05",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "CI03",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    },
+    {
+      "id": "CI04",
+      "phase": "evidence",
+      "budget": 256,
+      "eval_count": 256
+    }
+  ],
+  "verifier_verdicts": {
+    "skipped": 25,
+    "pass": 19,
+    "invalid": 7,
+    "null": 3,
+    "revise": 1
+  },
+  "manual_tag_cases": {
+    "answer_gain": [
+      "FP02"
+    ],
+    "context_gain": [
+      "XD01",
+      "XD04",
+      "FP02"
+    ],
+    "context_gain_extra_action": [
+      "CI03"
+    ],
+    "context_noise": [
+      "SF01",
+      "SF03",
+      "SF05",
+      "SF06",
+      "SF07",
+      "SF09",
+      "PR01",
+      "MT04",
+      "XD02",
+      "EX03",
+      "EX04",
+      "FP01",
+      "FP04",
+      "FU03",
+      "FU04",
+      "TS01",
+      "TS02",
+      "NF01",
+      "NF02",
+      "CI01",
+      "CI02",
+      "CI04"
+    ],
+    "evaluator_limitation": [
+      "SF03",
+      "PR05",
+      "MT02",
+      "MT04",
+      "CP01",
+      "EX03",
+      "EX04",
+      "EX05"
+    ],
+    "evidence_change": [
+      "MT02",
+      "CP01",
+      "EX04"
+    ],
+    "evidence_gain": [
+      "FP02"
+    ],
+    "evidence_selection": [
+      "SF01",
+      "PR05",
+      "MT03",
+      "MT04",
+      "XD01",
+      "XD03",
+      "XD04",
+      "EX05",
+      "CI01",
+      "CI03"
+    ],
+    "excerpt_window": [
+      "MT04",
+      "CP02",
+      "XD04"
+    ],
+    "generation_omission": [
+      "PR01",
+      "PR03",
+      "XD01",
+      "XD04",
+      "EX03",
+      "FP01",
+      "FP03",
+      "TS01"
+    ],
+    "missing_context": [
+      "PR05",
+      "EX05"
+    ],
+    "output_change_existing_fact": [
+      "SF08",
+      "PR02",
+      "MT01",
+      "MT03",
+      "CP05",
+      "FP04",
+      "FU04",
+      "TS03"
+    ],
+    "output_change_same_input": [
+      "FP03"
+    ],
+    "truncation": [
+      "CP04"
+    ],
+    "unsupported_new_wording": [
+      "CP02",
+      "XD01",
+      "XD03"
+    ],
+    "unsupported_scope_persists": [
+      "MT02",
+      "CP03"
+    ],
+    "verbosity": [
+      "SF03",
+      "PR02",
+      "CP03"
+    ],
+    "verifier_false_criticism": [
+      "XD02"
+    ],
+    "verifier_invalid": [
+      "MT01",
+      "CP05",
+      "XD01",
+      "XD02",
+      "XD03",
+      "FP01",
+      "CI04"
+    ],
+    "verifier_miss": [
+      "PR03"
+    ],
+    "verifier_overreach": [
+      "FP03"
+    ]
+  },
+  "runtime_delta": [
+    "context_expansion.py"
+  ],
+  "test_files_changed_or_new": [
+    "test_answer_verifier.py",
+    "test_citations.py",
+    "test_corpus_migration.py",
+    "test_full_luna.py",
+    "test_llm_provider.py",
+    "test_reliability_14d.py",
+    "test_robustness_14c.py",
+    "test_smart_chunking.py",
+    "test_twohop_expansion.py"
+  ],
+  "manual_findings": {
+    "SF01": {
+      "tags": [
+        "context_noise",
+        "evidence_selection"
+      ],
+      "finding": "Tambahan 01:2:3 membahas WFH, bukan hak cuti. Jawaban tetap hanya angka 12 hari kerja; citation tetap kosong. Bukti cuti sudah tersedia pada 16C. Perluasan tidak memperbaiki seleksi evidence untuk jawaban singkat ini."
+    },
+    "SF03": {
+      "tags": [
+        "context_noise",
+        "verbosity",
+        "evaluator_limitation"
+      ],
+      "finding": "Tambahan 06:2:1 dan 08:2:1 membahas procurement/card, bukan phishing. Jawaban lebih panjang dengan anjuran tindakan segera yang sudah tersedia pada 03:3:2. Penerima laporan masih generik. Raw PASS tetap; regex keamanan tidak menjamin nama kanal yang eksplisit."
+    },
+    "SF05": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "05:2:3 menambah aturan etika/hadiah pada pertanyaan notulen. Gold fact, jawaban dan citation tidak berubah; manfaat factual tidak terlihat."
+    },
+    "SF06": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "06:2:3 menambah PO/invoice/emergency. Finance Manager dan tiga quotation sudah tersedia; jawaban dan citation stabil."
+    },
+    "SF07": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "07:2:3 memuat tanggal efektif kompensasi, tetapi pertanyaan hanya menanyakan bulan review. Jawaban April dan citation tetap. Tambahan ini berguna pada FP02, tidak diperlukan di sini."
+    },
+    "SF08": {
+      "tags": [
+        "output_change_existing_fact"
+      ],
+      "finding": "08:2:1 menambah aturan kartu/pre-approval. Jawaban kini menegaskan bank/issuer dan segera; ketentuan kehilangan sudah ada pada 08:2:3 lama. PASS tetap, tanpa gold fact baru."
+    },
+    "SF09": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "09:2:3 menambah biaya/jam kerja remote. Jawaban tetap 15 hari kerja. Citation berubah tetapi fakta approval sudah tersedia; ini bukan bukti kenaikan kelengkapan context."
+    },
+    "PR01": {
+      "tags": [
+        "generation_omission",
+        "context_noise"
+      ],
+      "finding": "01:2:3 membahas WFH, tidak memperbaiki omission atasan langsung. Jawaban tetap hanya menyebut Head of Division untuk cuti >=5 hari. Approver lengkap sudah tersedia pada 01:4:1. FAIL tetap karena generation."
+    },
+    "PR02": {
+      "tags": [
+        "verbosity",
+        "output_change_existing_fact"
+      ],
+      "finding": "02:2:3 menambah biaya/card. Bukti asli/digital yang kini disebut eksplisit sudah ada pada 02:2:1. Jawaban 232 menjadi 469 karakter dan mengulang paragraf dalam daftar Jawaban. PASS dan citation tetap; ada verbosity tanpa fakta baru dari two-hop."
+    },
+    "PR03": {
+      "tags": [
+        "generation_omission",
+        "verifier_miss"
+      ],
+      "finding": "03:2:1 menambah akun/password. Jawaban baru menambahkan Security/Service Desk tetapi menghilangkan remote wipe yang disebut 16C. Wipe tetap tersedia pada 03:2:3. Verifier pass melewatkan omission. FAIL tetap, detail yang hilang berubah."
+    },
+    "PR05": {
+      "tags": [
+        "missing_context",
+        "evidence_selection",
+        "evaluator_limitation"
+      ],
+      "finding": "03:2:3 menambah deprovisioning, tetapi tidak menjangkau 10:2:3/10:3:1 untuk handover lima hari dan batas aset normal. Jawaban sesuai jadwal lebih hati-hati daripada penerapan aturan kurir remote ke onsite, namun tetap tidak lengkap. Regex off_assets memberi false positive. Excerpt 10:1:1 hanya scope; 03:3:1 juga lemah untuk klaim akses. Verifier pass."
+    },
+    "MT01": {
+      "tags": [
+        "verifier_invalid",
+        "output_change_existing_fact"
+      ],
+      "finding": "07:2:1 menambah review gaji. Semua gold fact sudah ada; jawaban menambah siklus Maret/September dari context lama. Verifier mencapai length pada 192 token dan fallback ke draft. Citation dua sumber lulus. PASS tetap."
+    },
+    "MT02": {
+      "tags": [
+        "evidence_change",
+        "unsupported_scope_persists",
+        "evaluator_limitation"
+      ],
+      "finding": "FAIL menjadi PASS karena citation kini 09:3:1 dan 03:3:1 mendukung gold BYOD/MFA/VPN/insiden. Tambahan 03:2:3 tidak membawa required fact yang sebelumnya absen. Klaim bahwa remote luar kota ATAU luar negeri memerlukan atasan+HR+IT 15 hari masih menggeneralisasi aturan luar Indonesia; masalah ini juga ada pada 16C. Verifier pass. Gain resmi berasal dari citation, bukan seluruh jawaban menjadi benar."
+    },
+    "MT03": {
+      "tags": [
+        "evidence_selection",
+        "output_change_existing_fact"
+      ],
+      "finding": "02:2:3 dan 08:2:3 menguatkan larangan klaim ganda. Gold bukti/tenggat sudah tersedia. Jawaban lebih pendek dan menghilangkan pengecualian telat dengan HOD yang sebelumnya disebut. Selector hanya memilih 08:1:1 dan 02:1:1, melewatkan 02:2:1 yang memuat bukti asli/digital. Citation tetap FAIL."
+    },
+    "MT04": {
+      "tags": [
+        "evidence_selection",
+        "excerpt_window",
+        "evaluator_limitation",
+        "context_noise"
+      ],
+      "finding": "09:2:3 tidak menambah gold WFH dua hari/review April. Jawaban hampir sama. Citation tambahan 09:2:1 mendukung remote, tetapi bukan gold yang dinilai. Window 07:1:1 masih mengambil scope, bukan April. FAIL citation tetap."
+    },
+    "CP01": {
+      "tags": [
+        "evidence_change",
+        "evaluator_limitation"
+      ],
+      "finding": "Tidak ada context tambahan dan input generation sama; jawaban juga identik. Citation berubah sehingga tidak boleh diatribusikan ke two-hop. Window 06:1:1 memuat prinsip perbedaan proses/vendor, tetapi tidak definisi pemasok yang diminta regex; 06:2:2 mendukung onboarding tambahan tetapi ditolak scorer karena bukan gold yang ditegaskan. FAIL tetap."
+    },
+    "CP02": {
+      "tags": [
+        "excerpt_window",
+        "unsupported_new_wording"
+      ],
+      "finding": "02:2:3 dan 08:2:3 menguatkan larangan double claim yang juga disebut 16C. Kedua definisi sudah ada pada primary lama dan dipilih, tetapi excerpt 350 karakter tetap melewatkan definisi. Wording baru semua transaksi dikonfirmasi maksimal lima hari tidak eksplisit didukung: dokumen mengatur penyerahan bukti. Verifier pass. FAIL tetap."
+    },
+    "CP03": {
+      "tags": [
+        "unsupported_scope_persists",
+        "verbosity"
+      ],
+      "finding": "09:2:3 tidak mengoreksi klaim WFH hanya dalam kota yang juga muncul pada 16C; pembatasan itu tidak eksplisit pada context. Jawaban mengulang approval luar Indonesia, dan ulangan kedua tidak menyebut hari kerja. PASS tetap; verifier pass tidak menjamin seluruh klaim tambahan benar."
+    },
+    "CP04": {
+      "tags": [
+        "truncation"
+      ],
+      "finding": "10:2:3 menambah detail offboarding. Generation tetap done_reason=length pada budget 256; HTTP 502 dan FAIL sama seperti 16C. Tidak ada retry atau kenaikan budget. Observer lama tidak menyimpan rendered generation input jika generation gagal; kesamaan string input tidak dapat dipastikan, tetapi primary/context IDs tersedia."
+    },
+    "CP05": {
+      "tags": [
+        "verifier_invalid",
+        "output_change_existing_fact"
+      ],
+      "finding": "07:2:1 menambah review April, bukan required fact baru. Jawaban pelatihan/promosi tetap benar; syarat role/grade berasal dari eligibility yang sudah tersedia. Verifier length 192, draft dipertahankan. PASS tetap."
+    },
+    "XD01": {
+      "tags": [
+        "context_gain",
+        "generation_omission",
+        "unsupported_new_wording",
+        "evidence_selection",
+        "verifier_invalid"
+      ],
+      "finding": "03:2:3 kini membawa preservasi email phishing dan gold phishing_proof masuk context. Jawaban menyebut jangan hapus email, tetapi kehilangan registrasi IT dan MFA/VPN eksplisit yang masih tersedia. Tambahan larangan menghapus akun tidak dinyatakan dokumen (dokumen melarang menghapus email phishing). Verifier length 192 lalu fallback. Selector memilih 09:3:1 dan 03:3:1, tidak 03:2:3; excerpt tidak membuktikan preservasi. FAIL tetap, bahkan check citation baru gagal. Context membaik, jawaban/evidence belum."
+    },
+    "XD02": {
+      "tags": [
+        "verifier_false_criticism",
+        "verifier_invalid",
+        "context_noise"
+      ],
+      "finding": "07:2:1 menambah review April. Jawaban approval pelatihan >Rp2,5 juta dan PIP menghambat promosi tetap didukung. Verifier mengembalikan objek error dengan kritik literal pelatihan Rp4 juta tidak ada, padahal threshold >Rp2,5 juta cukup. Schema validator menolak output ini sehingga draft benar tidak direvisi. PASS tetap; false criticism tidak menjadi kerusakan jawaban."
+    },
+    "XD03": {
+      "tags": [
+        "evidence_selection",
+        "unsupported_new_wording",
+        "verifier_invalid"
+      ],
+      "finding": "Tambahan 01:2:1 tidak relevan dan 08:2:3 memberi aturan no-double-claim langsung, tetapi fakta itu sudah ada pada 02:2:3/08:4:1 lama. Jawaban baru mewajibkan rekonsiliasi selesai 10 hari kerja: dokumen hanya menyatakan Finance dapat suspend kartu jika keterlambatan >10 hari. Verifier length 192. Citation 02:2:2 justru memuat lead time perjalanan, bukan deadline rekonsiliasi; 08:1:1/02:1:1 juga melewatkan evidence no-double-claim. FAIL citation tetap."
+    },
+    "XD04": {
+      "tags": [
+        "context_gain",
+        "generation_omission",
+        "evidence_selection",
+        "excerpt_window"
+      ],
+      "finding": "05:2:3 kini menambah canonical gift_tender yang diizinkan scorer; aturan setara sudah tersedia dari dokumen 06 pada 16C. Jawaban baru benar menolak/melaporkan hadiah Rp300 ribu saat tender, tetapi menghilangkan definisi proses pengadaan dan hanya memberi threshold approval. Selector memilih 06:2:3 dan 05:1:1; excerpt keduanya tidak memuat larangan tender yang diklaim. FAIL tetap; akses gold membaik tetapi generation dan evidence tidak memanfaatkannya."
+    },
+    "EX03": {
+      "tags": [
+        "context_noise",
+        "evaluator_limitation",
+        "generation_omission"
+      ],
+      "finding": "10:2:3 membahas offboarding, tidak relevan. Jawaban mengikuti catatan 04:3:2: pelatihan wajib terjadwal dapat tanpa batas 10 hari kerja, biaya/kehadiran tetap dicatat. Scorer training_exception mensyaratkan kata HR, yang ada pada ketentuan tabel 04:3:1 tetapi tidak disebut jawaban. Jadi jawaban didukung catatan corpus namun tidak melengkapi otoritas pengecualian HR yang diharapkan rubric. FAIL resmi dipertahankan; bukan kegagalan retrieval."
+    },
+    "EX04": {
+      "tags": [
+        "context_noise",
+        "evidence_change",
+        "evaluator_limitation"
+      ],
+      "finding": "05:2:1 menambah komunikasi, bukan gold baru. Jawaban menolak hadiah saat tender dan menjelaskan threshold bukan izin. Scorer tetap meminta aturan umum pelaporan >Rp500 ribu secara eksplisit; dua citation tambahan yang secara semantik mendukung interpretasi ditolak regex. FAIL tetap; bukan kegagalan retrieval tender."
+    },
+    "EX05": {
+      "tags": [
+        "missing_context",
+        "evaluator_limitation",
+        "evidence_selection"
+      ],
+      "finding": "03:2:3 menambah pencabutan akses tetapi tidak menjangkau batas aset normal 10:2:3/10:3:1. Jawaban masih salah menyebut tiga hari kurir sebagai batas normal serta menyangkal pengecualian. Verifier pass. Regex off_assets memberi false positive; raw answer/exception true tidak berarti jawaban lengkap. Excerpt 03:3:1 juga tidak mendukung akses. FAIL citation tetap."
+    },
+    "FP01": {
+      "tags": [
+        "generation_omission",
+        "verifier_invalid",
+        "context_noise"
+      ],
+      "finding": "01:2:3 menambah WFH. Jawaban tetap mengoreksi 30 menjadi 12 hari kerja setelah tiga bulan tetapi tidak menjawab cara mengajukan. Context prosedur tersedia. Verifier invalid, fallback draft. FAIL answer/false-premise tetap."
+    },
+    "FP02": {
+      "tags": [
+        "context_gain",
+        "answer_gain",
+        "evidence_gain"
+      ],
+      "finding": "07:2:3 menambah salary_effective: payroll cycle pertama setelah tanggal efektif dalam surat perubahan. Pada 16C fakta ini tidak masuk context dan tidak dijawab. Kini jawaban mengoreksi premis kenaikan otomatis sekaligus menjawab kapan berlaku, verifier pass, selector memilih chunk baru dengan excerpt yang memuat aturan tersebut. FAIL menjadi PASS dengan rantai context -> answer -> evidence yang lengkap."
+    },
+    "FP03": {
+      "tags": [
+        "generation_omission",
+        "verifier_overreach",
+        "output_change_same_input"
+      ],
+      "finding": "Tidak ada tambahan context; input generation identik. Draft mengoreksi larangan pribadi tetapi mengabaikan tenggat. Verifier benar meminta tenggat, sekaligus menambahkan transaksi besar yang tidak mengubah tenggat. Revision menjawab lima hari dan menambah approval >Rp3 juta namun membuang koreksi premis. FAIL tetap. Variasi output/citation downstream tidak dapat diatribusikan ke two-hop."
+    },
+    "FP04": {
+      "tags": [
+        "output_change_existing_fact",
+        "context_noise"
+      ],
+      "finding": "03:2:3 menambah keamanan perangkat. Jawaban menambah catatan rotasi hanya pada sistem yang mewajibkan, didukung 03:2:1 lama. Koreksi 12 karakter/tidak sama akun pribadi tetap benar. PASS tetap tanpa required fact baru."
+    },
+    "FU03": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "08:2:1 menambah aturan kartu. Rewriting dan primary sama; jawaban reimbursement 30 hari kalender serta citation tetap. Tidak ada manfaat factual tambahan."
+    },
+    "FU04": {
+      "tags": [
+        "output_change_existing_fact",
+        "context_noise"
+      ],
+      "finding": "09:2:3 menambah biaya/jam remote. Jawaban dipersingkat menjadi minimal 15 hari kerja, tetap sesuai pertanyaan follow-up dan context lama. Citation berubah, tidak ada gold fact baru. PASS tetap."
+    },
+    "TS01": {
+      "tags": [
+        "generation_omission",
+        "context_noise"
+      ],
+      "finding": "03:2:1 menambah autentikasi. Jawaban baru tetap menyebut satu jam/blokir tetapi menghilangkan remote wipe yang disebut 16C dan tetap tersedia pada 03:2:3. Tambahan ikuti aturan remote work didukung contoh 03:4:1 yang sudah tersedia. Verifier skipped sesuai trigger lama. Raw PASS karena gold hanya tenggat, meskipun kelengkapan tindakan menurun."
+    },
+    "TS02": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "07:2:3 menambah tanggal efektif gaji. Pertanyaan hanya bulan review; jawaban April dan citation tidak berubah. PASS tetap tanpa manfaat factual tambahan."
+    },
+    "TS03": {
+      "tags": [
+        "output_change_existing_fact"
+      ],
+      "finding": "08:2:1 menambah aturan kartu/pre-approval. Jawaban kini eksplisit bank/issuer, Finance, segera dan setelah diketahui; semuanya sudah tersedia pada 08:2:3 lama. PASS tetap, tanpa gold baru."
+    },
+    "NF01": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "10:2:3 tentang offboarding tidak menyediakan program saham yang ditanyakan. Jawaban not-found dan sources kosong tetap benar; tidak ada hallucination atau citation palsu. PASS tetap."
+    },
+    "NF02": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "07:2:3 memuat tanggal efektif kompensasi, bukan bonus Lebaran yang dijamin. Jawaban not-found dan sources kosong tetap benar. PASS tetap."
+    },
+    "CI01": {
+      "tags": [
+        "evidence_selection",
+        "context_noise"
+      ],
+      "finding": "01:2:3 membahas WFH. Gold cuti 12 hari tetap tersedia; answer numeric-only tetap sama dan sumber kosong. Raw FAIL citation sama 16C. Two-hop tidak memperbaiki pemilihan evidence jawaban angka."
+    },
+    "CI02": {
+      "tags": [
+        "context_noise"
+      ],
+      "finding": "08:2:1 menambah aturan corporate card, bukan tenggat reimbursement. Jawaban 30 hari kalender dan citation 02:4:2 tetap. PASS tetap tanpa gold baru."
+    },
+    "CI03": {
+      "tags": [
+        "context_gain_extra_action",
+        "evidence_selection"
+      ],
+      "finding": "03:2:3 dan 08:2:3 menambah aturan kehilangan langsung. Gold tenggat 30 menit/satu jam sudah ada. Jawaban kini menambahkan blokir/remote wipe secara benar, dengan wipe eksplisit pada chunk baru 03:2:3. Selector tetap memilih 08:4:2 dan 03:3:1: tenggat/blokir terdukung tetapi excerpt tidak memuat wipe. Raw PASS tetap karena scorer hanya menilai gold tenggat; evidence belum menopang semua klaim tambahan."
+    },
+    "CI04": {
+      "tags": [
+        "verifier_invalid",
+        "context_noise"
+      ],
+      "finding": "07:2:1 menambah review April. Required facts approval >Rp2,5 juta dan PIP sudah ada; perubahan wording PIP aktif tidak mengubah makna. Citation tetap dua sumber benar. Verifier invalid dan fallback ke draft; PASS tetap tanpa gold baru."
+    }
+  },
+  "integrity": {
+    "database": true,
+    "pdfs": true,
+    "historical_files": true,
+    "backups": true,
+    "foundation": true,
+    "tests": true,
+    "harness": true,
+    "dataset": true,
+    "scorer": true,
+    "frozen_manifest_matches_current": true
+  },
+  "old_truncations": [
+    {
+      "id": "CP04",
+      "phase": "generation",
+      "budget": 256
+    },
+    {
+      "id": "CP05",
+      "phase": "evidence",
+      "budget": 256
+    },
+    {
+      "id": "XD01",
+      "phase": "evidence",
+      "budget": 256
+    },
+    {
+      "id": "XD02",
+      "phase": "evidence",
+      "budget": 256
+    },
+    {
+      "id": "XD03",
+      "phase": "verifier",
+      "budget": 192
+    },
+    {
+      "id": "CI04",
+      "phase": "evidence",
+      "budget": 256
+    }
+  ],
+  "truncation_counts": {
+    "16c": {
+      "generation": 1,
+      "evidence": 4,
+      "verifier": 1
+    },
+    "16f_b": {
+      "evidence": 13,
+      "verifier": 4,
+      "generation": 1
+    }
+  },
+  "old_verifier_verdicts": {
+    "skipped": 25,
+    "pass": 23,
+    "null": 3,
+    "invalid": 3,
+    "revise": 1
+  },
+  "selector_fallback_cases": {
+    "16c": [
+      "SF01",
+      "MT01",
+      "CP05",
+      "XD01",
+      "XD02",
+      "XD03",
+      "FP01",
+      "CI01",
+      "CI04"
+    ],
+    "16f_b": [
+      "SF01",
+      "PR05",
+      "MT01",
+      "MT02",
+      "MT03",
+      "CP02",
+      "CP05",
+      "XD01",
+      "XD02",
+      "XD03",
+      "XD04",
+      "EX05",
+      "FP01",
+      "CI01",
+      "CI03",
+      "CI04"
+    ]
+  },
+  "elapsed_case_seconds": {
+    "16c": 782.039,
+    "16f_b": 829.24
+  },
+  "system_prompt_hashes_unchanged_by_case_phase": true
+}

@@ -1,0 +1,23 @@
+{
+  "purpose": "Minimal JSON-mode compatibility probe, separate from official benchmark and scoring",
+  "output": "{\"ok\":true}",
+  "requests": [
+    {
+      "phase": "evidence",
+      "provider": "openai",
+      "requested_model": "gpt-6-luna",
+      "attempt": 1,
+      "max_output_tokens": 32,
+      "system_sha256": "3090643ea0085bbcdd68713ebef34fced2a8b29539043edfcbc037e36a44a6a6",
+      "prompt_sha256": "db1a21a0bc2ef8fbe13ac4cf044e8c9116d29137d5ed8b916ab63dcb2d4290df",
+      "status": "completed",
+      "input_tokens": 23,
+      "cached_input_tokens": 0,
+      "output_tokens": 12,
+      "reasoning_tokens": 0,
+      "response_model": "gpt-6-luna",
+      "done_reason": "stop",
+      "output": "{\"ok\":true}"
+    }
+  ]
+}

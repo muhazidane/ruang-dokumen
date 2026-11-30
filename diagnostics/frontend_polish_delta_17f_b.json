@@ -1,0 +1,22 @@
+{
+  "stage": "17F-B",
+  "scope": "frontend polish only; no backend/RAG change",
+  "files": {
+    "frontend\\index.html": {
+      "before": "af39606b27c5312660058c997ef319c2f863c408aa9cf249eb130cec33f1fbdc",
+      "after": "bc998380c8632ed524e769389773f948cbd75e16fb173e47bd8e9dd06589459a"
+    },
+    "frontend\\style.css": {
+      "before": "fa4f52f39a0f6e031c4b3c9b60551545018cfa5a25ba0ea8bada201a9e19e025",
+      "after": "f37d84f8449a6706616230d108da5d082fca08c622740c53173620e791c997ae"
+    },
+    "frontend\\app.js": {
+      "before": "00b679886932f7825c1ded64b56ace834b1f3dfe4dc12239828507bd16c95fdc",
+      "after": "44a6de75472ade1aba495d650e3ddd2921c9af3565d6bd6d60743daac83bf505"
+    },
+    "frontend\\documents.js": {
+      "before": "0d0dc3ff0518476c0f889a660e832ec275204aecf55da3ef227cd3dcdbf65a8c",
+      "after": "c14234739e2c25b2c842344f314dad795e7951da0afde75c752f51f4c32a676e"
+    }
+  }
+}

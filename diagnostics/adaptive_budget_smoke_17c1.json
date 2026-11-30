@@ -1,0 +1,1724 @@
+{
+  "stage": "17C-1 smoke",
+  "model_digests": {
+    "qwen3:4b-instruct": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d"
+  },
+  "cases": [
+    {
+      "id": "SMOKE1",
+      "question": "Berapa jatah cuti tahunan?",
+      "trace": {
+        "queries": [
+          {
+            "ids": [
+              [
+                "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+                "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+                "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+              ]
+            ],
+            "documents": [
+              [
+                "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum.",
+                "5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen.",
+                "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung."
+              ]
+            ],
+            "metadatas": [
+              [
+                {
+                  "page_number": 2,
+                  "chunk_number": 1,
+                  "section_title": "2.1 Cuti Tahunan dan Setengah Hari",
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+                },
+                {
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                  "chunk_number": 2,
+                  "page_number": 4,
+                  "section_title": "5. Ringkasan Praktis"
+                },
+                {
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                  "chunk_number": 1,
+                  "section_title": "1. Tujuan dan Ruang Lingkup",
+                  "page_number": 1
+                }
+              ]
+            ],
+            "distances": [
+              [
+                1.0265856981277466,
+                1.0809565782546997,
+                1.1776182651519775
+              ]
+            ]
+          }
+        ],
+        "generation_calls": [
+          {
+            "phase": "generation",
+            "budget": 384,
+            "system_sha256": "53e6dc75a4233fd018706b39e7e4464b7918a284cb9ff1f16c2be7b00f563ea5",
+            "output": "12 hari kerja."
+          },
+          {
+            "phase": "evidence",
+            "budget": 256,
+            "system_sha256": "c0c9b82769d9edcc9367c373ec79a89f6513adaab33c0d89437c2f9a4a0a9a8b",
+            "output": "{\"evidence_ids\":[\"01_SOP_Cuti_dan_Kehadiran.pdf|1|1\",\"01_SOP_Cuti_dan_Kehadiran.pdf|2|1\",\"01_SOP_Cuti_dan_Kehadiran.pdf|4|1\"]}"
+          }
+        ],
+        "query_context": {
+          "original_question": "Berapa jatah cuti tahunan?",
+          "rewriting_used": false,
+          "standalone_query": "Berapa jatah cuti tahunan?",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "route": {
+          "query_type": "single_topic",
+          "topics": [
+            "cuti"
+          ],
+          "subqueries": [
+            "Berapa jatah cuti tahunan?"
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "primary_rows": [
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "page_number": 2,
+            "chunk_number": 1,
+            "section_title": "2.1 Cuti Tahunan dan Setengah Hari",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "chunk_number": 2,
+            "page_number": 4,
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "chunk_number": 1,
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "page_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung."
+          }
+        ],
+        "context_rows": [
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "chunk_number": 1,
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "page_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "page_number": 2,
+            "chunk_number": 1,
+            "section_title": "2.1 Cuti Tahunan dan Setengah Hari",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "section_title": "2.2 Cuti Sakit dan Darurat",
+            "chunk_number": 2,
+            "page_number": 2,
+            "text": "2.2 Cuti Sakit dan Darurat • Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n\n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+            "page_number": 2,
+            "chunk_number": 3,
+            "section_title": "2.3 Kehadiran dan WFH",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "text": "2.3 Kehadiran dan WFH • Jam kerja normal 09.00-18.00 WIB, Senin-Jumat, istirahat 12.00-13.00 WIB.\n\n• Karyawan yang tiba setelah 09.15 mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\nKonflik Jadwal Cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama. Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti mengikuti batas waktu normal atau aturan cuti darurat."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+            "chunk_number": 1,
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 4,
+            "section_title": "4. Contoh Kasus dan Interpretasi",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Ingin cuti 6 hari bulan depan. Ajukan minimal 3 hari kerja sebelumnya; perlu atasan langsung dan Head of Division. HR-SOP-001-V2 Sakit 3 hari berturut-turut. Gunakan cuti sakit dan lampirkan surat medis; jangan mengganti dengan WFH bila tidak mampu bekerja. HR-SOP-001-V2 WFH dari kota lain selama 2 minggu. Butuh persetujuan atasan dan HR; cek ketentuan remote work serta keamanan perangkat. HR-SOP-001-V2 + 09 Cuti bertabrakan dengan perjalanan dinas. Tanggal yang sama tidak boleh dicatat sebagai cuti dan perjalanan dinas sekaligus. HR-SOP-001-V2 + 02"
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "chunk_number": 2,
+            "page_number": 4,
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen."
+          }
+        ],
+        "generation_question": "Berapa jatah cuti tahunan?",
+        "generation_context": "[Chunk #1 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 1 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung.\n\n[Chunk #2 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 2 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum.\n\n[Chunk #3 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 2 | Nomor chunk: 2]\n2.2 Cuti Sakit dan Darurat • Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n\n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja.\n\n[Chunk #4 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 2 | Nomor chunk: 3]\n2.3 Kehadiran dan WFH • Jam kerja normal 09.00-18.00 WIB, Senin-Jumat, istirahat 12.00-13.00 WIB.\n\n• Karyawan yang tiba setelah 09.15 mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\nKonflik Jadwal Cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama. Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti mengikuti batas waktu normal atau aturan cuti darurat.\n\n[Chunk #5 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 4 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Ingin cuti 6 hari bulan depan. Ajukan minimal 3 hari kerja sebelumnya; perlu atasan langsung dan Head of Division. HR-SOP-001-V2 Sakit 3 hari berturut-turut. Gunakan cuti sakit dan lampirkan surat medis; jangan mengganti dengan WFH bila tidak mampu bekerja. HR-SOP-001-V2 WFH dari kota lain selama 2 minggu. Butuh persetujuan atasan dan HR; cek ketentuan remote work serta keamanan perangkat. HR-SOP-001-V2 + 09 Cuti bertabrakan dengan perjalanan dinas. Tanggal yang sama tidak boleh dicatat sebagai cuti dan perjalanan dinas sekaligus. HR-SOP-001-V2 + 02\n\n[Chunk #6 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 4 | Nomor chunk: 2]\n5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen.",
+        "draft_answer": "12 hari kerja.",
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "12 hari kerja.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "12 hari kerja."
+        },
+        "pipeline_result": {
+          "answer": "12 hari kerja.",
+          "sources": [],
+          "routing": {
+            "query_type": "single_topic",
+            "topics": [
+              "cuti"
+            ],
+            "subqueries": [
+              "Berapa jatah cuti tahunan?"
+            ],
+            "retrieval_used": "normal_top_3"
+          },
+          "chunk_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+          ],
+          "primary_chunk_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+          ],
+          "context_chunk_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+          ],
+          "query_context": {
+            "original_question": "Berapa jatah cuti tahunan?",
+            "rewriting_used": false,
+            "standalone_query": "Berapa jatah cuti tahunan?",
+            "rewrite_attempts": [],
+            "rewrite_retry_used": false,
+            "rewrite_fallback_used": false
+          },
+          "generation_budget": 384,
+          "context_groups": [],
+          "verification": {
+            "verification_required": false,
+            "draft_answer": "12 hari kerja.",
+            "verifier_verdict": "skipped",
+            "missing_points": [],
+            "revision_used": false,
+            "revision_succeeded": false,
+            "error": null,
+            "final_answer": "12 hari kerja.",
+            "token_usage": [
+              {
+                "phase": "generation",
+                "num_predict": 384,
+                "model": "qwen3:4b-instruct",
+                "done_reason": "stop",
+                "eval_count": 7,
+                "prompt_eval_count": 1950
+              }
+            ]
+          },
+          "citation": {
+            "candidate_ids": [
+              "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+            ],
+            "selected_ids": [],
+            "fallback_used": true,
+            "fallback_ids": [],
+            "error": "Selector gagal: Evidence terpilih tidak memiliki kecocokan fakta jawaban."
+          }
+        },
+        "http_status": 200,
+        "response": {
+          "answer": "12 hari kerja.",
+          "sources": []
+        },
+        "elapsed_seconds": 19.661
+      },
+      "local_requests": [
+        {
+          "phase": "generation",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 384,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 9.192,
+          "done_reason": "stop",
+          "eval_count": 7,
+          "prompt_eval_count": 1950,
+          "total_duration": 7154702700,
+          "load_duration": 5780393600,
+          "prompt_eval_duration": 1236711000,
+          "eval_duration": 97665000
+        },
+        {
+          "phase": "evidence",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 256,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 4.551,
+          "done_reason": "stop",
+          "eval_count": 60,
+          "prompt_eval_count": 2211,
+          "total_duration": 2520208000,
+          "load_duration": 3790900,
+          "prompt_eval_duration": 1464275000,
+          "eval_duration": 904787000
+        }
+      ]
+    },
+    {
+      "id": "SMOKE2",
+      "question": "Jelaskan prosedur cuti secara lengkap.",
+      "trace": {
+        "queries": [
+          {
+            "ids": [
+              [
+                "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+                "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+                "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+              ]
+            ],
+            "documents": [
+              [
+                "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum.",
+                "5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen.",
+                "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung."
+              ]
+            ],
+            "metadatas": [
+              [
+                {
+                  "section_title": "2.1 Cuti Tahunan dan Setengah Hari",
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                  "page_number": 2,
+                  "chunk_number": 1
+                },
+                {
+                  "page_number": 4,
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+                  "section_title": "5. Ringkasan Praktis",
+                  "chunk_number": 2
+                },
+                {
+                  "page_number": 1,
+                  "chunk_number": 1,
+                  "section_title": "1. Tujuan dan Ruang Lingkup",
+                  "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf"
+                }
+              ]
+            ],
+            "distances": [
+              [
+                1.0366301536560059,
+                1.0396685600280762,
+                1.0579776763916016
+              ]
+            ]
+          }
+        ],
+        "generation_calls": [
+          {
+            "phase": "generation",
+            "budget": 768,
+            "system_sha256": "53e6dc75a4233fd018706b39e7e4464b7918a284cb9ff1f16c2be7b00f563ea5",
+            "output": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit."
+          },
+          {
+            "phase": "evidence",
+            "budget": 256,
+            "system_sha256": "c0c9b82769d9edcc9367c373ec79a89f6513adaab33c0d89437c2f9a4a0a9a8b",
+            "output": "{\"evidence_ids\":[\"01_SOP_Cuti_dan_Kehadiran.pdf|1|1\",\"01_SOP_Cuti_dan_Kehadiran.pdf|2|1\",\"01_SOP_Cuti_dan_Kehadiran.pdf|2|2\",\"01_SOP_Cuti_dan_Kehadiran.pdf|2|3\",\"01_SOP_Cuti_dan_Kehadiran.pdf|4|1\"]}"
+          }
+        ],
+        "query_context": {
+          "original_question": "Jelaskan prosedur cuti secara lengkap.",
+          "rewriting_used": false,
+          "standalone_query": "Jelaskan prosedur cuti secara lengkap.",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "route": {
+          "query_type": "single_topic",
+          "topics": [
+            "cuti"
+          ],
+          "subqueries": [
+            "Jelaskan prosedur cuti secara lengkap."
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "primary_rows": [
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "section_title": "2.1 Cuti Tahunan dan Setengah Hari",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 2,
+            "chunk_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "page_number": 4,
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "section_title": "5. Ringkasan Praktis",
+            "chunk_number": 2,
+            "text": "5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+            "page_number": 1,
+            "chunk_number": 1,
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung."
+          }
+        ],
+        "context_rows": [
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+            "page_number": 1,
+            "chunk_number": 1,
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "section_title": "2.1 Cuti Tahunan dan Setengah Hari",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 2,
+            "chunk_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "chunk_number": 2,
+            "page_number": 2,
+            "section_title": "2.2 Cuti Sakit dan Darurat",
+            "text": "2.2 Cuti Sakit dan Darurat • Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n\n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "page_number": 2,
+            "section_title": "2.3 Kehadiran dan WFH",
+            "chunk_number": 3,
+            "text": "2.3 Kehadiran dan WFH • Jam kerja normal 09.00-18.00 WIB, Senin-Jumat, istirahat 12.00-13.00 WIB.\n\n• Karyawan yang tiba setelah 09.15 mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\nKonflik Jadwal Cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama. Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti mengikuti batas waktu normal atau aturan cuti darurat."
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+            "chunk_number": 1,
+            "section_title": "4. Contoh Kasus dan Interpretasi",
+            "page_number": 4,
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Ingin cuti 6 hari bulan depan. Ajukan minimal 3 hari kerja sebelumnya; perlu atasan langsung dan Head of Division. HR-SOP-001-V2 Sakit 3 hari berturut-turut. Gunakan cuti sakit dan lampirkan surat medis; jangan mengganti dengan WFH bila tidak mampu bekerja. HR-SOP-001-V2 WFH dari kota lain selama 2 minggu. Butuh persetujuan atasan dan HR; cek ketentuan remote work serta keamanan perangkat. HR-SOP-001-V2 + 09 Cuti bertabrakan dengan perjalanan dinas. Tanggal yang sama tidak boleh dicatat sebagai cuti dan perjalanan dinas sekaligus. HR-SOP-001-V2 + 02"
+          },
+          {
+            "id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "page_number": 4,
+            "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+            "section_title": "5. Ringkasan Praktis",
+            "chunk_number": 2,
+            "text": "5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen."
+          }
+        ],
+        "generation_question": "Jelaskan prosedur cuti secara lengkap.",
+        "generation_context": "[Chunk #1 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 1 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Cuti, Kehadiran, dan Work From Home Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen HR-SOP-001-V2\n\nPemilik Kebijakan Human Resources Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur hak cuti, izin ketidakhadiran, keterlambatan, pola kerja dari kantor maupun dari rumah, serta kondisi khusus yang dapat memengaruhi jadwal kerja karyawan tetap dan kontrak.\n\nDefinisi Kunci • Cuti terencana: cuti yang tanggalnya dapat diketahui dan diajukan sebelum hari pelaksanaan.\n\n• Cuti darurat: ketidakhadiran mendadak karena kondisi yang tidak dapat direncanakan.\n\n• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung.\n\n[Chunk #2 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 2 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Cuti Tahunan dan Setengah Hari • Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n• Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya dan harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan lain oleh hukum.\n\n[Chunk #3 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 2 | Nomor chunk: 2]\n2.2 Cuti Sakit dan Darurat • Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n\n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja.\n\n[Chunk #4 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 2 | Nomor chunk: 3]\n2.3 Kehadiran dan WFH • Jam kerja normal 09.00-18.00 WIB, Senin-Jumat, istirahat 12.00-13.00 WIB.\n\n• Karyawan yang tiba setelah 09.15 mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\nKonflik Jadwal Cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama. Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti mengikuti batas waktu normal atau aturan cuti darurat.\n\n[Chunk #5 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 4 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCuti & Kehadiran Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Ingin cuti 6 hari bulan depan. Ajukan minimal 3 hari kerja sebelumnya; perlu atasan langsung dan Head of Division. HR-SOP-001-V2 Sakit 3 hari berturut-turut. Gunakan cuti sakit dan lampirkan surat medis; jangan mengganti dengan WFH bila tidak mampu bekerja. HR-SOP-001-V2 WFH dari kota lain selama 2 minggu. Butuh persetujuan atasan dan HR; cek ketentuan remote work serta keamanan perangkat. HR-SOP-001-V2 + 09 Cuti bertabrakan dengan perjalanan dinas. Tanggal yang sama tidak boleh dicatat sebagai cuti dan perjalanan dinas sekaligus. HR-SOP-001-V2 + 02\n\n[Chunk #6 | File: 01_SOP_Cuti_dan_Kehadiran.pdf | Halaman: 4 | Nomor chunk: 2]\n5. Ringkasan Praktis • 12 hari kerja cuti tahunan setelah 3 bulan masa kerja.\n\n• Pengajuan terencana minimal 3 hari kerja sebelumnya.\n\n• Cuti 5 hari berturut-turut atau lebih memerlukan Head of Division.\n\n• WFH reguler maksimal 2 hari kerja per minggu.\n\n• Kondisi lintas topik harus melihat dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memiliki aturan umum, pengecualian, dan referensi silang agar pertanyaan RAG dapat membutuhkan lebih dari satu bagian atau lebih dari satu dokumen.",
+        "draft_answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit.",
+        "verification": {
+          "verification_required": false,
+          "draft_answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit.",
+          "verifier_verdict": "skipped",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit."
+        },
+        "pipeline_result": {
+          "answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit.",
+          "sources": [
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung.",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 2,
+              "chunk_number": 1,
+              "excerpt": "12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n•",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|1"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 2,
+              "chunk_number": 2,
+              "excerpt": "2.2 Cuti Sakit dan Darurat • Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n\n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja.",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|2"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 2,
+              "chunk_number": 3,
+              "excerpt": "tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\nKonflik Jadwal",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|3"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 4,
+              "chunk_number": 1,
+              "excerpt": "minimal 3 hari kerja sebelumnya; perlu atasan langsung dan Head of Division. HR-SOP-001-V2 Sakit 3 hari berturut-turut. Gunakan cuti sakit dan lampirkan surat medis; jangan mengganti dengan WFH bila tidak mampu bekerja. HR-SOP-001-V2 WFH dari kota lain selama 2 minggu. Butuh persetujuan atasan dan HR; cek ketentuan remote work serta keamanan",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|1"
+            }
+          ],
+          "routing": {
+            "query_type": "single_topic",
+            "topics": [
+              "cuti"
+            ],
+            "subqueries": [
+              "Jelaskan prosedur cuti secara lengkap."
+            ],
+            "retrieval_used": "normal_top_3"
+          },
+          "chunk_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+          ],
+          "primary_chunk_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+          ],
+          "context_chunk_ids": [
+            "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+            "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+          ],
+          "query_context": {
+            "original_question": "Jelaskan prosedur cuti secara lengkap.",
+            "rewriting_used": false,
+            "standalone_query": "Jelaskan prosedur cuti secara lengkap.",
+            "rewrite_attempts": [],
+            "rewrite_retry_used": false,
+            "rewrite_fallback_used": false
+          },
+          "generation_budget": 768,
+          "context_groups": [],
+          "verification": {
+            "verification_required": false,
+            "draft_answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit.",
+            "verifier_verdict": "skipped",
+            "missing_points": [],
+            "revision_used": false,
+            "revision_succeeded": false,
+            "error": null,
+            "final_answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit.",
+            "token_usage": [
+              {
+                "phase": "generation",
+                "num_predict": 768,
+                "model": "qwen3:4b-instruct",
+                "done_reason": "stop",
+                "eval_count": 741,
+                "prompt_eval_count": 1952
+              }
+            ]
+          },
+          "citation": {
+            "candidate_ids": [
+              "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|4|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|4|2"
+            ],
+            "selected_ids": [
+              "01_SOP_Cuti_dan_Kehadiran.pdf|1|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|1",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|2",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|2|3",
+              "01_SOP_Cuti_dan_Kehadiran.pdf|4|1"
+            ],
+            "fallback_used": false,
+            "fallback_ids": [],
+            "error": null
+          }
+        },
+        "http_status": 200,
+        "response": {
+          "answer": "Prosedur cuti secara lengkap berdasarkan SOP Cuti, Kehadiran, dan Work From Home PT Nusantara Digital Prima (Fiktif) adalah sebagai berikut:\n\n1. **Cuti Tahunan**:\n   - Karyawan memperoleh 12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n   - Pengajuan cuti terencana harus dilakukan minimal 3 hari kerja sebelum tanggal cuti.\n   - Cuti berturut-turut sebesar 5 hari atau lebih memerlukan persetujuan tambahan dari Head of Division.\n   - Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan mengurangi saldo cuti sebesar 0,5 hari.\n   - Sisa cuti maksimal 5 hari dapat dibawa ke tahun berikutnya, tetapi harus digunakan paling lambat 31 Maret; sisanya hangus kecuali diwajibkan oleh hukum.\n\n2. **Cuti Sakit dan Darurat**:\n   - Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n   - Cuti sakit lebih dari 2 hari berturut-turut memerlukan surat keterangan medis.\n   - WFH tidak boleh digunakan sebagai pengganti cuti sakit jika karyawan tidak mampu bekerja.\n\n3. **Ketentuan Pengajuan dan Jadwal**:\n   - Cuti yang bertabrakan dengan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Jika perjalanan dinas dibatalkan, karyawan dapat mengajukan cuti sesuai batas waktu normal atau aturan cuti darurat.\n\n4. **Pola Kerja dan Kehadiran**:\n   - Jam kerja normal adalah 09.00–18.00 WIB, Senin-Jumat, dengan istirahat 12.00–13.00 WIB.\n   - Karyawan yang tiba setelah 09.15 harus mencatat alasan keterlambatan; tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n   - WFH reguler maksimal 2 hari kerja per minggu dan harus diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n   - WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\n5. **Kebijakan Tambahan**:\n   - Konflik jadwal antara cuti dan perjalanan dinas tidak boleh dicatat pada tanggal yang sama.\n   - Kondisi lintas topik harus dipertimbangkan dengan dokumen keamanan, remote work, atau perjalanan dinas yang relevan.\n\nCatatan: Cuti terencana harus diajukan minimal 3 hari kerja sebelumnya, dan cuti 5 hari berturut-turut atau lebih memerlukan persetujuan Head of Division. WFH reguler tidak boleh digunakan sebagai pengganti cuti sakit.",
+          "sources": [
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "• WFH reguler: pola kerja dari rumah yang dijadwalkan, bukan pengganti cuti sakit ketika karyawan tidak mampu bekerja.\n\nPrinsip Utama Hak cuti tahunan tetap 12 hari kerja setelah masa kerja 3 bulan. Pengajuan terencana minimal 3 hari kerja sebelumnya. WFH reguler maksimal 2 hari kerja per minggu dan tetap membutuhkan persetujuan atasan langsung.",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|1|1"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 2,
+              "chunk_number": 1,
+              "excerpt": "12 hari kerja cuti tahunan setelah melewati masa kerja 3 bulan.\n\n• Cuti terencana diajukan minimal 3 hari kerja sebelum tanggal cuti.\n\n• Cuti 5 hari kerja berturut-turut atau lebih memerlukan persetujuan tambahan Head of Division.\n\n• Cuti setengah hari diperbolehkan untuk blok pagi atau sore dan tetap mengurangi saldo cuti sebesar 0,5 hari.\n\n•",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|1"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 2,
+              "chunk_number": 2,
+              "excerpt": "2.2 Cuti Sakit dan Darurat • Cuti darurat dapat diajukan pada hari yang sama dengan pemberitahuan kepada atasan sebelum pukul 09.00.\n\n• Cuti sakit lebih dari 2 hari kerja berturut-turut memerlukan surat keterangan medis.\n\n• WFH tidak boleh digunakan sebagai pengganti cuti sakit apabila karyawan tidak mampu bekerja.",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|2"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 2,
+              "chunk_number": 3,
+              "excerpt": "tiga keterlambatan tanpa alasan yang dapat diterima dalam satu bulan menjadi bahan coaching.\n\n• WFH reguler maksimal 2 hari kerja per minggu dan diajukan paling lambat pukul 15.00 pada hari kerja sebelumnya.\n\n• WFH dari lokasi di luar kota tempat kerja selama lebih dari 5 hari kerja memerlukan persetujuan HR selain atasan langsung.\n\nKonflik Jadwal",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|2|3"
+            },
+            {
+              "source_file": "01_SOP_Cuti_dan_Kehadiran.pdf",
+              "page_number": 4,
+              "chunk_number": 1,
+              "excerpt": "minimal 3 hari kerja sebelumnya; perlu atasan langsung dan Head of Division. HR-SOP-001-V2 Sakit 3 hari berturut-turut. Gunakan cuti sakit dan lampirkan surat medis; jangan mengganti dengan WFH bila tidak mampu bekerja. HR-SOP-001-V2 WFH dari kota lain selama 2 minggu. Butuh persetujuan atasan dan HR; cek ketentuan remote work serta keamanan",
+              "evidence_id": "01_SOP_Cuti_dan_Kehadiran.pdf|4|1"
+            }
+          ]
+        },
+        "elapsed_seconds": 23.834
+      },
+      "local_requests": [
+        {
+          "phase": "generation",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 768,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 13.774,
+          "done_reason": "stop",
+          "eval_count": 741,
+          "prompt_eval_count": 1952,
+          "total_duration": 11725912000,
+          "load_duration": 2865100,
+          "prompt_eval_duration": 45398000,
+          "eval_duration": 11424472000
+        },
+        {
+          "phase": "evidence",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 256,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 5.691,
+          "done_reason": "stop",
+          "eval_count": 96,
+          "prompt_eval_count": 2975,
+          "total_duration": 3651447600,
+          "load_duration": 2725400,
+          "prompt_eval_duration": 1960025000,
+          "eval_duration": 1514599000
+        }
+      ]
+    },
+    {
+      "id": "SMOKE3",
+      "question": "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval.",
+      "trace": {
+        "queries": [
+          {
+            "ids": [
+              [
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+                "06_SOP_Pengadaan_dan_Vendor.pdf|4|2"
+              ]
+            ],
+            "documents": [
+              [
+                "5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka.",
+                "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya.",
+                "5. Ringkasan Praktis • Pengadaan = proses pembelian; vendor = pihak pemasok dan lifecycle-nya.\n\n• Threshold approval bertingkat berdasarkan nilai pembelian.\n\n• Vendor baru diverifikasi sebelum menerima PO.\n\n• Invoice vendor maksimal 14 hari setelah pekerjaan selesai.\n\n• Emergency procurement memiliki approval retrospektif maksimal 1 hari kerja.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memberi cukup fakta untuk pertanyaan perbandingan seperti \"apa perbedaan pengadaan dan vendor\" tanpa menulis jawaban persis dalam format FAQ."
+              ]
+            ],
+            "metadatas": [
+              [
+                {
+                  "chunk_number": 2,
+                  "page_number": 4,
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "section_title": "5. Ringkasan Praktis"
+                },
+                {
+                  "section_title": "1. Tujuan dan Ruang Lingkup",
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "chunk_number": 1,
+                  "page_number": 1
+                },
+                {
+                  "section_title": "5. Ringkasan Praktis",
+                  "chunk_number": 2,
+                  "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+                  "page_number": 4
+                }
+              ]
+            ],
+            "distances": [
+              [
+                0.9646165370941162,
+                1.0029927492141724,
+                1.0314788818359375
+              ]
+            ]
+          }
+        ],
+        "generation_calls": [
+          {
+            "phase": "generation",
+            "budget": 1024,
+            "system_sha256": "53e6dc75a4233fd018706b39e7e4464b7918a284cb9ff1f16c2be7b00f563ea5",
+            "output": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi."
+          },
+          {
+            "phase": "verifier",
+            "budget": 192,
+            "system_sha256": "fb11d5f5f386bffc60c0d8fe0dd8637b75c125403edb7d3577491c9610eea446",
+            "output": "{\"verdict\":\"pass\"}"
+          },
+          {
+            "phase": "evidence",
+            "budget": 256,
+            "system_sha256": "c0c9b82769d9edcc9367c373ec79a89f6513adaab33c0d89437c2f9a4a0a9a8b",
+            "output": "{\"evidence_ids\":[\"02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1\",\"02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1\",\"02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2\"]}"
+          }
+        ],
+        "query_context": {
+          "original_question": "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval.",
+          "rewriting_used": false,
+          "standalone_query": "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval.",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "route": {
+          "query_type": "single_topic",
+          "topics": [
+            "reimbursement"
+          ],
+          "subqueries": [
+            "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval."
+          ],
+          "retrieval_used": "normal_top_3"
+        },
+        "primary_rows": [
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "chunk_number": 2,
+            "page_number": 4,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "chunk_number": 1,
+            "page_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya."
+          },
+          {
+            "id": "06_SOP_Pengadaan_dan_Vendor.pdf|4|2",
+            "section_title": "5. Ringkasan Praktis",
+            "chunk_number": 2,
+            "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+            "page_number": 4,
+            "text": "5. Ringkasan Praktis • Pengadaan = proses pembelian; vendor = pihak pemasok dan lifecycle-nya.\n\n• Threshold approval bertingkat berdasarkan nilai pembelian.\n\n• Vendor baru diverifikasi sebelum menerima PO.\n\n• Invoice vendor maksimal 14 hari setelah pekerjaan selesai.\n\n• Emergency procurement memiliki approval retrospektif maksimal 1 hari kerja.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memberi cukup fakta untuk pertanyaan perbandingan seperti \"apa perbedaan pengadaan dan vendor\" tanpa menulis jawaban persis dalam format FAQ."
+          }
+        ],
+        "context_rows": [
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "chunk_number": 1,
+            "page_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 4,
+            "chunk_number": 1,
+            "section_title": "4. Contoh Kasus dan Interpretasi",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Struk makan klien dari 20 hari lalu. Masih dalam batas 30 hari; tetap perlu bukti dan hubungan bisnis. FIN-SOP-002-V2 Perjalanan Singapura tinggal 4 hari lagi. Masuk jalur perjalanan darurat: alasan tertulis dan persetujuan Director. FIN-SOP-002-V2 Hotel dibayar corporate card. Jangan reimbursement transaksi yang sama; rekonsiliasi mengikuti kebijakan corporate card. FIN-SOP-002-V2 + 08 Transaksi pribadi tercampur dengan biaya bisnis. Bagian pribadi tidak boleh direimburse dan harus dipisahkan. FIN-SOP-002-V2"
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "chunk_number": 2,
+            "page_number": 4,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka."
+          },
+          {
+            "id": "06_SOP_Pengadaan_dan_Vendor.pdf|4|1",
+            "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+            "chunk_number": 1,
+            "section_title": "4. Contoh Kasus dan Interpretasi",
+            "page_number": 4,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nPengadaan & Vendor Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Pembelian Rp4 juta. Atasan langsung dapat menyetujui; procurement tetap memastikan proses dan vendor sesuai kebutuhan. PROC-SOP-006-V2 Pembelian Rp12 juta. Finance Manager + minimal 3 quotation, kecuali single-source dibenarkan. PROC-SOP-006-V2 Vendor baru ingin menerima PO. Harus lolos onboarding/verifikasi terlebih dahulu. PROC-SOP-006-V2 Vendor peserta tender memberi hadiah. Ikuti aturan etika: hadiah peserta tender ditolak/dilaporkan tanpa melihat nilai. PROC-SOP-006-V2 + 05"
+          },
+          {
+            "id": "06_SOP_Pengadaan_dan_Vendor.pdf|4|2",
+            "section_title": "5. Ringkasan Praktis",
+            "chunk_number": 2,
+            "source_file": "06_SOP_Pengadaan_dan_Vendor.pdf",
+            "page_number": 4,
+            "text": "5. Ringkasan Praktis • Pengadaan = proses pembelian; vendor = pihak pemasok dan lifecycle-nya.\n\n• Threshold approval bertingkat berdasarkan nilai pembelian.\n\n• Vendor baru diverifikasi sebelum menerima PO.\n\n• Invoice vendor maksimal 14 hari setelah pekerjaan selesai.\n\n• Emergency procurement memiliki approval retrospektif maksimal 1 hari kerja.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memberi cukup fakta untuk pertanyaan perbandingan seperti \"apa perbedaan pengadaan dan vendor\" tanpa menulis jawaban persis dalam format FAQ."
+          }
+        ],
+        "generation_question": "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval.",
+        "generation_context": "[Chunk #1 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 1 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya.\n\n[Chunk #2 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 4 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Struk makan klien dari 20 hari lalu. Masih dalam batas 30 hari; tetap perlu bukti dan hubungan bisnis. FIN-SOP-002-V2 Perjalanan Singapura tinggal 4 hari lagi. Masuk jalur perjalanan darurat: alasan tertulis dan persetujuan Director. FIN-SOP-002-V2 Hotel dibayar corporate card. Jangan reimbursement transaksi yang sama; rekonsiliasi mengikuti kebijakan corporate card. FIN-SOP-002-V2 + 08 Transaksi pribadi tercampur dengan biaya bisnis. Bagian pribadi tidak boleh direimburse dan harus dipisahkan. FIN-SOP-002-V2\n\n[Chunk #3 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 4 | Nomor chunk: 2]\n5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka.\n\n[Chunk #4 | File: 06_SOP_Pengadaan_dan_Vendor.pdf | Halaman: 4 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nPengadaan & Vendor Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Pembelian Rp4 juta. Atasan langsung dapat menyetujui; procurement tetap memastikan proses dan vendor sesuai kebutuhan. PROC-SOP-006-V2 Pembelian Rp12 juta. Finance Manager + minimal 3 quotation, kecuali single-source dibenarkan. PROC-SOP-006-V2 Vendor baru ingin menerima PO. Harus lolos onboarding/verifikasi terlebih dahulu. PROC-SOP-006-V2 Vendor peserta tender memberi hadiah. Ikuti aturan etika: hadiah peserta tender ditolak/dilaporkan tanpa melihat nilai. PROC-SOP-006-V2 + 05\n\n[Chunk #5 | File: 06_SOP_Pengadaan_dan_Vendor.pdf | Halaman: 4 | Nomor chunk: 2]\n5. Ringkasan Praktis • Pengadaan = proses pembelian; vendor = pihak pemasok dan lifecycle-nya.\n\n• Threshold approval bertingkat berdasarkan nilai pembelian.\n\n• Vendor baru diverifikasi sebelum menerima PO.\n\n• Invoice vendor maksimal 14 hari setelah pekerjaan selesai.\n\n• Emergency procurement memiliki approval retrospektif maksimal 1 hari kerja.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja memberi cukup fakta untuk pertanyaan perbandingan seperti \"apa perbedaan pengadaan dan vendor\" tanpa menulis jawaban persis dalam format FAQ.",
+        "draft_answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi.",
+        "verification": {
+          "verification_required": true,
+          "draft_answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi.",
+          "verifier_verdict": "pass",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi."
+        },
+        "pipeline_result": {
+          "answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi.",
+          "sources": [
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1"
+            },
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 4,
+              "chunk_number": 1,
+              "excerpt": "makan klien dari 20 hari lalu. Masih dalam batas 30 hari; tetap perlu bukti dan hubungan bisnis. FIN-SOP-002-V2 Perjalanan Singapura tinggal 4 hari lagi. Masuk jalur perjalanan darurat: alasan tertulis dan persetujuan Director. FIN-SOP-002-V2 Hotel dibayar corporate card. Jangan reimbursement transaksi yang sama; rekonsiliasi mengikuti kebijakan",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1"
+            },
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 4,
+              "chunk_number": 2,
+              "excerpt": "maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+            }
+          ],
+          "routing": {
+            "query_type": "single_topic",
+            "topics": [
+              "reimbursement"
+            ],
+            "subqueries": [
+              "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval."
+            ],
+            "retrieval_used": "normal_top_3"
+          },
+          "chunk_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "06_SOP_Pengadaan_dan_Vendor.pdf|4|2"
+          ],
+          "primary_chunk_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "06_SOP_Pengadaan_dan_Vendor.pdf|4|2"
+          ],
+          "context_chunk_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "06_SOP_Pengadaan_dan_Vendor.pdf|4|1",
+            "06_SOP_Pengadaan_dan_Vendor.pdf|4|2"
+          ],
+          "query_context": {
+            "original_question": "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval.",
+            "rewriting_used": false,
+            "standalone_query": "Jelaskan prosedur reimbursement dari awal sampai akhir termasuk tenggat dan approval.",
+            "rewrite_attempts": [],
+            "rewrite_retry_used": false,
+            "rewrite_fallback_used": false
+          },
+          "generation_budget": 1024,
+          "context_groups": [],
+          "verification": {
+            "verification_required": true,
+            "draft_answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi.",
+            "verifier_verdict": "pass",
+            "missing_points": [],
+            "revision_used": false,
+            "revision_succeeded": false,
+            "error": null,
+            "final_answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi.",
+            "token_usage": [
+              {
+                "phase": "generation",
+                "num_predict": 1024,
+                "model": "qwen3:4b-instruct",
+                "done_reason": "stop",
+                "eval_count": 460,
+                "prompt_eval_count": 1665
+              },
+              {
+                "phase": "verifier",
+                "num_predict": 192,
+                "model": "qwen3:4b-instruct",
+                "done_reason": "stop",
+                "eval_count": 7,
+                "prompt_eval_count": 2279
+              }
+            ]
+          },
+          "citation": {
+            "candidate_ids": [
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+              "06_SOP_Pengadaan_dan_Vendor.pdf|4|1",
+              "06_SOP_Pengadaan_dan_Vendor.pdf|4|2"
+            ],
+            "selected_ids": [
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+            ],
+            "fallback_used": false,
+            "fallback_ids": [],
+            "error": null
+          }
+        },
+        "http_status": 200,
+        "response": {
+          "answer": "Prosedur reimbursement dimulai dengan pembayaran biaya bisnis oleh karyawan, yang harus memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal (biaya valid). Reimbursement diajukan maksimal 30 hari kalender setelah transaksi terjadi.  \n\nUntuk perjalanan dinas, perjalanan domestik harus diajukan minimal 5 hari kerja sebelum keberangkatan, sedangkan perjalanan internasional harus diajukan minimal 10 hari kerja sebelum keberangkatan. Dalam kasus darurat, perjalanan internasional dapat diberlakukan dengan persetujuan dari Direktur.  \n\nUang muka perjalanan wajib dipertanggungjawabkan maksimal 7 hari kalender setelah karyawan kembali dari perjalanan.  \n\nTransaksi yang sama tidak boleh direimburse dua kali; jika biaya dibayar melalui corporate card, maka tidak boleh direimburse ulang, dan harus dilakukan rekonsiliasi sesuai kebijakan corporate card.  \n\nJika terdapat transaksi pribadi yang tercampur dengan biaya bisnis, bagian pribadi tidak boleh direimburse dan harus dipisahkan secara jelas.  \n\nTidak ada penjelasan mengenai proses approval secara eksplisit selain untuk perjalanan darurat yang memerlukan persetujuan Direktur. Tidak disebutkan bahwa ada proses approval berjenjang untuk reimbursement secara umum.  \n\nJadi, prosedur reimbursement mencakup: pembayaran biaya valid, pengajuan maksimal 30 hari setelah transaksi, persyaratan perjalanan dinas (5 hari kerja domestik, 10 hari kerja internasional), pengecualian darurat dengan persetujuan Direktur, pertanggungjawaban uang muka maksimal 7 hari setelah kembali, dan tidak pengulangan pembayaran melalui corporate card atau transaksi pribadi.",
+          "sources": [
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1"
+            },
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 4,
+              "chunk_number": 1,
+              "excerpt": "makan klien dari 20 hari lalu. Masih dalam batas 30 hari; tetap perlu bukti dan hubungan bisnis. FIN-SOP-002-V2 Perjalanan Singapura tinggal 4 hari lagi. Masuk jalur perjalanan darurat: alasan tertulis dan persetujuan Director. FIN-SOP-002-V2 Hotel dibayar corporate card. Jangan reimbursement transaksi yang sama; rekonsiliasi mengikuti kebijakan",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1"
+            },
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 4,
+              "chunk_number": 2,
+              "excerpt": "maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+            }
+          ]
+        },
+        "elapsed_seconds": 21.21
+      },
+      "local_requests": [
+        {
+          "phase": "generation",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 1024,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 10.44,
+          "done_reason": "stop",
+          "eval_count": 460,
+          "prompt_eval_count": 1665,
+          "total_duration": 8414309400,
+          "load_duration": 2296200,
+          "prompt_eval_duration": 1118180000,
+          "eval_duration": 7027080000
+        },
+        {
+          "phase": "verifier",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 192,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 3.863,
+          "done_reason": "stop",
+          "eval_count": 7,
+          "prompt_eval_count": 2279,
+          "total_duration": 1794116700,
+          "load_duration": 2644600,
+          "prompt_eval_duration": 1535442000,
+          "eval_duration": 95876000
+        },
+        {
+          "phase": "evidence",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 256,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 4.79,
+          "done_reason": "stop",
+          "eval_count": 66,
+          "prompt_eval_count": 2345,
+          "total_duration": 2762888400,
+          "load_duration": 2954100,
+          "prompt_eval_duration": 1560877000,
+          "eval_duration": 1020562000
+        }
+      ]
+    },
+    {
+      "id": "SMOKE4",
+      "question": "Jelaskan perbedaan reimbursement dan corporate card beserta aturan penggunaannya.",
+      "trace": {
+        "queries": [
+          {
+            "ids": [
+              [
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+              ]
+            ],
+            "documents": [
+              [
+                "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya.",
+                "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Reimbursement • Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan.\n\n• Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.\n\n• Biaya pribadi, denda, dan pembelian yang tidak terkait pekerjaan tidak dapat direimburse.\n\n• Biaya tanpa struk sampai Rp250.000 dapat menggunakan deklarasi kehilangan bukti maksimal satu kali per bulan dengan persetujuan atasan.\n\n• Pengajuan setelah 30 hari kalender dapat ditolak Finance kecuali ada persetujuan tertulis Head of Division.",
+                "5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka."
+              ]
+            ],
+            "metadatas": [
+              [
+                {
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "chunk_number": 1,
+                  "page_number": 1,
+                  "section_title": "1. Tujuan dan Ruang Lingkup"
+                },
+                {
+                  "page_number": 2,
+                  "section_title": "2.1 Reimbursement",
+                  "chunk_number": 1,
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"
+                },
+                {
+                  "chunk_number": 2,
+                  "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+                  "page_number": 4,
+                  "section_title": "5. Ringkasan Praktis"
+                }
+              ]
+            ],
+            "distances": [
+              [
+                0.9390462040901184,
+                0.9521427154541016,
+                1.0917959213256836
+              ]
+            ]
+          },
+          {
+            "ids": [
+              [
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1"
+              ]
+            ],
+            "documents": [
+              [
+                "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nKebijakan Corporate Card dan Pengeluaran Bisnis Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-POL-008-V1\n\nPemilik Kebijakan Finance Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup Kebijakan ini mengatur penggunaan corporate card, bukti transaksi, rekonsiliasi, pembelian yang dilarang, transaksi perjalanan, kehilangan kartu, serta hubungan dengan reimbursement pribadi dan procurement.\n\nDefinisi Kunci • Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya bisnis.\n\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n\n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n\nPrinsip Utama Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan.",
+                "5. Ringkasan Praktis • Corporate card hanya untuk biaya bisnis.\n\n• Bukti transaksi maksimal 5 hari kerja.\n\n• Kartu hilang: issuer/Finance maksimal 30 menit.\n\n• Tidak boleh double claim corporate card + reimbursement.\n\n• Threshold kartu tidak menggantikan aturan procurement.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja overlap dengan reimbursement, travel, procurement, dan security agar satu kejadian dapat memiliki beberapa tenggat berbeda.",
+                "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Penggunaan dan Batas • Kartu hanya digunakan oleh pemegang yang ditetapkan dan tidak boleh dipinjamkan.\n\n• Transaksi tunggal di atas Rp3.000.000 memerlukan pre-approval Head of Division kecuali sudah tercakup dalam travel request atau purchase request yang disetujui.\n\n• Pembelian barang rutin yang seharusnya melalui PO tidak boleh dipecah menjadi beberapa transaksi kartu untuk menghindari threshold procurement.\n\n• Penggunaan pribadi dilarang; jika terjadi tidak sengaja, jumlah tersebut dikembalikan ke perusahaan maksimal 3 hari kerja."
+              ]
+            ],
+            "metadatas": [
+              [
+                {
+                  "section_title": "1. Tujuan dan Ruang Lingkup",
+                  "chunk_number": 1,
+                  "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+                  "page_number": 1
+                },
+                {
+                  "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+                  "chunk_number": 2,
+                  "page_number": 4,
+                  "section_title": "5. Ringkasan Praktis"
+                },
+                {
+                  "chunk_number": 1,
+                  "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+                  "section_title": "2.1 Penggunaan dan Batas",
+                  "page_number": 2
+                }
+              ]
+            ],
+            "distances": [
+              [
+                0.5951794385910034,
+                0.7656030654907227,
+                0.8076552152633667
+              ]
+            ]
+          }
+        ],
+        "generation_calls": [
+          {
+            "phase": "generation",
+            "budget": 1024,
+            "system_sha256": "53e6dc75a4233fd018706b39e7e4464b7918a284cb9ff1f16c2be7b00f563ea5",
+            "output": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi."
+          },
+          {
+            "phase": "verifier",
+            "budget": 192,
+            "system_sha256": "fb11d5f5f386bffc60c0d8fe0dd8637b75c125403edb7d3577491c9610eea446",
+            "output": "{\"verdict\":\"pass\"}"
+          },
+          {
+            "phase": "evidence",
+            "budget": 256,
+            "system_sha256": "c0c9b82769d9edcc9367c373ec79a89f6513adaab33c0d89437c2f9a4a0a9a8b",
+            "error": "ValueError: Jawaban terpotong karena mencapai batas token (done_reason=length, num_predict=256)."
+          }
+        ],
+        "query_context": {
+          "original_question": "Jelaskan perbedaan reimbursement dan corporate card beserta aturan penggunaannya.",
+          "rewriting_used": false,
+          "standalone_query": "Jelaskan perbedaan reimbursement dan corporate card beserta aturan penggunaannya.",
+          "rewrite_attempts": [],
+          "rewrite_retry_used": false,
+          "rewrite_fallback_used": false
+        },
+        "route": {
+          "query_type": "multi_topic",
+          "topics": [
+            "reimbursement",
+            "corporate card"
+          ],
+          "subqueries": [
+            "Bagaimana ketentuan dan pengajuan reimbursement pengeluaran kantor?",
+            "Apa aturan penggunaan corporate card atau kartu perusahaan untuk pengeluaran bisnis?"
+          ],
+          "retrieval_used": "top_3_per_topic"
+        },
+        "primary_rows": [
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "chunk_number": 1,
+            "page_number": 1,
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "chunk_number": 1,
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "page_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nKebijakan Corporate Card dan Pengeluaran Bisnis Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-POL-008-V1\n\nPemilik Kebijakan Finance Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup Kebijakan ini mengatur penggunaan corporate card, bukti transaksi, rekonsiliasi, pembelian yang dilarang, transaksi perjalanan, kehilangan kartu, serta hubungan dengan reimbursement pribadi dan procurement.\n\nDefinisi Kunci • Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya bisnis.\n\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n\n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n\nPrinsip Utama Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+            "page_number": 2,
+            "section_title": "2.1 Reimbursement",
+            "chunk_number": 1,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Reimbursement • Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan.\n\n• Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.\n\n• Biaya pribadi, denda, dan pembelian yang tidak terkait pekerjaan tidak dapat direimburse.\n\n• Biaya tanpa struk sampai Rp250.000 dapat menggunakan deklarasi kehilangan bukti maksimal satu kali per bulan dengan persetujuan atasan.\n\n• Pengajuan setelah 30 hari kalender dapat ditolak Finance kecuali ada persetujuan tertulis Head of Division."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2",
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "chunk_number": 2,
+            "page_number": 4,
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • Corporate card hanya untuk biaya bisnis.\n\n• Bukti transaksi maksimal 5 hari kerja.\n\n• Kartu hilang: issuer/Finance maksimal 30 menit.\n\n• Tidak boleh double claim corporate card + reimbursement.\n\n• Threshold kartu tidak menggantikan aturan procurement.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja overlap dengan reimbursement, travel, procurement, dan security agar satu kejadian dapat memiliki beberapa tenggat berbeda."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "chunk_number": 2,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 4,
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1",
+            "chunk_number": 1,
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "section_title": "2.1 Penggunaan dan Batas",
+            "page_number": 2,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Penggunaan dan Batas • Kartu hanya digunakan oleh pemegang yang ditetapkan dan tidak boleh dipinjamkan.\n\n• Transaksi tunggal di atas Rp3.000.000 memerlukan pre-approval Head of Division kecuali sudah tercakup dalam travel request atau purchase request yang disetujui.\n\n• Pembelian barang rutin yang seharusnya melalui PO tidak boleh dipecah menjadi beberapa transaksi kartu untuk menghindari threshold procurement.\n\n• Penggunaan pribadi dilarang; jika terjadi tidak sengaja, jumlah tersebut dikembalikan ke perusahaan maksimal 3 hari kerja."
+          }
+        ],
+        "context_rows": [
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "chunk_number": 1,
+            "page_number": 1,
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+            "page_number": 2,
+            "section_title": "2.1 Reimbursement",
+            "chunk_number": 1,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Reimbursement • Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan.\n\n• Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.\n\n• Biaya pribadi, denda, dan pembelian yang tidak terkait pekerjaan tidak dapat direimburse.\n\n• Biaya tanpa struk sampai Rp250.000 dapat menggunakan deklarasi kehilangan bukti maksimal satu kali per bulan dengan persetujuan atasan.\n\n• Pengajuan setelah 30 hari kalender dapat ditolak Finance kecuali ada persetujuan tertulis Head of Division."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "chunk_number": 2,
+            "section_title": "2.2 Perjalanan Dinas",
+            "page_number": 2,
+            "text": "2.2 Perjalanan Dinas • Domestik: minimal 5 hari kerja sebelum keberangkatan.\n\n• Internasional: minimal 10 hari kerja sebelum keberangkatan.\n\n• Semua perjalanan disetujui atasan langsung dan Head of Division.\n\n• Perjalanan internasional darurat kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan persetujuan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+            "page_number": 2,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "section_title": "2.3 Batas Biaya dan Pembayaran",
+            "chunk_number": 3,
+            "text": "2.3 Batas Biaya dan Pembayaran • Makan domestik maksimal Rp250.000 per hari tanpa jamuan klien.\n\n• Hotel domestik maksimal Rp1.200.000 per malam kecuali kota dengan tarif wajar lebih tinggi dan persetujuan Head of Division.\n\n• Transaksi valuta asing menggunakan nilai transaksi pada bukti kartu atau kurs Finance pada tanggal transaksi.\n\n• Finance memverifikasi kelengkapan maksimal 3 hari kerja; pengajuan valid dibayar paling lambat 7 hari kerja setelah dinyatakan valid.\n\nCorporate Card Jika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi yang sama. Ikuti 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf."
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+            "section_title": "4. Contoh Kasus dan Interpretasi",
+            "page_number": 4,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "chunk_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Struk makan klien dari 20 hari lalu. Masih dalam batas 30 hari; tetap perlu bukti dan hubungan bisnis. FIN-SOP-002-V2 Perjalanan Singapura tinggal 4 hari lagi. Masuk jalur perjalanan darurat: alasan tertulis dan persetujuan Director. FIN-SOP-002-V2 Hotel dibayar corporate card. Jangan reimbursement transaksi yang sama; rekonsiliasi mengikuti kebijakan corporate card. FIN-SOP-002-V2 + 08 Transaksi pribadi tercampur dengan biaya bisnis. Bagian pribadi tidak boleh direimburse dan harus dipisahkan. FIN-SOP-002-V2"
+          },
+          {
+            "id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "chunk_number": 2,
+            "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+            "page_number": 4,
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+            "section_title": "1. Tujuan dan Ruang Lingkup",
+            "chunk_number": 1,
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "page_number": 1,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nKebijakan Corporate Card dan Pengeluaran Bisnis Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-POL-008-V1\n\nPemilik Kebijakan Finance Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup Kebijakan ini mengatur penggunaan corporate card, bukti transaksi, rekonsiliasi, pembelian yang dilarang, transaksi perjalanan, kehilangan kartu, serta hubungan dengan reimbursement pribadi dan procurement.\n\nDefinisi Kunci • Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya bisnis.\n\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n\n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n\nPrinsip Utama Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1",
+            "chunk_number": 1,
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "section_title": "2.1 Penggunaan dan Batas",
+            "page_number": 2,
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Penggunaan dan Batas • Kartu hanya digunakan oleh pemegang yang ditetapkan dan tidak boleh dipinjamkan.\n\n• Transaksi tunggal di atas Rp3.000.000 memerlukan pre-approval Head of Division kecuali sudah tercakup dalam travel request atau purchase request yang disetujui.\n\n• Pembelian barang rutin yang seharusnya melalui PO tidak boleh dipecah menjadi beberapa transaksi kartu untuk menghindari threshold procurement.\n\n• Penggunaan pribadi dilarang; jika terjadi tidak sengaja, jumlah tersebut dikembalikan ke perusahaan maksimal 3 hari kerja."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|2",
+            "section_title": "2.2 Bukti dan Rekonsiliasi",
+            "page_number": 2,
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "chunk_number": 2,
+            "text": "2.2 Bukti dan Rekonsiliasi • Bukti transaksi wajib diunggah maksimal 5 hari kerja.\n\n• Jamuan klien mencantumkan tujuan bisnis dan pihak yang hadir.\n\n• Transaksi valuta asing menggunakan nilai yang tercatat pada statement kartu.\n\n• Finance dapat menangguhkan kartu jika rekonsiliasi tertunda lebih dari 10 hari kerja."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|3",
+            "page_number": 2,
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "chunk_number": 3,
+            "section_title": "2.3 Kehilangan dan Reimbursement",
+            "text": "2.3 Kehilangan dan Reimbursement • Kartu hilang atau dicuri dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.\n\n• Jika kehilangan kartu berkaitan dengan kehilangan perangkat kerja atau credential, ikuti juga pelaporan insiden keamanan maksimal 1 jam.\n\n• Jika corporate card tidak tersedia dan karyawan membayar dengan kartu pribadi, klaim mengikuti SOP reimbursement 30 hari.\n\n• Transaksi corporate card tidak boleh diajukan lagi sebagai reimbursement pribadi.\n\nJangan Double Claim Satu biaya hanya boleh diselesaikan melalui satu jalur pembayaran. Corporate card dan reimbursement tidak boleh digunakan untuk transaksi yang sama."
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|1",
+            "page_number": 4,
+            "chunk_number": 1,
+            "section_title": "4. Contoh Kasus dan Interpretasi",
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "text": "PT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Hotel dinas dibayar corporate card. Rekonsiliasi corporate card; jangan ajukan reimbursement biaya yang sama. FIN-POL-008-V1 + 02 Kartu hilang bersama laptop. Lapor issuer/Finance maksimal 30 menit dan Security maksimal 1 jam. FIN-POL-008-V1 + 03 Pembelian kantor Rp12 juta dipecah 3 transaksi. Tidak boleh untuk menghindari procurement; ikuti PR/quotation pada dokumen 06. FIN-POL-008-V1 + 06 Bayar biaya bisnis dengan kartu pribadi. Klaim reimbursement maksimal 30 hari jika biaya valid dan disetujui. FIN-POL-008-V1 + 02"
+          },
+          {
+            "id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2",
+            "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+            "chunk_number": 2,
+            "page_number": 4,
+            "section_title": "5. Ringkasan Praktis",
+            "text": "5. Ringkasan Praktis • Corporate card hanya untuk biaya bisnis.\n\n• Bukti transaksi maksimal 5 hari kerja.\n\n• Kartu hilang: issuer/Finance maksimal 30 menit.\n\n• Tidak boleh double claim corporate card + reimbursement.\n\n• Threshold kartu tidak menggantikan aturan procurement.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja overlap dengan reimbursement, travel, procurement, dan security agar satu kejadian dapat memiliki beberapa tenggat berbeda."
+          }
+        ],
+        "generation_question": "Jelaskan perbedaan reimbursement dan corporate card beserta aturan penggunaannya.\nCHECKLIST JAWABAN: Jawab setiap topik berikut secara terpisah, jangan melewatkan salah satunya.\n1. reimbursement: jawab fokus user 'Jelaskan perbedaan reimbursement' menggunakan kelompok context terkait (termasuk context bersama).\n2. corporate card: jawab fokus user 'corporate card beserta aturan penggunaannya' menggunakan kelompok context terkait (termasuk context bersama).\nGunakan satu poin per topik, maksimal dua kalimat singkat per poin. Jawab detail yang diminta saja, tanpa merangkum seluruh SOP atau menampilkan reasoning.",
+        "generation_context": "TOPIK 1: reimbursement\nFokus user: Jelaskan perbedaan reimbursement\nSub-query retrieval: Bagaimana ketentuan dan pengajuan reimbursement pengeluaran kantor?\n\n[Chunk 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 1 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nSOP Reimbursement dan Perjalanan Dinas Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-SOP-002-V2\n\nPemilik Kebijakan Finance & General Affairs Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup SOP ini mengatur penggantian biaya bisnis, bukti transaksi, uang muka, perjalanan dinas domestik dan internasional, serta kondisi darurat dan penggunaan metode pembayaran yang berbeda.\n\nDefinisi Kunci • Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.\n\n• Uang muka perjalanan: dana perusahaan yang diberikan sebelum perjalanan dan wajib dipertanggungjawabkan.\n\n• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya.\n\n[Chunk 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 2 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Reimbursement • Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan.\n\n• Transaksi di atas Rp1.000.000 memerlukan persetujuan Head of Division selain atasan langsung.\n\n• Biaya pribadi, denda, dan pembelian yang tidak terkait pekerjaan tidak dapat direimburse.\n\n• Biaya tanpa struk sampai Rp250.000 dapat menggunakan deklarasi kehilangan bukti maksimal satu kali per bulan dengan persetujuan atasan.\n\n• Pengajuan setelah 30 hari kalender dapat ditolak Finance kecuali ada persetujuan tertulis Head of Division.\n\n[Chunk 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 2 | Nomor chunk: 2]\n2.2 Perjalanan Dinas • Domestik: minimal 5 hari kerja sebelum keberangkatan.\n\n• Internasional: minimal 10 hari kerja sebelum keberangkatan.\n\n• Semua perjalanan disetujui atasan langsung dan Head of Division.\n\n• Perjalanan internasional darurat kurang dari 10 hari kerja diperbolehkan jika ada alasan bisnis tertulis dan persetujuan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n[Chunk 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 2 | Nomor chunk: 3]\n2.3 Batas Biaya dan Pembayaran • Makan domestik maksimal Rp250.000 per hari tanpa jamuan klien.\n\n• Hotel domestik maksimal Rp1.200.000 per malam kecuali kota dengan tarif wajar lebih tinggi dan persetujuan Head of Division.\n\n• Transaksi valuta asing menggunakan nilai transaksi pada bukti kartu atau kurs Finance pada tanggal transaksi.\n\n• Finance memverifikasi kelengkapan maksimal 3 hari kerja; pengajuan valid dibayar paling lambat 7 hari kerja setelah dinyatakan valid.\n\nCorporate Card Jika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi yang sama. Ikuti 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf.\n\n[Chunk 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 4 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nReimbursement & Travel Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Struk makan klien dari 20 hari lalu. Masih dalam batas 30 hari; tetap perlu bukti dan hubungan bisnis. FIN-SOP-002-V2 Perjalanan Singapura tinggal 4 hari lagi. Masuk jalur perjalanan darurat: alasan tertulis dan persetujuan Director. FIN-SOP-002-V2 Hotel dibayar corporate card. Jangan reimbursement transaksi yang sama; rekonsiliasi mengikuti kebijakan corporate card. FIN-SOP-002-V2 + 08 Transaksi pribadi tercampur dengan biaya bisnis. Bagian pribadi tidak boleh direimburse dan harus dipisahkan. FIN-SOP-002-V2\n\n[Chunk 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2 | File: 02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf | Halaman: 4 | Nomor chunk: 2]\n5. Ringkasan Praktis • Reimbursement: maksimal 30 hari kalender setelah transaksi.\n\n• Perjalanan domestik: 5 hari kerja; internasional: 10 hari kerja sebelum berangkat.\n\n• Darurat internasional dapat menjadi pengecualian dengan Director.\n\n• Uang muka dipertanggungjawabkan maksimal 7 hari kalender setelah kembali.\n\n• Corporate card dan reimbursement tidak boleh mengganti biaya yang sama dua kali.\n\nCatatan untuk Corpus V2 Dokumen ini memiliki beberapa tenggat berbeda (30 hari, 10 hari, 7 hari, 3 hari) agar retrieval harus memahami objek dan konteks, bukan hanya angka.\n\nTOPIK 2: corporate card\nFokus user: corporate card beserta aturan penggunaannya\nSub-query retrieval: Apa aturan penggunaan corporate card atau kartu perusahaan untuk pengeluaran bisnis?\n\n[Chunk 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1 | File: 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf | Halaman: 1 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 1\n\nKebijakan Corporate Card dan Pengeluaran Bisnis Versi Latihan RAG - Corpus V2 | Oktober 2026\n\nKode Dokumen FIN-POL-008-V1\n\nPemilik Kebijakan Finance Berlaku 1 Oktober 2026\n\nStatus Dokumen Latihan - Corpus V2\n\n1. Tujuan dan Ruang Lingkup Kebijakan ini mengatur penggunaan corporate card, bukti transaksi, rekonsiliasi, pembelian yang dilarang, transaksi perjalanan, kehilangan kartu, serta hubungan dengan reimbursement pribadi dan procurement.\n\nDefinisi Kunci • Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya bisnis.\n\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n\n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n\nPrinsip Utama Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis diserahkan maksimal 5 hari kerja setelah transaksi atau setelah kembali dari perjalanan, mana yang relevan.\n\n[Chunk 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1 | File: 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf | Halaman: 2 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 2\n\n2. Ketentuan Operasional 2.1 Penggunaan dan Batas • Kartu hanya digunakan oleh pemegang yang ditetapkan dan tidak boleh dipinjamkan.\n\n• Transaksi tunggal di atas Rp3.000.000 memerlukan pre-approval Head of Division kecuali sudah tercakup dalam travel request atau purchase request yang disetujui.\n\n• Pembelian barang rutin yang seharusnya melalui PO tidak boleh dipecah menjadi beberapa transaksi kartu untuk menghindari threshold procurement.\n\n• Penggunaan pribadi dilarang; jika terjadi tidak sengaja, jumlah tersebut dikembalikan ke perusahaan maksimal 3 hari kerja.\n\n[Chunk 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|2 | File: 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf | Halaman: 2 | Nomor chunk: 2]\n2.2 Bukti dan Rekonsiliasi • Bukti transaksi wajib diunggah maksimal 5 hari kerja.\n\n• Jamuan klien mencantumkan tujuan bisnis dan pihak yang hadir.\n\n• Transaksi valuta asing menggunakan nilai yang tercatat pada statement kartu.\n\n• Finance dapat menangguhkan kartu jika rekonsiliasi tertunda lebih dari 10 hari kerja.\n\n[Chunk 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|3 | File: 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf | Halaman: 2 | Nomor chunk: 3]\n2.3 Kehilangan dan Reimbursement • Kartu hilang atau dicuri dilaporkan ke bank/issuer dan Finance segera, maksimal 30 menit setelah diketahui.\n\n• Jika kehilangan kartu berkaitan dengan kehilangan perangkat kerja atau credential, ikuti juga pelaporan insiden keamanan maksimal 1 jam.\n\n• Jika corporate card tidak tersedia dan karyawan membayar dengan kartu pribadi, klaim mengikuti SOP reimbursement 30 hari.\n\n• Transaksi corporate card tidak boleh diajukan lagi sebagai reimbursement pribadi.\n\nJangan Double Claim Satu biaya hanya boleh diselesaikan melalui satu jalur pembayaran. Corporate card dan reimbursement tidak boleh digunakan untuk transaksi yang sama.\n\n[Chunk 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|1 | File: 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf | Halaman: 4 | Nomor chunk: 1]\nPT Nusantara Digital Prima (Fiktif)\n\nCorporate Card Dokumen simulasi untuk pembelajaran chatbot RAG - Corpus V2 Halaman 4\n\n4. Contoh Kasus dan Interpretasi Kasus Arah Kebijakan Dokumen Terkait Hotel dinas dibayar corporate card. Rekonsiliasi corporate card; jangan ajukan reimbursement biaya yang sama. FIN-POL-008-V1 + 02 Kartu hilang bersama laptop. Lapor issuer/Finance maksimal 30 menit dan Security maksimal 1 jam. FIN-POL-008-V1 + 03 Pembelian kantor Rp12 juta dipecah 3 transaksi. Tidak boleh untuk menghindari procurement; ikuti PR/quotation pada dokumen 06. FIN-POL-008-V1 + 06 Bayar biaya bisnis dengan kartu pribadi. Klaim reimbursement maksimal 30 hari jika biaya valid dan disetujui. FIN-POL-008-V1 + 02\n\n[Chunk 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2 | File: 08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf | Halaman: 4 | Nomor chunk: 2]\n5. Ringkasan Praktis • Corporate card hanya untuk biaya bisnis.\n\n• Bukti transaksi maksimal 5 hari kerja.\n\n• Kartu hilang: issuer/Finance maksimal 30 menit.\n\n• Tidak boleh double claim corporate card + reimbursement.\n\n• Threshold kartu tidak menggantikan aturan procurement.\n\nCatatan untuk Corpus V2 Dokumen ini sengaja overlap dengan reimbursement, travel, procurement, dan security agar satu kejadian dapat memiliki beberapa tenggat berbeda.",
+        "draft_answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi.",
+        "verification": {
+          "verification_required": true,
+          "draft_answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi.",
+          "verifier_verdict": "pass",
+          "missing_points": [],
+          "revision_used": false,
+          "revision_succeeded": false,
+          "error": null,
+          "final_answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi."
+        },
+        "pipeline_result": {
+          "answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi.",
+          "sources": [
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya.",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1"
+            },
+            {
+              "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "tertentu untuk biaya bisnis.\n\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n\n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n\nPrinsip Utama Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis diserahkan maksimal 5 hari kerja",
+              "evidence_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1"
+            }
+          ],
+          "routing": {
+            "query_type": "multi_topic",
+            "topics": [
+              "reimbursement",
+              "corporate card"
+            ],
+            "subqueries": [
+              "Bagaimana ketentuan dan pengajuan reimbursement pengeluaran kantor?",
+              "Apa aturan penggunaan corporate card atau kartu perusahaan untuk pengeluaran bisnis?"
+            ],
+            "retrieval_used": "top_3_per_topic"
+          },
+          "chunk_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1"
+          ],
+          "primary_chunk_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1"
+          ],
+          "context_chunk_ids": [
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+            "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|2",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|3",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|1",
+            "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2"
+          ],
+          "query_context": {
+            "original_question": "Jelaskan perbedaan reimbursement dan corporate card beserta aturan penggunaannya.",
+            "rewriting_used": false,
+            "standalone_query": "Jelaskan perbedaan reimbursement dan corporate card beserta aturan penggunaannya.",
+            "rewrite_attempts": [],
+            "rewrite_retry_used": false,
+            "rewrite_fallback_used": false
+          },
+          "generation_budget": 1024,
+          "context_groups": [
+            {
+              "topic": "reimbursement",
+              "focus": "Jelaskan perbedaan reimbursement",
+              "subquery": "Bagaimana ketentuan dan pengajuan reimbursement pengeluaran kantor?",
+              "chunk_ids": [
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+                "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2"
+              ]
+            },
+            {
+              "topic": "corporate card",
+              "focus": "corporate card beserta aturan penggunaannya",
+              "subquery": "Apa aturan penggunaan corporate card atau kartu perusahaan untuk pengeluaran bisnis?",
+              "chunk_ids": [
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|2",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|3",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|1",
+                "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2"
+              ]
+            }
+          ],
+          "verification": {
+            "verification_required": true,
+            "draft_answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi.",
+            "verifier_verdict": "pass",
+            "missing_points": [],
+            "revision_used": false,
+            "revision_succeeded": false,
+            "error": null,
+            "final_answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi.",
+            "token_usage": [
+              {
+                "phase": "generation",
+                "num_predict": 1024,
+                "model": "qwen3:4b-instruct",
+                "done_reason": "stop",
+                "eval_count": 173,
+                "prompt_eval_count": 3762
+              },
+              {
+                "phase": "verifier",
+                "num_predict": 192,
+                "model": "qwen3:4b-instruct",
+                "done_reason": "stop",
+                "eval_count": 7,
+                "prompt_eval_count": 4024
+              }
+            ]
+          },
+          "citation": {
+            "candidate_ids": [
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|2",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|1",
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|4|2",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|1",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|2",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|2|3",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|1",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|4|2"
+            ],
+            "selected_ids": [
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1"
+            ],
+            "fallback_used": true,
+            "fallback_ids": [
+              "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+              "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1"
+            ],
+            "error": "Selector gagal: Jawaban terpotong karena mencapai batas token (done_reason=length, num_predict=256)."
+          }
+        },
+        "http_status": 200,
+        "response": {
+          "answer": "1. Reimbursement adalah penggantian biaya bisnis yang telah dibayar oleh karyawan sebelumnya, dengan syarat biaya tersebut valid (berhubungan dengan pekerjaan, memiliki bukti, dan dalam batas nominal). Pengajuan reimbursement wajib dilakukan maksimal 30 hari kalender setelah transaksi, dan tidak boleh digunakan untuk biaya pribadi atau denda.\n\n2. Corporate card adalah kartu pembayaran perusahaan yang hanya digunakan untuk biaya bisnis, dengan larangan penggunaan untuk transaksi pribadi. Transaksi wajib dilampiri bukti maksimal 5 hari kerja, dan tidak boleh digunakan untuk menghindari aturan procurement; transaksi juga tidak boleh diajukan sebagai reimbursement pribadi.",
+          "sources": [
+            {
+              "source_file": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "• Biaya valid: biaya yang memiliki hubungan bisnis, bukti yang memadai, dan persetujuan sesuai batas nominal.\n\nPrinsip Utama Reimbursement diajukan maksimal 30 hari kalender setelah transaksi. Perjalanan domestik diajukan minimal 5 hari kerja sebelum keberangkatan dan perjalanan internasional minimal 10 hari kerja sebelumnya.",
+              "evidence_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1"
+            },
+            {
+              "source_file": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf",
+              "page_number": 1,
+              "chunk_number": 1,
+              "excerpt": "tertentu untuk biaya bisnis.\n\n• Rekonsiliasi: pencocokan transaksi kartu dengan bukti dan tujuan bisnis.\n\n• Disputed transaction: transaksi yang tidak dikenali atau diperselisihkan oleh pemegang kartu.\n\nPrinsip Utama Corporate card hanya untuk biaya bisnis. Transaksi pribadi dilarang. Bukti dan keterangan bisnis diserahkan maksimal 5 hari kerja",
+              "evidence_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1"
+            }
+          ]
+        },
+        "elapsed_seconds": 24.82
+      },
+      "local_requests": [
+        {
+          "phase": "generation",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 1024,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 7.62,
+          "done_reason": "stop",
+          "eval_count": 173,
+          "prompt_eval_count": 3762,
+          "total_duration": 5588856300,
+          "load_duration": 2922600,
+          "prompt_eval_duration": 2423860000,
+          "eval_duration": 2826540000
+        },
+        {
+          "phase": "verifier",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 192,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 5.234,
+          "done_reason": "stop",
+          "eval_count": 7,
+          "prompt_eval_count": 4024,
+          "total_duration": 3175683600,
+          "load_duration": 3198000,
+          "prompt_eval_duration": 2595407000,
+          "eval_duration": 101502000
+        },
+        {
+          "phase": "evidence",
+          "model": "qwen3:4b-instruct",
+          "num_predict": 256,
+          "temperature": 0,
+          "think": false,
+          "timeout_seconds": 300,
+          "elapsed_seconds": 7.667,
+          "done_reason": "length",
+          "eval_count": 256,
+          "prompt_eval_count": 2050,
+          "total_duration": 5627313900,
+          "load_duration": 3236300,
+          "prompt_eval_duration": 1345382000,
+          "eval_duration": 3956929000
+        }
+      ]
+    }
+  ],
+  "local_requests": [
+    {
+      "phase": "generation",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 384,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 9.192,
+      "done_reason": "stop",
+      "eval_count": 7,
+      "prompt_eval_count": 1950,
+      "total_duration": 7154702700,
+      "load_duration": 5780393600,
+      "prompt_eval_duration": 1236711000,
+      "eval_duration": 97665000
+    },
+    {
+      "phase": "evidence",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 256,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 4.551,
+      "done_reason": "stop",
+      "eval_count": 60,
+      "prompt_eval_count": 2211,
+      "total_duration": 2520208000,
+      "load_duration": 3790900,
+      "prompt_eval_duration": 1464275000,
+      "eval_duration": 904787000
+    },
+    {
+      "phase": "generation",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 768,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 13.774,
+      "done_reason": "stop",
+      "eval_count": 741,
+      "prompt_eval_count": 1952,
+      "total_duration": 11725912000,
+      "load_duration": 2865100,
+      "prompt_eval_duration": 45398000,
+      "eval_duration": 11424472000
+    },
+    {
+      "phase": "evidence",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 256,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 5.691,
+      "done_reason": "stop",
+      "eval_count": 96,
+      "prompt_eval_count": 2975,
+      "total_duration": 3651447600,
+      "load_duration": 2725400,
+      "prompt_eval_duration": 1960025000,
+      "eval_duration": 1514599000
+    },
+    {
+      "phase": "generation",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 1024,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 10.44,
+      "done_reason": "stop",
+      "eval_count": 460,
+      "prompt_eval_count": 1665,
+      "total_duration": 8414309400,
+      "load_duration": 2296200,
+      "prompt_eval_duration": 1118180000,
+      "eval_duration": 7027080000
+    },
+    {
+      "phase": "verifier",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 192,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 3.863,
+      "done_reason": "stop",
+      "eval_count": 7,
+      "prompt_eval_count": 2279,
+      "total_duration": 1794116700,
+      "load_duration": 2644600,
+      "prompt_eval_duration": 1535442000,
+      "eval_duration": 95876000
+    },
+    {
+      "phase": "evidence",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 256,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 4.79,
+      "done_reason": "stop",
+      "eval_count": 66,
+      "prompt_eval_count": 2345,
+      "total_duration": 2762888400,
+      "load_duration": 2954100,
+      "prompt_eval_duration": 1560877000,
+      "eval_duration": 1020562000
+    },
+    {
+      "phase": "generation",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 1024,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 7.62,
+      "done_reason": "stop",
+      "eval_count": 173,
+      "prompt_eval_count": 3762,
+      "total_duration": 5588856300,
+      "load_duration": 2922600,
+      "prompt_eval_duration": 2423860000,
+      "eval_duration": 2826540000
+    },
+    {
+      "phase": "verifier",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 192,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 5.234,
+      "done_reason": "stop",
+      "eval_count": 7,
+      "prompt_eval_count": 4024,
+      "total_duration": 3175683600,
+      "load_duration": 3198000,
+      "prompt_eval_duration": 2595407000,
+      "eval_duration": 101502000
+    },
+    {
+      "phase": "evidence",
+      "model": "qwen3:4b-instruct",
+      "num_predict": 256,
+      "temperature": 0,
+      "think": false,
+      "timeout_seconds": 300,
+      "elapsed_seconds": 7.667,
+      "done_reason": "length",
+      "eval_count": 256,
+      "prompt_eval_count": 2050,
+      "total_duration": 5627313900,
+      "load_duration": 3236300,
+      "prompt_eval_duration": 1345382000,
+      "eval_duration": 3956929000
+    }
+  ],
+  "integrity": {
+    "all_other_preexisting_files_identical": true,
+    "only_answer_budget_runtime_delta": true,
+    "local_default_model": true,
+    "database": true,
+    "pdfs": true,
+    "historical_files": true,
+    "backups": true,
+    "harness": true,
+    "dataset": true,
+    "scorer": true,
+    "frozen_runtime": true,
+    "frozen_tests": true,
+    "frozen_runner": true
+  }
+}

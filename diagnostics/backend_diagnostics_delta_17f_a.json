@@ -1,0 +1,26 @@
+{
+  "stage": "17F-A",
+  "scope": "Observation only; no RAG decisions changed",
+  "files": {
+    "api.py": {
+      "before": "8904a2e0cb10344f0e9dba4ed13605f74561836f82ee9e1451f0b8861f961f93",
+      "after": "a98b09e0f823fc84e372b6f4aaacb1cf05408706c2a84ca76bac7aa5e4360fff"
+    },
+    "security.py": {
+      "before": "3b45654f2e83de85ba298cb3dc4a89b88f5f9e25148eadfd2591ff694c5efca2",
+      "after": "6feb6434f57ea1d909ada12e4fd22498fce12fec17e343165477901f901d7d6b"
+    },
+    "rag_chat.py": {
+      "before": "af924208903dd32582d37cddf012a1996aff084ed6ac41359f8a6c7546402523",
+      "after": "2d2a764ca824253bcbc1fe30da673ce41a5b416f5544f56da1ab5553c7e57c3d"
+    },
+    "runtime_config.py": {
+      "before": "26923b02f6bb550e382cf190c2e1ac69317bda89601196ec0f654647bd09d174",
+      "after": "212746f291dff27e5845ed78cee302d056c70757149ae0013664e170f9b34ee4"
+    },
+    "backend_diagnostics.py": {
+      "before": null,
+      "after": "4eba415d633fe39eb13d7c9737be1c10b0a00caf40e0c5a93c344e4ee15cabf2"
+    }
+  }
+}

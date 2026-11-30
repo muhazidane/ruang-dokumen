@@ -1,0 +1,31 @@
+[
+  {
+    "suite": "regression",
+    "command": [
+      "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+      "-m",
+      "unittest",
+      "discover",
+      "-v"
+    ],
+    "exit_code": 0
+  },
+  {
+    "suite": "frontend",
+    "command": [
+      "node",
+      "--test",
+      "test_frontend_history.cjs",
+      "test_frontend_documents.cjs"
+    ],
+    "exit_code": 0
+  },
+  {
+    "suite": "transport",
+    "command": [
+      "C:\\REDACTED_USER\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+      "diagnostics/test_json_transport_candidate.py"
+    ],
+    "exit_code": 0
+  }
+]

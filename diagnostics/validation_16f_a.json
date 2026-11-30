@@ -1,0 +1,194 @@
+{
+  "stage": "16F-A",
+  "diagnosis_only": true,
+  "report": "RETRIEVAL_EVIDENCE_DIAGNOSTIC_16F_A.md",
+  "model_calls": 0,
+  "embedding_calls": 0,
+  "new_queries": 0,
+  "benchmark_runs": 0,
+  "focus_cases": [
+    "PR05",
+    "MT02",
+    "MT03",
+    "CP02",
+    "XD01",
+    "XD03",
+    "XD04",
+    "EX02",
+    "EX03",
+    "EX04",
+    "EX05",
+    "FP01",
+    "FP02",
+    "TS04"
+  ],
+  "additional_cases": [
+    "PR01",
+    "PR04",
+    "MT01"
+  ],
+  "root_cause_counts": {
+    "retrieval_rank": {
+      "focus_count": 5,
+      "all_failures_count": 5,
+      "focus_case_ids": [
+        "PR05",
+        "XD01",
+        "EX02",
+        "EX05",
+        "FP02"
+      ],
+      "additional_case_ids": []
+    },
+    "context_expansion": {
+      "focus_count": 5,
+      "all_failures_count": 5,
+      "focus_case_ids": [
+        "PR05",
+        "XD01",
+        "EX02",
+        "EX05",
+        "FP02"
+      ],
+      "additional_case_ids": []
+    },
+    "missing_context": {
+      "focus_count": 5,
+      "all_failures_count": 5,
+      "focus_case_ids": [
+        "PR05",
+        "XD01",
+        "EX02",
+        "EX05",
+        "FP02"
+      ],
+      "additional_case_ids": []
+    },
+    "generation": {
+      "focus_count": 2,
+      "all_failures_count": 2,
+      "focus_case_ids": [
+        "EX03",
+        "FP01"
+      ],
+      "additional_case_ids": []
+    },
+    "verifier": {
+      "focus_count": 3,
+      "all_failures_count": 3,
+      "focus_case_ids": [
+        "PR05",
+        "EX03",
+        "FP01"
+      ],
+      "additional_case_ids": []
+    },
+    "evidence_selection": {
+      "focus_count": 2,
+      "all_failures_count": 3,
+      "focus_case_ids": [
+        "PR05",
+        "XD03"
+      ],
+      "additional_case_ids": [
+        "PR01"
+      ]
+    },
+    "excerpt_window": {
+      "focus_count": 4,
+      "all_failures_count": 4,
+      "focus_case_ids": [
+        "MT03",
+        "CP02",
+        "XD03",
+        "EX05"
+      ],
+      "additional_case_ids": []
+    },
+    "evaluator_limitation": {
+      "focus_count": 10,
+      "all_failures_count": 12,
+      "focus_case_ids": [
+        "PR05",
+        "MT02",
+        "MT03",
+        "CP02",
+        "XD01",
+        "XD03",
+        "XD04",
+        "EX04",
+        "EX05",
+        "TS04"
+      ],
+      "additional_case_ids": [
+        "PR04",
+        "MT01"
+      ]
+    },
+    "corpus_missing_fact": {
+      "focus_count": 0,
+      "all_failures_count": 0,
+      "focus_case_ids": [],
+      "additional_case_ids": []
+    }
+  },
+  "excerpt_measurements": [
+    {
+      "case_id": "MT03",
+      "chunk_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|1",
+      "excerpt_start": 341,
+      "excerpt_end": 682,
+      "excerpt_length": 341,
+      "omitted_target": "Bukti asli atau digital yang dapat diverifikasi wajib dilampirkan.",
+      "target_start": 176,
+      "target_end": 242
+    },
+    {
+      "case_id": "CP02",
+      "chunk_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|1|1",
+      "excerpt_start": 697,
+      "excerpt_end": 1044,
+      "excerpt_length": 347,
+      "omitted_target": "Reimbursement: penggantian biaya bisnis yang lebih dahulu dibayar karyawan.",
+      "target_start": 580,
+      "target_end": 655
+    },
+    {
+      "case_id": "CP02",
+      "chunk_id": "08_Kebijakan_Corporate_Card_dan_Pengeluaran_Bisnis.pdf|1|1",
+      "excerpt_start": 660,
+      "excerpt_end": 1006,
+      "excerpt_length": 346,
+      "omitted_target": "Corporate card: kartu pembayaran perusahaan yang diberikan kepada karyawan tertentu untuk biaya bisnis.",
+      "target_start": 585,
+      "target_end": 688
+    },
+    {
+      "case_id": "XD03",
+      "chunk_id": "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf|2|3",
+      "excerpt_start": 76,
+      "excerpt_end": 420,
+      "excerpt_length": 344,
+      "omitted_target": "Jika biaya dibayar dengan corporate card, jangan mengajukan reimbursement pribadi untuk transaksi yang sama.",
+      "target_start": 490,
+      "target_end": 598
+    },
+    {
+      "case_id": "EX05",
+      "chunk_id": "10_SOP_Onboarding_Mutasi_dan_Offboarding.pdf|4|1",
+      "excerpt_start": 294,
+      "excerpt_end": 642,
+      "excerpt_length": 348,
+      "omitted_target": "setelahnya.",
+      "target_start": 643,
+      "target_end": 654
+    }
+  ],
+  "protected_files_unchanged": true,
+  "database_fingerprint_unchanged": true,
+  "official_16e_score": "38/55",
+  "corpus_missing_facts": [],
+  "report_sha256": "b6eb24e870c37bf1970e346103b6b116953d76ee6949e4ece4a3e695aa157291",
+  "runtime_changed": false,
+  "recommendations_implemented": false
+}

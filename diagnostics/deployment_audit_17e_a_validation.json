@@ -1,0 +1,38 @@
+{
+  "stage": "17E-A",
+  "utc": "2026-10-21T13:49:43.054310+00:00",
+  "preexisting_files_compared": 279,
+  "changed": [],
+  "missing": [],
+  "added_audit_files_at_validation": [
+    "DEPLOYMENT_READINESS_AUDIT_17E_A.md",
+    "diagnostics/deployment_audit_17e_a.py",
+    "diagnostics/deployment_audit_17e_a_before.json",
+    "diagnostics/deployment_audit_17e_a_evidence.json",
+    "diagnostics/deployment_audit_17e_a_validation.json"
+  ],
+  "checks": {
+    "all_preexisting_files_identical": true,
+    "env_unchanged": true,
+    "report_30_sections": true,
+    "no_configured_secrets_in_audit_artifacts": true,
+    "only_expected_audit_files_added": true
+  },
+  "configured_secret_matches": 0,
+  "audit_artifact_hashes_excluding_this_receipt": {
+    "DEPLOYMENT_READINESS_AUDIT_17E_A.md": "ecc3579f646c9776ec4d0187baf4fe2281ebdd851491fb3e3ae2cbff6911b6f0",
+    "diagnostics/deployment_audit_17e_a.py": "1e653e9bb1b489b6d6ebc83a30757800777654b7f8718ead22fa732cb126401a",
+    "diagnostics/deployment_audit_17e_a_before.json": "908467e1aff78ca1ef6e0ee0cf0fa43eb9c4a3b929c77748d25ccdf65102e301",
+    "diagnostics/deployment_audit_17e_a_evidence.json": "a84831705ac106071df5583473d929a186c58664d163de78c75e710801baccb7"
+  },
+  "active_chroma_files_compared": 5,
+  "active_pdf_files_compared": 10,
+  "live_ai_calls": 0,
+  "benchmarks_run": 0,
+  "regression_tests_rerun": false,
+  "limitations": [
+    "No SDK/database connection; logical fingerprint inherited from verified 17D-1 receipt.",
+    "Cache, OS metadata and external model blobs are outside before/after hash scope.",
+    "No Git repository; source integrity established by file hashes."
+  ]
+}

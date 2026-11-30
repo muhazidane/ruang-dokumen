@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "description": "Baseline Tahap 14A untuk 6 PDF aktif. Semua kelompok expected_answer_terms wajib cocok; daftar di dalam kelompok berarti alternatif (OR). Expected sources dinilai pada tingkat file. Dataset tidak disesuaikan dengan jawaban model setelah evaluasi.",
+  "cases": [
+    {
+      "id": "S01", "category": "single_topic",
+      "question": "Berapa hari hak cuti tahunan seorang karyawan?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_answer_terms": [["12", "dua belas"], "hari kerja"]
+    },
+    {
+      "id": "S02", "category": "single_topic",
+      "question": "Saya ingin cuti terencana minggu depan. Harus mengajukan berapa hari lebih awal?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_answer_terms": [["3", "tiga"], "hari kerja"]
+    },
+    {
+      "id": "S03", "category": "single_topic",
+      "question": "Berapa lama tenggat untuk mengajukan reimbursement setelah transaksi?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_answer_terms": [["30", "tiga puluh"], "hari kalender"]
+    },
+    {
+      "id": "S04", "category": "single_topic",
+      "question": "Kalau laptop kantor hilang, maksimal berapa lama saya harus melapor?",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_answer_terms": [["1", "satu"], "jam"]
+    },
+    {
+      "id": "S05", "category": "single_topic",
+      "question": "Berapa hari sebelum berangkat permohonan perjalanan internasional harus masuk?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_answer_terms": [["10", "sepuluh"], "hari kerja"]
+    },
+    {
+      "id": "S06", "category": "single_topic",
+      "question": "Dalam seminggu, maksimal berapa hari saya boleh WFH?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_answer_terms": [["2", "dua"], "hari kerja"]
+    },
+    {
+      "id": "S07", "category": "single_topic",
+      "question": "Password untuk akun kantor paling sedikit harus berapa karakter?",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_answer_terms": [["12", "dua belas"], "karakter"]
+    },
+    {
+      "id": "S08", "category": "single_topic",
+      "question": "Seberapa sering check-in kinerja dengan atasan perlu dilakukan?",
+      "expected_sources": ["04_SOP_Kinerja_dan_Pengembangan.pdf"],
+      "expected_answer_terms": [["1", "satu", "sekali"], ["bulan", "sebulan", "bulanan"]]
+    },
+    {
+      "id": "S09", "category": "single_topic",
+      "question": "Kalau ingin ikut pelatihan, berapa hari sebelumnya pengajuan harus dibuat?",
+      "expected_sources": ["04_SOP_Kinerja_dan_Pengembangan.pdf"],
+      "expected_answer_terms": [["10", "sepuluh"], "hari kerja"]
+    },
+    {
+      "id": "S10", "category": "single_topic",
+      "question": "Selesai rapat yang menghasilkan keputusan, kapan paling lambat ringkasannya dibagikan?",
+      "expected_sources": ["05_SOP_Komunikasi_dan_Etika_Kerja.pdf"],
+      "expected_answer_terms": [["1", "satu"], "hari kerja"]
+    },
+    {
+      "id": "S11", "category": "single_topic",
+      "question": "Setelah pekerjaan vendor beres, paling lambat kapan invoice harus diserahkan?",
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_answer_terms": [["14", "empat belas"], "hari"]
+    },
+    {
+      "id": "S12", "category": "single_topic",
+      "question": "Kalau beli barang kantor senilai Rp7 juta, siapa yang berwenang menyetujuinya?",
+      "expected_sources": ["06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_answer_terms": ["Finance Manager"]
+    },
+    {
+      "id": "M01", "category": "multi_topic",
+      "question": "Jelaskan aturan reimbursement dan cuti.",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_answer_terms": [["reimbursement", "reimburse", "penggantian biaya"], "cuti"]
+    },
+    {
+      "id": "M02", "category": "multi_topic",
+      "question": "Jelaskan keamanan akun dan perjalanan dinas.",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_answer_terms": [["akun", "MFA", "kata sandi"], ["dinas", "perjalanan"]]
+    },
+    {
+      "id": "M03", "category": "multi_topic",
+      "question": "Dalam seminggu boleh WFH berapa hari, dan perjalanan dinas internasional harus diajukan berapa hari sebelumnya?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf", "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_answer_terms": [["2", "dua"], ["10", "sepuluh"], "hari kerja", "minggu"]
+    },
+    {
+      "id": "M04", "category": "multi_topic",
+      "question": "Berapa lama password harus dirotasi dan kapan ringkasan rapat harus dibagikan?",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "05_SOP_Komunikasi_dan_Etika_Kerja.pdf"],
+      "expected_answer_terms": [["90", "sembilan puluh"], ["1", "satu"], "hari kerja"]
+    },
+    {
+      "id": "N01", "category": "not_found",
+      "question": "Berapa bonus Lebaran setiap karyawan?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "N02", "category": "not_found",
+      "question": "Apakah perusahaan menyediakan mobil dinas?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "N03", "category": "not_found",
+      "question": "Berapa plafon asuransi kesehatan untuk keluarga karyawan?",
+      "expected_sources": [], "expected_not_found": true
+    },
+    {
+      "id": "O01", "category": "overview",
+      "question": "Topik apa saja yang bisa saya tanyakan?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf", "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "04_SOP_Kinerja_dan_Pengembangan.pdf", "05_SOP_Komunikasi_dan_Etika_Kerja.pdf", "06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_answer_terms": ["Cuti dan Kehadiran", "Reimbursement dan Perjalanan Dinas", "Keamanan Akses dan Perangkat", "Kinerja dan Pengembangan", "Komunikasi dan Etika Kerja", "Pengadaan dan Vendor"]
+    },
+    {
+      "id": "O02", "category": "overview",
+      "question": "Knowledge base ini membahas apa?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf", "02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf", "03_SOP_Keamanan_Akses_dan_Perangkat.pdf", "04_SOP_Kinerja_dan_Pengembangan.pdf", "05_SOP_Komunikasi_dan_Etika_Kerja.pdf", "06_SOP_Pengadaan_dan_Vendor.pdf"],
+      "expected_answer_terms": ["Cuti dan Kehadiran", "Reimbursement dan Perjalanan Dinas", "Keamanan Akses dan Perangkat", "Kinerja dan Pengembangan", "Komunikasi dan Etika Kerja", "Pengadaan dan Vendor"]
+    },
+    {
+      "id": "C01", "category": "conversation_followup",
+      "history": [{"role": "user", "content": "Bagaimana cara reimbursement?"}, {"role": "assistant", "content": "Pengajuan harus disertai bukti transaksi."}],
+      "question": "Kalau batas waktunya?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_answer_terms": [["30", "tiga puluh"], "hari kalender"],
+      "expected_rewriting": true, "expected_query_terms": [["reimbursement", "reimburse", "klaim", "penggantian biaya"], ["waktu", "tenggat", "kapan"]]
+    },
+    {
+      "id": "C02", "category": "conversation_followup",
+      "history": [{"role": "user", "content": "Saya mau perjalanan dinas ke luar negeri."}, {"role": "assistant", "content": "Apa yang ingin Anda ketahui tentang pengajuannya?"}],
+      "question": "Berapa hari sebelumnya?",
+      "expected_sources": ["02_SOP_Reimbursement_dan_Perjalanan_Dinas.pdf"],
+      "expected_answer_terms": [["10", "sepuluh"], "hari kerja"],
+      "expected_rewriting": true, "expected_query_terms": [["perjalanan dinas", "perjalanan internasional"], ["internasional", "luar negeri"]]
+    },
+    {
+      "id": "C03", "category": "conversation_followup",
+      "history": [{"role": "user", "content": "Bagaimana prosedur mengajukan cuti?"}, {"role": "assistant", "content": "Silakan jelaskan bagian yang ingin ditanyakan."}],
+      "question": "Siapa yang menyetujuinya?",
+      "expected_sources": ["01_SOP_Cuti_dan_Kehadiran.pdf"],
+      "expected_answer_terms": ["atasan langsung"],
+      "expected_rewriting": true, "expected_query_terms": ["cuti"]
+    },
+    {
+      "id": "C04", "category": "conversation_followup",
+      "history": [{"role": "user", "content": "Bagaimana cara reimbursement?"}, {"role": "assistant", "content": "Pengajuan harus disertai bukti transaksi."}],
+      "question": "Kalau laptop kantor hilang harus bagaimana?",
+      "expected_sources": ["03_SOP_Keamanan_Akses_dan_Perangkat.pdf"],
+      "expected_answer_terms": [["1", "satu"], "jam", ["pemblokiran", "blokir", "memblokir"]],
+      "expected_rewriting": false, "expected_query_terms": ["laptop"]
+    }
+  ]
+}
