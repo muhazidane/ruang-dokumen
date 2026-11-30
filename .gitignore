@@ -49,3 +49,6 @@ node_modules/
 # Temporary Office files
 ~$*.pptx
 ~$*.docx
+
+# Personal portfolio materials
+/portfolio_ruang_dokumen/
